@@ -1,0 +1,7 @@
+---
+layout: default
+title: Glossary
+description: "Short definitions of S.O.N.A.R. terms, from active sonar and noise radius to silent running, tagging and target time."
+---
+<h1>Glossary</h1>
+<dl class="gloss">{% for g in site.data.glossary %}<div id="{{ g.term | slugify }}"><dt><a href="{{ g.url | relative_url }}">{{ g.term }}</a></dt><dd>{{ g.text }}</dd></div>{% endfor %}</dl>

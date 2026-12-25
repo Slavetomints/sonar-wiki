@@ -1,0 +1,9 @@
+---
+layout: default
+title: Downloads
+description: "The S.O.N.A.R. Wiki's stats as JSON and CSV files: weapons, units, missions, items, upgrades, ports, levels and more."
+---
+<h1>Downloads</h1>
+<p class="prose">The stats behind this wiki, from game build {{ site.game_build }}. In the CSV files, lists inside a cell are written as JSON.</p>
+<div class="prose"><table class="data"><thead><tr><th>Data</th><th class="n">Rows</th><th>Files</th></tr></thead><tbody>{% for d in site.data.downloads %}<tr><td>{{ d.name }}</td><td class="n">{{ d.rows }}</td><td>{% for f in d.files %}<a href="{{ f.url | relative_url }}" download>{{ f.type }}</a> <span class="dim">{{ f.kb }} KB</span> {% endfor %}</td></tr>{% endfor %}</tbody></table></div>
+<p class="prose">Game text, names and artwork belong to Abylight. Prices are in coins, times in seconds unless the name says otherwise, and distances in <a href="{{ '/about/' | relative_url }}">game units</a>.</p>

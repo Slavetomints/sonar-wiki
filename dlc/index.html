@@ -1,0 +1,30 @@
+---
+layout: default
+title: Super Fan Supporter Pack
+seo_title: "Supporter Pack DLC: outfits, hats and emotes"
+description: "Everything in the S.O.N.A.R. Super Fan Supporter Pack DLC: 3 outfits, 2 hats, 8 emotes and a slap. All of it is cosmetic."
+image: /assets/img/dlc/outfits.webp
+---
+<article class="entry">
+  <div class="prose">
+    <h1>Super Fan Supporter Pack</h1>
+    <p>The only DLC for S.O.N.A.R. Everything in it is cosmetic and nothing changes how the game plays.</p>
+    <p class="quote">Do not buy this DLC. This pack intended solely for those who want to support development.</p>
+    <p class="dim">From Abylight's Steam page.</p>
+    <p><a href="{{ site.dlc_url }}">Super Fan Supporter Pack on Steam</a></p>
+  </div>
+  <aside class="sheet" aria-label="Details">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>Supporter Pack</div>
+    <dl><div><dt>Outfits</dt><dd>3</dd></div><div><dt>Hats</dt><dd>2</dd></div><div><dt>Emotes</dt><dd>8</dd></div><div><dt>Slaps</dt><dd>1</dd></div><div><dt>Released</dt><dd>29 October 2026</dd></div></dl>
+    <div class="sheet-foot"><span class="tab">US price on Steam</span><strong>$9.99</strong></div>
+  </aside>
+</article>
+{% assign list = site.data.clothing.data | where: "how", "dlc" %}
+<h2>Outfits and hats</h2>
+{% include clothestiles.html list=list %}
+<figure class="shot"><img src="{{ '/assets/img/dlc/outfits.webp' | relative_url }}" alt="Three crew members in the navy officer jacket, the daisy shirt with safari hat, and the high collar uniform" width="1400" height="788" loading="lazy"><figcaption>Store page picture by Abylight.</figcaption></figure>
+<h2>Emotes and slap</h2>
+<p class="prose">The eight emotes are on their own emote wheel, opened by holding the emote button. Steam names two of them: six seven, and spanking yourself on the backside.</p>
+<div class="wall two"><figure><img src="{{ '/assets/img/dlc/slap.webp' | relative_url }}" alt="A crew member slapping another" width="1000" height="661" loading="lazy"><figcaption>A slap. Store page picture by Abylight.</figcaption></figure><figure><img src="{{ '/assets/img/dlc/emotes.webp' | relative_url }}" alt="The wheel with the eight Supporter Pack emotes" width="800" height="800" loading="lazy"><figcaption>The emote wheel. Store page picture by Abylight.</figcaption></figure></div>
+<h2>Other cosmetics</h2>
+<p class="prose">The <a href="{{ '/clothing/playtester-vest/' | relative_url }}">Playtester Vest</a> and <a href="{{ '/clothing/playtester-cap/' | relative_url }}">Playtester Cap</a> are not part of this pack. They went to players who took part in the demo or playtest. Everything else in the <a href="{{ '/clothing/' | relative_url }}">wardrobe</a> unlocks by <a href="{{ '/levels/' | relative_url }}">level</a>.</p>

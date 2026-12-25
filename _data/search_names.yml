@@ -20,7 +20,7 @@ pages:
   /stations/dive-control/: [depth, ballast]
   /stations/flooding/: [water, pump]
   /stations/fire/: [burning]
-  /stations/snorkel-and-co2-filters/: [air, oxygen, CO2]
+  /stations/snorkel/: [air, oxygen, CO2]
   /stations/periscope/: [scope, tagging]
   /items/medkit/: [first aid, heal]
   /items/fuel-can/: [petrol, gas, diesel, jerrycan]
@@ -31,6 +31,13 @@ pages:
   /gallery/: [posters, pictures, art]
   /achievements/: [trophies, steam achievements]
   /upgrades/: [shop, improvements]
+  /dlc/: [DLC, supporter pack, emotes, cosmetics]
+  /guides/: [help, tips, how to]
+  /guides/open-world-money/: [money, coins, farming]
+  /guides/playing-solo/: [single player, alone]
+  /compare/: [versus, side by side]
+  /data/: [JSON, CSV, API, spreadsheet]
+  /versions/: [patch notes, updates, changelog]
 sections:
   - { name: Mission grades, url: "/levels/#grades" }
   - { name: Mission XP, url: "/levels/#mission-xp" }

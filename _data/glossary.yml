@@ -1,0 +1,23 @@
+- { term: Active sonar, text: "Sends out sound to find contacts underwater. Adds 20% noise while in use.", url: /stations/sonar/ }
+- { term: Base health, text: "A unit's health before a mission changes it. 1.0 is a frigate.", url: /units/ }
+- { term: Blast radius, text: "How far from the point of impact a torpedo or mine does damage.", url: /weapons/ }
+- { term: Blowtorch, text: "The tool that seals hull breaches.", url: /items/blowtorch/ }
+- { term: Bounty, text: "Coins paid in Open World for sinking a warship or destroying a base.", url: /guides/open-world-money/ }
+- { term: Buoy, text: "A target in Deathmatch. Destroying all of the other crew's buoys wins the match.", url: /modes/deathmatch/ }
+- { term: CO2 filter, text: "Keeps the air breathable for five minutes underwater. Only the Blackfin uses them.", url: /items/co2-filter/ }
+- { term: Cruise power, text: "The normal engine setting, with a top speed of 5.", url: /stations/engines/ }
+- { term: Decoy, text: "Fired from a tube to draw enemy torpedoes away. Lasts 40 seconds.", url: /items/decoy/ }
+- { term: Detection radius, text: "The distance an enemy detects a silent submarine from. The submarine's noise radius is added to it.", url: /stations/heat-and-noise/ }
+- { term: Fault, text: "A fire, leak or blown fuse. More than 20 at once and the submarine is lost.", url: /guides/damage-control/ }
+- { term: Hull limit, text: "The depth where the hull fails. 1,400 m, or 400 m in Open World before upgrades.", url: /upgrades/high-pressure-welds-i/ }
+- { term: Noise radius, text: "The distance the submarine's noise adds to an enemy's detection radius. 169 at 100% noise.", url: /stations/heat-and-noise/ }
+- { term: Overload, text: "The highest engine setting, with a top speed of 10. Overheats after 25 seconds.", url: /stations/engines/ }
+- { term: Periscope depth, text: "Down to 44.5 m, where the periscope works.", url: /stations/periscope/ }
+- { term: Recovery tube, text: "Pulls treasure up from the seabed into the submarine.", url: /stations/recovery-tube/ }
+- { term: Saboteur, text: "A crew member secretly ordered to make a mission fail.", url: /modes/missions/ }
+- { term: Sector, text: "One of the 25 squares of the open world map, A1 to E5. The letters and numbers are this wiki's own.", url: /map/ }
+- { term: Silent running, text: "The quietest engine setting, with a top speed of 3.25 and 10% noise.", url: /stations/engines/ }
+- { term: Snorkel, text: "Fills the air tank from outside, down to about 45 m.", url: /stations/snorkel/ }
+- { term: Tagging, text: "Matching a contact's sound or outline to a reference, which marks it for the whole crew.", url: /stations/sonar/ }
+- { term: Target time, text: "The time a mission's grade is measured against.", url: "/levels/#grades" }
+- { term: Welds, text: "Short for High-Pressure Welds, the upgrades that raise the hull limit in Open World.", url: /upgrades/high-pressure-welds-i/ }

@@ -1,0 +1,12 @@
+---
+layout: default
+title: Game versions
+description: "Which stats changed in each S.O.N.A.R. update: weapons, units, upgrades, items, missions and levels, compared build by build."
+---
+<h1>Game versions</h1>
+{% for v in site.data.versions.data reversed %}<h2 id="build-{{ v.build }}">Build {{ v.build }}</h2>
+<p class="dim">Added to the wiki on {{ v.date | date: "%-d %B %Y" }}.</p>
+{% if v.first %}<p>The first build on this wiki. Changes are listed from the next update on.</p>
+{% elsif v.groups.size == 0 %}<p>No stats changed.</p>
+{% else %}{% for g in v.groups %}<h3>{{ g.name }}</h3><div class="scroll"><table class="data"><thead><tr><th>Name</th><th>What</th><th class="n">Before</th><th class="n">Now</th></tr></thead><tbody>{% for r in g.rows %}<tr><td>{{ r[0] }}</td><td>{{ r[1] }}</td><td class="n">{{ r[2] }}</td><td class="n">{{ r[3] }}</td></tr>{% endfor %}</tbody></table></div>{% endfor %}{% endif %}
+{% endfor %}

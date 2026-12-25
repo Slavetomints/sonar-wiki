@@ -5,7 +5,7 @@ layout: default
 <article class="entry">
   <div class="prose">
     <h1>{{ page.title }}</h1>
-    <p>{% case t.how %}{% when "level" %}{% if t.level == 1 %}Available from the start.{% else %}Unlocked at level {{ t.level }}.{% endif %}{% when "dlc" %}Comes with the <a href="{{ site.dlc_url }}">Super Fan Supporter Pack</a>, a paid DLC on Steam.{% when "playtest" %}Given to players who took part in the demo or playtest.{% else %}The picture and model are in the game files, but the wardrobe hides it in this build.{% endcase %}</p>
+    <p>{% case t.how %}{% when "level" %}{% if t.level == 1 %}Available from the start.{% else %}Unlocked at level {{ t.level }}.{% endif %}{% when "dlc" %}Comes with the <a href="{{ '/dlc/' | relative_url }}">Super Fan Supporter Pack</a>, a paid DLC on Steam.{% when "playtest" %}Given to players who took part in the demo or playtest.{% else %}The picture and model are in the game files, but the wardrobe hides it in this build.{% endcase %}</p>
     {{ content }}
     {% if t.described %}<p class="dim">Unofficial name, based on appearance.</p>{% endif %}
     {% if t.how == "level" and t.level > 1 %}{% assign same = site.data.clothing.data | where: "how", "level" | where: "level", t.level | where_exp: "x", "x.id != t.id" %}{% assign meal = site.data.food.data | where: "unlock_level", t.level | first %}{% assign mi = site.data.items.data | where: "id", meal.id | first %}

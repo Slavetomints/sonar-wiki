@@ -7,10 +7,10 @@ require "json"
 class Wiki < Jekyll::Generator
   priority :lowest
 
-  SITE_PAGES = %w[/about/ /privacy/ /sitemap/ /changes/ /search/ /404.html /data/ /categories/].freeze
+  SITE_PAGES = %w[/about/ /privacy/ /sitemap/ /changes/ /search/ /404.html /data/ /categories/ /versions/].freeze
   KINDS = {
     "weapons" => "Weapon", "units" => "Unit", "missions" => "Mission", "submarines" => "Submarine",
-    "upgrades" => "Upgrade", "ports" => "Port", "modes" => "Game mode"
+    "upgrades" => "Upgrade", "ports" => "Port", "modes" => "Game mode", "guides" => "Guide"
   }.freeze
   GROUPS = { "food" => "Food", "supply" => "Supply", "tool" => "Tool", "treasure" => "Treasure", "station" => "Station", "fault" => "Fault" }.freeze
   PICTURE_LIMIT = 200_000
@@ -20,6 +20,7 @@ class Wiki < Jekyll::Generator
     @docs = site.pages.select { |p| p.html? || p.ext == ".md" } + site.documents
     site.data["changes"] = changes
     site.data["search"] = index
+    site.data["navboxes"] = navboxes
   end
 
   private
@@ -50,6 +51,9 @@ class Wiki < Jekyll::Generator
 
   def index
     names = @site.data["search_names"] || {}
+    lost = (names["pages"] || {}).keys - @docs.map(&:url)
+    raise "search_names.yml has pages that do not exist: #{lost.join(', ')}" if lost.any?
+
     base = @site.config["baseurl"].to_s
     list = @docs.reject { |d| d.data["sitemap"] == false || d.url == "/" }.map do |d|
       image = d.data["seo_image"] if d.data["seo_image_own"]
@@ -58,6 +62,32 @@ class Wiki < Jekyll::Generator
     end
     list += (names["sections"] || []).map { |s| { "t" => s["name"], "k" => "Section", "u" => base + s["url"] } }
     list + @site.data["achievements"]["data"].map { |a| { "t" => a["name"], "k" => "Achievement", "u" => "#{base}/achievements/##{a['slug']}", "d" => a["how"] } }
+  end
+
+  ROWS = {
+    "items" => ["kind", { "food" => "Food", "supply" => "Supplies", "tool" => "Tools", "treasure" => "Treasure", "toy" => "Recreation" }],
+    "clothing" => ["kind", { "outfit" => "Outfits", "hat" => "Hats" }],
+    "stations" => ["group", { "station" => "Stations", "fault" => "Faults", "crew" => "Crew" }]
+  }.freeze
+  NAMES = Seo::PARENT
+
+  # The folded box at the bottom of a page that lists its whole group, as rows of [label, pages]
+  def navboxes
+    @site.collections.reject { |name, c| name == "posts" || c.docs.empty? }.to_h do |name, collection|
+      docs = collection.docs.sort_by { |d| [d.data["order"] || 999, d.data["title"].to_s] }
+      rows =
+        if ROWS[name]
+          key, labels = ROWS[name]
+          docs.group_by { |d| labels.fetch(d.data[key]) }.sort_by { |label, _| labels.values.index(label) }
+        elsif name == "missions"
+          type = @site.data["missions"]["data"].to_h { |m| [m["id"], m["type_name"]] }
+          docs.group_by { |d| type[d.data["data_id"]] }.sort
+        elsif name == "weapons" then docs.group_by { |d| d.data["data_id"].start_with?("Mine") ? "Mines" : "Torpedoes" }.to_a
+        elsif name == "units" then docs.group_by { |d| d.data["data_id"].start_with?("Enemy", "Underwater") ? "Hostile" : d.data["data_id"].start_with?("Civil") ? "Civilian" : "Other" }.to_a
+        else [[nil, docs]]
+        end
+      [name, { "name" => NAMES[name][0], "url" => NAMES[name][1], "rows" => rows }]
+    end
   end
 
   # Commits, newest first, with the wiki pages each one touched
@@ -83,7 +113,7 @@ end
 module WikiPages
   MARK = %r{<!--body-->(.*)<!--/body-->}m
   TOC_FROM = 4
-  NOT_SOURCES = %w[/ /sitemap/ /changes/ /search/ /404.html /compare/].freeze
+  NOT_SOURCES = %w[/ /sitemap/ /changes/ /search/ /404.html /compare/ /categories/ /versions/ /data/].freeze
 
   module_function
 
@@ -93,11 +123,14 @@ module WikiPages
     by_url = docs.to_h { |d| [d.url, d] }
     links = Hash.new { |h, k| h[k] = [] }
     docs.each do |d|
-      next if NOT_SOURCES.include?(d.url) || d.data["layout"] == "category"
+      next if NOT_SOURCES.include?(d.url) || %w[category].include?(d.data["layout"])
 
       targets(d.output[MARK, 1], base).each { |u| links[u] << d if by_url[u] && u != d.url }
     end
+    boxes = site.data["navboxes"].transform_values { |b| navbox(b, base) }
     docs.each do |d|
+      box = boxes[d.collection.label].to_s.sub(%(<a href="#{base}#{d.url}">)) { |a| a.sub(">", ' aria-current="page">') } if d.respond_to?(:collection)
+      d.output = d.output.sub("<!--navbox-->") { box.to_s }
       d.output = d.output.sub(MARK) { headings($1, d.url) }
       d.output = d.output.sub("<!--links-->") { backlinks(links[d.url], base) }
     end
@@ -114,6 +147,13 @@ module WikiPages
 
     rows = from.sort_by { |d| d.data["title"].to_s.downcase }.map { |d| %(<li><a href="#{base}#{d.url}">#{CGI.escapeHTML(d.data['title'].to_s)}</a></li>) }
     %(<details class="fold"><summary>What links here (#{from.size})</summary><ul class="sitelist">#{rows.join}</ul></details>)
+  end
+
+  def navbox(box, base)
+    rows = box["rows"].map do |label, docs|
+      %(<div>#{"<dt>#{label}</dt>" if label}<dd>#{docs.map { |d| %(<a href="#{base}#{d.url}">#{CGI.escapeHTML(d.data['title'].to_s)}</a>) }.join(' ')}</dd></div>)
+    end
+    %(<details class="fold navbox"><summary>#{box['name']}</summary><dl>#{rows.join}</dl></details>)
   end
 
   def headings(html, url)

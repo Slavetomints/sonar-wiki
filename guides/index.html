@@ -1,0 +1,7 @@
+---
+layout: default
+title: Guides
+description: "Short S.O.N.A.R. guides built on the game's own numbers: first voyage, stealth, money, damage control, grades and solo play."
+---
+<h1>Guides</h1>
+<ul class="found">{% assign gs = site.guides | sort: "order" %}{% for g in gs %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a><p>{{ g.description }}</p></li>{% endfor %}</ul>

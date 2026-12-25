@@ -1,0 +1,9 @@
+---
+layout: default
+title: Categories
+description: "Every category on the S.O.N.A.R. Wiki: missions by type, difficulty and target, unlocks by level, treasure, upgrades and more."
+---
+<h1>Categories</h1>
+{% assign gs = site.data.categories | group_by: "group" %}{% for g in gs %}<h2>{{ g.name }}</h2>
+<ul class="sitelist">{% for c in g.items %}<li><a href="{{ c.url | relative_url }}">{{ c.title }}</a> ({{ c.size }})</li>{% endfor %}</ul>
+{% endfor %}

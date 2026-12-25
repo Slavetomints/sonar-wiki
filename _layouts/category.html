@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+{% if page.members[0].collection == "missions" %}<ul class="sitelist">{% for d in page.members %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a></li>{% endfor %}</ul>
+{% else %}<ul class="tiles">{% for d in page.members %}<li><a href="{{ d.url | relative_url }}"><span><img src="{{ d.seo_image | relative_url }}" alt="" width="84" height="84" loading="lazy"></span>{{ d.title }}</a></li>{% endfor %}</ul>{% endif %}

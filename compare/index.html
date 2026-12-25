@@ -1,0 +1,23 @@
+---
+layout: default
+title: Compare
+seo_title: "Compare weapons, units and submarines"
+description: "Put S.O.N.A.R. weapons, ships, creatures and submarines side by side and compare damage, range, health, speed, detection and price."
+---
+<h1>Compare</h1>
+{% assign ws = site.weapons | sort: "order" %}{% assign us = site.units | sort: "order" %}{% assign ss = site.data.submarines.data %}
+<div class="console" id="ctype"><fieldset><legend>Show</legend><label><input type="radio" name="ctype" value="weapons" checked><span>Weapons</span></label><label><input type="radio" name="ctype" value="units"><span>Units</span></label><label><input type="radio" name="ctype" value="submarines"><span>Submarines</span></label></fieldset></div>
+<section class="cmp" id="weapons"><h2>Weapons</h2><div class="picks">{% for p in ws %}<label><input type="checkbox" value="{{ p.slug }}"> {{ p.title }}</label>{% endfor %}</div>
+<div class="scroll"><table class="data"><thead><tr><th></th>{% for p in ws %}<th data-c="{{ p.slug }}"><img src="{{ '/assets/img/weapons/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="72" height="72"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></th>{% endfor %}</tr></thead><tbody>
+{% assign rows = "Damage:damage,Blast radius:blast_radius,Range:max_range,Speed:speed,Turn rate:turn_rate,Seeker range:seeker_range,Price:price" | split: "," %}{% for r in rows %}{% assign q = r | split: ":" %}{% assign key = q[1] %}<tr><td>{{ q[0] }}</td>{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}<td data-c="{{ p.slug }}">{% if key == "price" %}{% include coin.html n=w.price %}{% else %}{{ w[key] | default: "None" }}{% endif %}</td>{% endfor %}</tr>
+{% endfor %}{% for t in us %}{% if t.data_id != "Whale" %}{% assign u = site.data.units.data | where: "id", t.data_id | first %}<tr><td>Hits to destroy {{ t.title }}</td>{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}<td data-c="{{ p.slug }}">{{ u.base_health | divided_by: w.damage | ceil }}</td>{% endfor %}</tr>
+{% endif %}{% endfor %}</tbody></table></div></section>
+<section class="cmp" id="units"><h2>Units</h2><div class="picks">{% for p in us %}<label><input type="checkbox" value="{{ p.slug }}"> {{ p.title }}</label>{% endfor %}</div>
+<div class="scroll"><table class="data"><thead><tr><th></th>{% for p in us %}<th data-c="{{ p.slug }}"><img src="{{ '/assets/img/units/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="72" height="72"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></th>{% endfor %}</tr></thead><tbody>
+{% assign rows = "Health:base_health,Top speed:max_forward_speed,Vertical speed:max_vertical_speed,Turn rate:max_turn_rate,Detection radius:detection_radius,Default depth:cruise_depth,Open world reward:base_reward" | split: "," %}{% for r in rows %}{% assign q = r | split: ":" %}{% assign key = q[1] %}<tr><td>{{ q[0] }}</td>{% for p in us %}{% assign u = site.data.units.data | where: "id", p.data_id | first %}<td data-c="{{ p.slug }}">{% if u[key] %}{% if key == "base_reward" %}{% include coin.html n=u.base_reward %}{% elsif key == "detection_radius" %}{{ u[key] | round: 2 }}{% elsif key == "cruise_depth" %}{{ u[key] | round }} m{% else %}{{ u[key] }}{% endif %}{% else %}None{% endif %}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div></section>
+<section class="cmp" id="submarines"><h2>Submarines</h2><div class="picks">{% for s in ss %}<label><input type="checkbox" value="{{ s.id }}"> {{ s.name }}</label>{% endfor %}</div>
+<div class="scroll"><table class="data"><thead><tr><th></th>{% for s in ss %}<th data-c="{{ s.id }}"><a href="{{ '/submarines/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a></th>{% endfor %}</tr></thead><tbody>
+{% assign rows = "Crew:crew,Rooms:rooms,Torpedo tubes:torpedo_tubes,Engines:engines" | split: "," %}{% for r in rows %}{% assign q = r | split: ":" %}{% assign key = q[1] %}<tr><td>{{ q[0] }}</td>{% for s in ss %}<td data-c="{{ s.id }}">{{ s[key] }}</td>{% endfor %}</tr>
+{% endfor %}{% for x in ss[0].slots %}{% assign key = x[0] %}<tr><td>{{ key }} storage</td>{% for s in ss %}<td data-c="{{ s.id }}">{{ s.slots[key] }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div></section>

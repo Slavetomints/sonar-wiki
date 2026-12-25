@@ -315,3 +315,40 @@ if (pictures.length) {
     if (e.key === 'ArrowLeft') show(at - 1);
   });
 }
+
+// copy buttons
+$$('[data-copy]').forEach(b => b.addEventListener('click', () => {
+  navigator.clipboard?.writeText($(b.dataset.copy).textContent).then(() => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1500); }, () => {});
+}));
+
+// compare page. The choice is kept after the # so it can be shared: #units=whale,enemy-frigate
+const kinds = $$('.cmp');
+if (kinds.length) {
+  const START = { weapons: ['mk-3-torpedo', 'heavy-breaker-torpedo'], units: ['enemy-frigate', 'enemy-destroyer'], submarines: ['blackfin', 'triton'] };
+  const MOST = 4;
+  const picked = s => $$('input', s).filter(i => i.checked).map(i => i.value);
+  const draw = s => {
+    const on = picked(s);
+    $$('[data-c]', s).forEach(c => { c.hidden = !on.includes(c.dataset.c); });
+    $$('input', s).forEach(i => { i.disabled = !i.checked && on.length >= MOST; });
+    $('.scroll', s).hidden = !on.length;
+  };
+  const read = () => {
+    const [kind, list] = decodeURIComponent(location.hash.slice(1)).split('=');
+    const now = START[kind] ? kind : 'weapons';
+    for (const s of kinds) {
+      const asked = s.id === kind ? (list ?? '').split(',').filter(v => $$('input', s).some(i => i.value === v)).slice(0, MOST) : [];
+      const want = asked.length ? asked : START[s.id];
+      $$('input', s).forEach(i => { i.checked = want.includes(i.value); });
+      s.hidden = s.id !== now;
+      draw(s);
+    }
+    $(`[name=ctype][value=${now}]`).checked = true;
+  };
+  const save = s => history.replaceState(null, '', `#${s.id}=${picked(s).join(',')}`);
+  kinds.forEach(s => s.addEventListener('change', () => { draw(s); save(s); }));
+  $('#ctype').addEventListener('change', e => { kinds.forEach(s => { s.hidden = s.id !== e.target.value; }); save($(`#${e.target.value}`)); });
+  addEventListener('hashchange', read);
+  addEventListener('pageshow', read);
+  read();
+}

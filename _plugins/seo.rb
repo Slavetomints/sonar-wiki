@@ -12,7 +12,7 @@ class Seo < Jekyll::Generator
     "items" => ["Items", "/items/"], "clothing" => ["Clothing", "/clothing/"], "upgrades" => ["Upgrades", "/upgrades/"],
     "stations" => ["Stations and faults", "/stations/"], "ports" => ["Ports", "/ports/"], "modes" => ["Game modes", "/modes/"],
     "missions" => ["Missions", "/missions/"], "submarines" => ["Submarines", "/submarines/"],
-    "weapons" => ["Weapons", "/weapons/"], "units" => ["Units", "/units/"]
+    "weapons" => ["Weapons", "/weapons/"], "units" => ["Units", "/units/"], "guides" => ["Guides", "/guides/"]
   }.freeze
   SECTION = { "food" => ["Food and supplies", "/food/"], "supply" => ["Food and supplies", "/food/"], "treasure" => ["Treasure", "/treasure/"] }.freeze
 
@@ -118,6 +118,7 @@ class Seo < Jekyll::Generator
 
     label = page.respond_to?(:collection) ? page.collection.label : nil
     trail = [PARENT[label]].compact
+    trail << ["Categories", "/categories/"] if page.data["layout"] == "category"
     trail << SECTION[page.data["kind"]] if label == "items" && SECTION[page.data["kind"]]
     trail << [name, page.url]
   end
