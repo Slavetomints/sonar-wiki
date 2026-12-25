@@ -1,0 +1,105 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "name": "Corsair Chest",
+   "text": "An old pirate chest packed with treasure plundered from the depths.",
+   "value": 11300
+  },
+  {
+   "name": "Chronodium",
+   "text": "A strange mineral capable of storing energy that defies the laws of time.",
+   "value": 7300
+  },
+  {
+   "name": "Enemy Prototype",
+   "text": "A prototype of enemy technology, still shrouded in secrets and experimental parts.",
+   "value": null
+  },
+  {
+   "name": "Enemy Satellite",
+   "text": "It fell from the sky and ended up on the ocean floor. Surprisingly, some of its technology is still active.",
+   "value": null
+  },
+  {
+   "name": "Kraken Egg",
+   "text": "A huge egg of unknown origin. Something is moving inside.",
+   "value": 14200
+  },
+  {
+   "name": "Enemy Ammo Crate",
+   "text": "A perfectly sealed crate of enemy ammunition, ready to use.",
+   "value": null
+  },
+  {
+   "name": "Lost Chest",
+   "text": "A small chest lost in the depths. You never know what it might be hiding.",
+   "value": 11300
+  },
+  {
+   "name": "Chest",
+   "text": "An old chest found beneath the sea. Its contents remain a mystery.",
+   "value": 11300
+  },
+  {
+   "name": "Barrel",
+   "text": "An old barrel sunk on the seabed. It may still hold something valuable.",
+   "value": 11300
+  },
+  {
+   "name": "Sapphire",
+   "text": "Flawless blue, natural sparkle, and a downright indecent value for a stone.",
+   "value": 4600
+  },
+  {
+   "name": "Emerald",
+   "text": "A brilliant green gem, as beautiful as it is hard to find at these depths.",
+   "value": 6000
+  },
+  {
+   "name": "Tourmaline",
+   "text": "A vividly colored crystal that seems to capture light even in the dark.",
+   "value": 6000
+  },
+  {
+   "name": "Fluorite",
+   "text": "A translucent crystal with violet hues, strangely luminous underwater.",
+   "value": 4600
+  },
+  {
+   "name": "Rose Quartz",
+   "text": "A delicate pink crystal, shaped over centuries by the forces of the ocean.",
+   "value": 7300
+  },
+  {
+   "name": "Mossy Ore",
+   "text": "A strange mineral covered in verdigris that has remained hidden for centuries.",
+   "value": 7300
+  },
+  {
+   "name": "Gold",
+   "text": "A precious metal that has survived centuries beneath the ocean completely intact.",
+   "value": 4600
+  },
+  {
+   "name": "Azurite",
+   "text": "A mineral with an intense blue color, as deep as the waters hiding it.",
+   "value": 4600
+  },
+  {
+   "name": "Ruby",
+   "text": "A brilliant red gem, rare and valuable even in the depths.",
+   "value": 4600
+  },
+  {
+   "name": "Amethyst",
+   "text": "A beautiful violet crystal that seems to hold a glow of its own.",
+   "value": 4600
+  },
+  {
+   "name": "Obsidian",
+   "text": "A sharp black volcanic rock, born of fire and cooled by the sea.",
+   "value": 4600
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "n": 1,
+   "name": "Engines",
+   "icon": "engines",
+   "station": "engines",
+   "x": 40,
+   "goal": "Fill the fuel tanks and start the engines.",
+   "text": "To get the submarine moving, the engines need fuel. Check the tank levels, refill them if necessary, and make sure the engines are on."
+  },
+  {
+   "n": 2,
+   "name": "Snorkel",
+   "icon": "snorkel",
+   "station": "snorkel",
+   "x": 97,
+   "goal": "Use the snorkel to fill the air tank.",
+   "text": "While sailing at periscope depth, you can deploy the snorkel to draw in outside air and refill the submarine's air reserve. You'll need this reserve when you dive and no longer have access to surface air."
+  },
+  {
+   "n": 3,
+   "name": "CO2 filters",
+   "icon": "filter",
+   "station": "snorkel",
+   "x": 156,
+   "goal": "Replace the depleted CO2 filter.",
+   "text": "When staying on the surface is too dangerous, the CO2 filters help keep the air inside the submarine breathable. The filters wear out with use, so you'll need to replace them when they're depleted."
+  },
+  {
+   "n": 4,
+   "name": "Dive control",
+   "icon": "dive-control",
+   "station": "dive-control",
+   "x": 211,
+   "goal": "Dive the submarine to a depth of 200.",
+   "text": "A submarine is made to dive. From this station, you can control the depth and take the vessel from the surface down into the ocean depths."
+  },
+  {
+   "n": 5,
+   "name": "Navigation",
+   "icon": "navigation",
+   "station": "navigation",
+   "x": 266,
+   "goal": "Place a waypoint on each marked point.",
+   "text": "Before setting off, we need to know where we're going. At the navigation station, you can plot a route and mark the points the submarine must pass through. The helmsman can then use it as a reference."
+  },
+  {
+   "n": 6,
+   "name": "Helm",
+   "icon": "helm",
+   "station": "helm",
+   "x": 324,
+   "goal": "Reach the marked waypoint.",
+   "text": "The helm controls the submarine's heading and speed. Use the route plotted at the navigation station as a reference and adjust your heading to keep the vessel on it."
+  },
+  {
+   "n": 7,
+   "name": "Sonar",
+   "icon": "sonar",
+   "station": "sonar",
+   "x": 380,
+   "goal": "Locate the contact, identify its acoustic signature, and label it correctly.",
+   "text": "Active sonar lets you detect contacts in the water, both friendly and hostile. Aim the sonar at a contact and compare its acoustic signature with the available references. When you find a match, you can identify the contact for the rest of the crew."
+  },
+  {
+   "n": 8,
+   "name": "Periscope",
+   "icon": "periscope",
+   "station": "periscope",
+   "x": 433,
+   "goal": "Use the periscope to locate the previously identified ship.",
+   "text": "At periscope depth, you can use the periscope to observe the surface. Locate contacts visually and compare their silhouette with the available references to confirm their identity."
+  },
+  {
+   "n": 9,
+   "name": "Loading torpedoes",
+   "icon": "weapons",
+   "station": "weapons",
+   "x": 489,
+   "goal": "Load 2 torpedoes into any of the tubes.",
+   "text": "The torpedo tubes can be loaded with different types of torpedoes and mines. Once loaded, these weapons will be available from the submarine's weapons system."
+  },
+  {
+   "n": 10,
+   "name": "Weapons",
+   "icon": "weapons",
+   "station": "weapons",
+   "x": 544,
+   "goal": "Select a loaded tube and use the torpedoes to sink the target.",
+   "text": "From the weapons system, you can use the torpedoes loaded in the submarine's tubes. Select an available tube, aim at the target, and fire."
+  },
+  {
+   "n": 11,
+   "name": "Recovery tube",
+   "icon": "recovery-tube",
+   "station": "recovery-tube",
+   "x": 659,
+   "goal": "Retrieve the training object.",
+   "text": "The recovery station lets you operate the controls to retrieve objects from the seabed, such as treasure or strategic wreckage from other submarines, depending on the mission objectives."
+  },
+  {
+   "n": 12,
+   "name": "Diagnostics",
+   "icon": "diagnostics",
+   "station": "diagnostics",
+   "x": 715,
+   "goal": "Locate and open all sections showing an active fault.",
+   "text": "The diagnostics station shows where a fault has occurred and what type it is. When a problem occurs on board, the system will trigger an alarm. Check the panel to quickly locate the fault."
+  },
+  {
+   "n": 13,
+   "name": "Fire",
+   "icon": "fire",
+   "station": "fire",
+   "x": 773,
+   "goal": "Use the fire extinguisher to put out the fire.",
+   "text": "Fires must be put out before they spread. Equip a fire extinguisher, aim at the flames, and hold the action button until the fire is out."
+  },
+  {
+   "n": 14,
+   "name": "Pipe leak",
+   "icon": "pipe",
+   "station": "pipe-leak",
+   "x": 830,
+   "goal": "Repair the pipe leak with the wrench.",
+   "text": "Damaged pipes can cause water to leak into the submarine. Equip the wrench, approach the fault, and hold the action button until the repair is complete."
+  },
+  {
+   "n": 15,
+   "name": "Hull breach",
+   "icon": "hull",
+   "station": "hull-breach",
+   "x": 889,
+   "goal": "Use the blowtorch to seal the hull breach.",
+   "text": "A hull breach will allow water to quickly enter the submarine. Equip the blowtorch, aim at the breach, and hold the action button until it is fully sealed."
+  },
+  {
+   "n": 16,
+   "name": "Flooding",
+   "icon": "pump",
+   "station": "flooding",
+   "x": 960,
+   "goal": "Use the bilge pump until the flooded area is drained.",
+   "text": "After a leak, part of a room may be flooded. Each compartment has a bilge pump that can remove accumulated water."
+  }
+ ]
+}

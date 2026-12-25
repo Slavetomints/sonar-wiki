@@ -1,0 +1,107 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": "Treasure1",
+      "name": "Corsair Chest",
+      "category": "crate",
+      "reward": 11300
+    },
+    {
+      "id": "Treasure2",
+      "name": "Chronodium",
+      "category": "tier1",
+      "reward": 7300
+    },
+    {
+      "id": "Treasure5",
+      "name": "Kraken Egg",
+      "category": "egg",
+      "reward": 14200
+    },
+    {
+      "id": "Treasure7",
+      "name": "Lost Chest",
+      "category": "crate",
+      "reward": 11300
+    },
+    {
+      "id": "Treasure8",
+      "name": "Chest",
+      "category": "crate",
+      "reward": 11300
+    },
+    {
+      "id": "Treasure9",
+      "name": "Barrel",
+      "category": "crate",
+      "reward": 11300
+    },
+    {
+      "id": "Treasure10",
+      "name": "Sapphire",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure11",
+      "name": "Emerald",
+      "category": "tier2",
+      "reward": 6000
+    },
+    {
+      "id": "Treasure12",
+      "name": "Tourmaline",
+      "category": "tier2",
+      "reward": 6000
+    },
+    {
+      "id": "Treasure13",
+      "name": "Fluorite",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure14",
+      "name": "Rose Quartz",
+      "category": "tier1",
+      "reward": 7300
+    },
+    {
+      "id": "Treasure15",
+      "name": "Mossy Ore",
+      "category": "tier1",
+      "reward": 7300
+    },
+    {
+      "id": "Treasure16",
+      "name": "Gold",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure17",
+      "name": "Azurite",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure18",
+      "name": "Ruby",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure19",
+      "name": "Amethyst",
+      "category": "tier3",
+      "reward": 4600
+    },
+    {
+      "id": "Treasure20",
+      "name": "Obsidian",
+      "category": "tier3",
+      "reward": 4600
+    }
+  ]
+}

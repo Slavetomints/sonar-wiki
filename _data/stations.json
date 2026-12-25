@@ -1,0 +1,287 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": "helm",
+   "name": "Helm",
+   "where": "Control Room, upper deck",
+   "job": "Steers the submarine and sets its speed.",
+   "how": [
+    "Shows the route plotted at Navigation.",
+    "The screen also shows how much noise the submarine is making."
+   ],
+   "numbers": [
+    [
+     "Top speed at cruise power",
+     "5"
+    ],
+    [
+     "Top speed on overload",
+     "10"
+    ],
+    [
+     "Top speed on silent running",
+     "3.25"
+    ],
+    [
+     "Turn rate",
+     "20"
+    ]
+   ],
+   "note": "Top speed is set by the engine room. If one of the Blackfin's two engines stops, speed is halved.",
+   "icon": "helm",
+   "manual": 6,
+   "malt": "Manual page about silent running, showing the noise rings on the helm and dive screens"
+  },
+  {
+   "id": "dive-control",
+   "name": "Dive control",
+   "where": "Control Room, upper deck, next to the helm",
+   "job": "Takes the submarine up and down.",
+   "how": [
+    "The screen shows depth, noise and tagged contacts."
+   ],
+   "numbers": [
+    [
+     "Vertical speed",
+     "20"
+    ],
+    [
+     "Hull limit in Missions and Deathmatch",
+     "1,400 m"
+    ],
+    [
+     "Hull limit in Open World",
+     "400 m"
+    ],
+    [
+     "With High-Pressure Welds I",
+     "800 m"
+    ],
+    [
+     "With High-Pressure Welds II",
+     "1,400 m"
+    ]
+   ],
+   "icon": "dive-control"
+  },
+  {
+   "id": "navigation",
+   "name": "Navigation",
+   "where": "Control Room, upper deck, at the chart table",
+   "job": "Shows the map and plots routes.",
+   "how": [
+    "Waypoints placed here appear on the helm screen.",
+    "Depth contours around islands appear when zoomed in.",
+    "Contacts tagged by sonar or periscope appear here for everyone."
+   ],
+   "img": "navigation.webp",
+   "alt": "A crew member at the Navigation station chart table",
+   "img2": "navigation-screen.webp",
+   "alt2": "The Navigation screen with a waypoint, depth contours and an enemy marker",
+   "icon": "navigation"
+  },
+  {
+   "id": "sonar",
+   "name": "Sonar",
+   "where": "Control Room, upper deck",
+   "job": "Finds and identifies contacts by sound.",
+   "how": [
+    "Contacts are tagged by matching their sound pattern to a reference signature.",
+    "A tagged contact is visible at the helm, dive, navigation and weapons stations."
+   ],
+   "numbers": [
+    [
+     "Works underwater",
+     "Yes"
+    ],
+    [
+     "Adds noise",
+     "Yes, while active"
+    ]
+   ],
+   "manual": 12,
+   "malt": "Manual page listing the acoustic signature of every ship and creature",
+   "icon": "sonar"
+  },
+  {
+   "id": "periscope",
+   "name": "Periscope",
+   "where": "Control Room, upper deck, in the centre column",
+   "job": "Identifies ships by sight.",
+   "how": [
+    "Works at periscope depth.",
+    "Ships are tagged by matching their outline to a reference picture.",
+    "The periscope makes no noise, but being on the surface does."
+   ],
+   "img": "periscope.webp",
+   "alt": "The periscope view of a burning enemy frigate, with the comparison reference below it",
+   "note": "On the Triton, torpedoes are also aimed and fired from the periscope.",
+   "icon": "periscope"
+  },
+  {
+   "id": "weapons",
+   "name": "Weapons",
+   "where": "Control Room, upper deck. Tubes are loaded in the torpedo rooms.",
+   "job": "Fires torpedoes, mines and decoys.",
+   "how": [
+    "Tubes are loaded by hand. The Blackfin has eight tubes, or four in Open World until the Expanded Torpedo Arsenal is bought. The Triton has four.",
+    "Decoys are used against incoming torpedoes."
+   ],
+   "img": "torpedo-room.webp",
+   "alt": "A crew member loading a torpedo into one of four stacked tubes",
+   "link": [
+    "Torpedoes and mines",
+    "/weapons/"
+   ],
+   "icon": "weapons"
+  },
+  {
+   "id": "diagnostics",
+   "name": "Diagnostics",
+   "where": "Control Room, upper deck",
+   "job": "Shows active faults.",
+   "how": [
+    "It names the room and the type of each fault.",
+    "It has eight pages: stealth, oxygen, engines, temperature, electric, fires, leaks and floods.",
+    "The stealth page breaks noise down by source."
+   ],
+   "numbers": [
+    [
+     "Submarine is lost with more than",
+     "20 faults"
+    ],
+    [
+     "In Deathmatch, more than",
+     "15 faults"
+    ]
+   ],
+   "icon": "diagnostics"
+  },
+  {
+   "id": "cameras",
+   "name": "Cameras",
+   "where": "Control Room, upper deck. Blackfin only.",
+   "job": "Shows the rest of the submarine on camera.",
+   "how": [
+    "The Blackfin has 14 cameras, one for every room except the Control Room."
+   ],
+   "note": "An upgrade in Open World. The crew member who spends longest here is named Voyeur at the end of the mission.",
+   "icon": "cameras"
+  },
+  {
+   "id": "recovery-tube",
+   "name": "Recovery tube",
+   "where": "Cargo Bay, lower deck on the Blackfin",
+   "job": "Pulls treasure up from the seabed.",
+   "how": [
+    "The submarine has to be over the target at the right depth.",
+    "The tube is lowered and held on the object until it is pulled in. Pull drops to a tenth when the tube points away from the object."
+   ],
+   "numbers": [
+    [
+     "Adds noise",
+     "Yes, while running"
+    ]
+   ],
+   "manual": 3,
+   "malt": "Manual page showing how to recover a sunken treasure",
+   "icon": "recovery-tube"
+  },
+  {
+   "id": "engines",
+   "name": "Engines",
+   "where": "Engine Room, lower deck on the Blackfin",
+   "job": "Supplies power and sets the top speed.",
+   "how": [
+    "One fuel can fills half a tank.",
+    "An engine that runs dry costs speed, power and electronics.",
+    "The submarine is lost if every engine is dry and there are no fuel cans left.",
+    "In Open World the Blackfin's power levers are upgrades. Engine Overdrive I adds the lever for engine 1 and Engine Overdrive II the one for engine 2."
+   ],
+   "table": true,
+   "numbers": [
+    [
+     "Full tank at cruise power",
+     "15 min"
+    ],
+    [
+     "Time on overload before overheating",
+     "25 s"
+    ],
+    [
+     "With Engine Overdrive II (Open World)",
+     "40 s"
+    ],
+    [
+     "Lockout after overheating",
+     "25 s"
+    ],
+    [
+     "Full cool-down",
+     "45 s"
+    ]
+   ],
+   "note": "The screen labels these levels 50%, 100% and 120%. The game code uses 65%, 100% and 200% for speed.",
+   "icon": "engines"
+  },
+  {
+   "id": "snorkel",
+   "name": "Snorkel and CO2 filters",
+   "where": "Oxygen Filtration, upper deck. In the Control Room on the Triton.",
+   "job": "Keeps the air breathable.",
+   "how": [
+    "Near the surface, the raised snorkel fills the air tank.",
+    "Below that, air comes from the tank and the filters. A used-up filter turns dark.",
+    "The crew slows down when the air runs out. After 60 seconds without air the submarine is lost."
+   ],
+   "numbers": [
+    [
+     "Snorkel works down to about",
+     "45 m"
+    ],
+    [
+     "Filling an empty tank",
+     "10 s"
+    ],
+    [
+     "Full tank lasts",
+     "10 min"
+    ],
+    [
+     "One filter lasts",
+     "5 min"
+    ]
+   ],
+   "note": "In Open World the Blackfin's snorkel is an upgrade. The Triton always has one, but it has no filters and must surface when its tank is empty.",
+   "manual": 8,
+   "malt": "Manual page about CO2 filters, the snorkel and refuelling",
+   "icon": "snorkel"
+  },
+  {
+   "id": "super-station",
+   "icon": "console",
+   "name": "Command console",
+   "where": "Control Room, Triton only",
+   "job": "Helm, dive control and sonar in one seat.",
+   "how": [
+    "It has the steering wheel, the dive lever, the sonar dial and a map view from above."
+   ]
+  },
+  {
+   "id": "lights",
+   "icon": "",
+   "name": "Lights",
+   "where": "Control Room, Triton only",
+   "job": "Changes the colour of the lights.",
+   "how": [
+    "Three buttons: blue for stealth, neutral, and red for emergencies.",
+    "An upgrade in Open World."
+   ],
+   "link": [
+    "Lighting Station upgrade",
+    "/upgrades/"
+   ]
+  }
+ ]
+}

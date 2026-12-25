@@ -1,0 +1,14 @@
+---
+layout: default
+title: Submarines
+description: The S-6 Blackfin and S-2 Triton compared.
+---
+{% assign a = site.data.submarines.data[0] %}{% assign b = site.data.submarines.data[1] %}
+<h1>Submarines</h1>
+<table class="data compare"><thead><tr><td></td>{% for s in site.data.submarines.data %}<th><a href="{{ '/submarines/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}<img class="sidehull" src="{{ '/assets/img/plans/' | append: s.id | append: '-side.webp' | relative_url }}" alt=""></a></th>{% endfor %}</tr></thead><tbody>
+<tr><td>Players</td><td>{{ a.crew }}</td><td>{{ b.crew }}</td></tr>
+<tr><td>Torpedo tubes</td><td>{{ a.torpedo_tubes }}</td><td>{{ b.torpedo_tubes }}</td></tr>
+<tr><td>Engines</td><td>{{ a.engines }}</td><td>{{ b.engines }}</td></tr>
+<tr><td>Rooms</td><td>{{ a.rooms }}</td><td>{{ b.rooms }}</td></tr>
+{% for x in a.slots %}{% assign k = x[0] %}<tr><td>{{ k | replace: "Medkits", "Medkit" | replace: "Filters", "Filter" | replace: "Decoys", "Decoy" }} slots</td><td>{{ x[1] }}</td><td>{{ b.slots[k] }}</td></tr>{% endfor %}
+</tbody></table>

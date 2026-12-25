@@ -1,0 +1,30 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": "Fuel",
+      "name": "Fuel can",
+      "price": 500
+    },
+    {
+      "id": "Filter",
+      "name": "Filter",
+      "price": 400
+    },
+    {
+      "id": "Medikit",
+      "name": "Medkit",
+      "price": 100
+    },
+    {
+      "id": "CoffeEmpty",
+      "name": "Cup",
+      "price": 25
+    },
+    {
+      "id": "Decoy",
+      "name": "Decoy",
+      "price": 75
+    }
+  ]
+}

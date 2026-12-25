@@ -1,0 +1,645 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": 1,
+   "name": "Port Velmar",
+   "slug": "port-velmar",
+   "sector": "C3",
+   "x": 98.1,
+   "z": -127.4,
+   "routes": [
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 2136,
+     "min": 7.1
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 2812,
+     "min": 9.4
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 3451,
+     "min": 11.5
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 4097,
+     "min": 13.7
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 4269,
+     "min": 14.2
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 4485,
+     "min": 14.9
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 6440,
+     "min": 21.5
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 6561,
+     "min": 21.9
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 6695,
+     "min": 22.3
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Port Sorev",
+   "slug": "port-sorev",
+   "sector": "C4",
+   "x": -523.9,
+   "z": -2170.8,
+   "routes": [
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 2136,
+     "min": 7.1
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 2460,
+     "min": 8.2
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 2967,
+     "min": 9.9
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 3968,
+     "min": 13.2
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 4759,
+     "min": 15.9
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 4933,
+     "min": 16.4
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 5715,
+     "min": 19.1
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 7929,
+     "min": 26.4
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 8415,
+     "min": 28.1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Port Torven",
+   "slug": "port-torven",
+   "sector": "B2",
+   "x": -2157.2,
+   "z": 2484.2,
+   "routes": [
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 3262,
+     "min": 10.9
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 3451,
+     "min": 11.5
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 3634,
+     "min": 12.1
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 4442,
+     "min": 14.8
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 4933,
+     "min": 16.4
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 6477,
+     "min": 21.6
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 6955,
+     "min": 23.2
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 7496,
+     "min": 25.0
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 10012,
+     "min": 33.4
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Port Narvikon",
+   "slug": "port-narvikon",
+   "sector": "A3",
+   "x": -4148.9,
+   "z": -555.9,
+   "routes": [
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 3634,
+     "min": 12.1
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 3963,
+     "min": 13.2
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 3968,
+     "min": 13.2
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 4269,
+     "min": 14.2
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 5191,
+     "min": 17.3
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 6761,
+     "min": 22.5
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 6917,
+     "min": 23.1
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 9667,
+     "min": 32.2
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 10043,
+     "min": 33.5
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Port Karsen",
+   "slug": "port-karsen",
+   "sector": "D2",
+   "x": 2218.2,
+   "z": 1719.2,
+   "routes": [
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 2812,
+     "min": 9.4
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 3658,
+     "min": 12.2
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 4442,
+     "min": 14.8
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 4759,
+     "min": 15.9
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 5494,
+     "min": 18.3
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 6761,
+     "min": 22.5
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 7148,
+     "min": 23.8
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 7207,
+     "min": 24.0
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 7434,
+     "min": 24.8
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Port Ulmar",
+   "slug": "port-ulmar",
+   "sector": "B5",
+   "x": -2176.3,
+   "z": -3992.9,
+   "routes": [
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 2460,
+     "min": 8.2
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 3963,
+     "min": 13.2
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 4158,
+     "min": 13.9
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 4485,
+     "min": 14.9
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 6477,
+     "min": 21.6
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 6656,
+     "min": 22.2
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 7207,
+     "min": 24.0
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 8948,
+     "min": 29.8
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 10865,
+     "min": 36.2
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Port Rostan",
+   "slug": "port-rostan",
+   "sector": "D5",
+   "x": 1976.0,
+   "z": -3769.0,
+   "routes": [
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 2751,
+     "min": 9.2
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 2967,
+     "min": 9.9
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 4097,
+     "min": 13.7
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 4158,
+     "min": 13.9
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 5494,
+     "min": 18.3
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 6917,
+     "min": 23.1
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 7496,
+     "min": 25.0
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 8736,
+     "min": 29.1
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 10672,
+     "min": 35.6
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Port Orvik",
+   "slug": "port-orvik",
+   "sector": "A1",
+   "x": -4629.4,
+   "z": 4612.6,
+   "routes": [
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 3262,
+     "min": 10.9
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 5191,
+     "min": 17.3
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 6695,
+     "min": 22.3
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 7434,
+     "min": 24.8
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 7929,
+     "min": 26.4
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 8948,
+     "min": 29.8
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 9096,
+     "min": 30.3
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 10672,
+     "min": 35.6
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 13247,
+     "min": 44.2
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Port Iskar",
+   "slug": "port-iskar",
+   "sector": "E1",
+   "x": 4466.6,
+   "z": 4604.4,
+   "routes": [
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 3658,
+     "min": 12.2
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 6440,
+     "min": 21.5
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 6955,
+     "min": 23.2
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 8415,
+     "min": 28.1
+    },
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 8736,
+     "min": 29.1
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 9096,
+     "min": 30.3
+    },
+    {
+     "name": "Port Xaren",
+     "slug": "port-xaren",
+     "dist": 9696,
+     "min": 32.3
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 10043,
+     "min": 33.5
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 10865,
+     "min": 36.2
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Port Xaren",
+   "slug": "port-xaren",
+   "sector": "E5",
+   "x": 4387.9,
+   "z": -5091.7,
+   "routes": [
+    {
+     "name": "Port Rostan",
+     "slug": "port-rostan",
+     "dist": 2751,
+     "min": 9.2
+    },
+    {
+     "name": "Port Sorev",
+     "slug": "port-sorev",
+     "dist": 5715,
+     "min": 19.1
+    },
+    {
+     "name": "Port Velmar",
+     "slug": "port-velmar",
+     "dist": 6561,
+     "min": 21.9
+    },
+    {
+     "name": "Port Ulmar",
+     "slug": "port-ulmar",
+     "dist": 6656,
+     "min": 22.2
+    },
+    {
+     "name": "Port Karsen",
+     "slug": "port-karsen",
+     "dist": 7148,
+     "min": 23.8
+    },
+    {
+     "name": "Port Narvikon",
+     "slug": "port-narvikon",
+     "dist": 9667,
+     "min": 32.2
+    },
+    {
+     "name": "Port Iskar",
+     "slug": "port-iskar",
+     "dist": 9696,
+     "min": 32.3
+    },
+    {
+     "name": "Port Torven",
+     "slug": "port-torven",
+     "dist": 10012,
+     "min": 33.4
+    },
+    {
+     "name": "Port Orvik",
+     "slug": "port-orvik",
+     "dist": 13247,
+     "min": 44.2
+    }
+   ]
+  }
+ ]
+}

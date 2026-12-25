@@ -1,0 +1,21 @@
+---
+layout: default
+title: Gallery
+description: Posters, graffiti, signs, the full crew manual and official screenshots from S.O.N.A.R.
+---
+<h1>Gallery</h1>
+<p class="dim">All artwork belongs to Abylight. <a href="{{ site.studio_url }}">Official S.O.N.A.R. page</a>.</p>
+<h2 id="posters">Posters</h2>
+<div class="wall">{% assign ps = "red-movember|The Hunt for Red Movember|512|1024,only-sub-vibes|Only Sub Vibes|512|1024,respawn|Respawn? Not down here|512|1024,co2-filters|Replace CO2 scrubber filters|512|1024,first-aid|Injured? Get first aid|512|1024,cook-before-eating|Cook before eating|512|1024,this-is-fine|This is fine|512|512,distracted-sailor|The distracted sailor|1024|512" | split: "," %}
+{% for x in ps %}{% assign q = x | split: "|" %}<figure><a href="{{ '/assets/img/posters/' | append: q[0] | append: '.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/posters/' | append: q[0] | append: '.webp' | relative_url }}" alt="Poster: {{ q[1] }}" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption>{{ q[1] }}</figcaption></figure>{% endfor %}</div>
+<h2 id="graffiti">Graffiti and signs</h2>
+<div class="wall flat"><figure><a class="light" href="{{ '/assets/img/posters/graffiti.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/posters/graffiti.webp' | relative_url }}" alt="Sheet of graffiti, including No Wi-Fi, Abyss inside, and Bro, it's just pressure" width="512" height="512"></a><figcaption>Graffiti sheet</figcaption></figure>
+<figure><a class="light" href="{{ '/assets/img/posters/signs.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/posters/signs.webp' | relative_url }}" alt="Sheet of warning signs for high voltage, high pressure and restricted areas" width="1024" height="1024"></a><figcaption>Warning signs</figcaption></figure></div>
+<h2 id="manual">The crew manual</h2>
+<p class="prose">All 13 spreads of the in-game manual.</p>
+<div class="wall wide">{% assign ms = "Controls,Game objective,Sunken treasures recovery,Threat identification,Combat,Silent running,Character status,Submarine maintenance,Electrical repairs,Leak repairs,Weapon categories,Unit types and acoustic signatures,Food types" | split: "," %}
+{% for m in ms %}<figure><a href="{{ '/assets/img/manual/' | append: forloop.index | append: '.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/manual/' | append: forloop.index | append: '.webp' | relative_url }}" alt="Manual spread: {{ m }}" width="1600" height="800"></a><figcaption>{{ m }}</figcaption></figure>{% endfor %}</div>
+<h2 id="screenshots">Official screenshots</h2>
+<p class="prose">From Abylight's press kit.</p>
+<div class="wall wide">{% assign ss = "key-art|Key art|1232|706,navigation|Navigation station|1400|788,torpedo-room|Loading a torpedo|1400|788,leaks|Fixing pipe leaks|1400|788,navigation-screen|Navigation screen|1400|788,common-room|Common Room|1400|788,periscope|Periscope|1400|788,galley|Galley|1400|788,manual|Reading the manual|1400|788" | split: "," %}
+{% for x in ss %}{% assign q = x | split: "|" %}<figure><a href="{{ '/assets/img/press/' | append: q[0] | append: '.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/press/' | append: q[0] | append: '.webp' | relative_url }}" alt="{{ q[1] }}" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption>{{ q[1] }}</figcaption></figure>{% endfor %}</div>

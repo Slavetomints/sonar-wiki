@@ -1,0 +1,1 @@
+<span class="coin">{% assign coin_s = include.n | append: "" %}{% assign coin_len = coin_s | size %}{% if coin_len > 3 %}{% assign coin_cut = coin_len | minus: 3 %}{{ coin_s | slice: 0, coin_cut }},{{ coin_s | slice: coin_cut, 3 }}{% else %}{{ coin_s }}{% endif %}<img src="{{ '/assets/img/ui/coin.webp' | relative_url }}" alt=" coins" width="20" height="20"></span>

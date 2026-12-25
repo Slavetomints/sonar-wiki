@@ -1,0 +1,1 @@
+{% if include.s %}{% assign time_m = include.s | divided_by: 60 %}{% assign time_s = include.s | modulo: 60 %}{{ time_m }}:{% if time_s < 10 %}0{% endif %}{{ time_s }}{% endif %}

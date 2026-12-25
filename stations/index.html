@@ -1,0 +1,48 @@
+---
+layout: default
+title: Stations
+description: Stations on the S.O.N.A.R. submarines, with locations, functions and stats. Also covers faults and repairs.
+---
+<h1>Stations</h1>
+<ul class="iconnav">{% for s in site.data.stations.data %}<li><a href="#{{ s.id }}">{% if s.icon != '' %}<img src="{{ '/assets/img/icons/' | append: s.icon | append: '.webp' | relative_url }}" alt="" width="36" height="36">{% endif %}{{ s.name }}</a></li>{% endfor %}</ul>
+{% for s in site.data.stations.data %}
+<section class="station" id="{{ s.id }}">
+  <div class="prose">
+    <h2>{% if s.icon != '' %}<img src="{{ '/assets/img/icons/' | append: s.icon | append: '.webp' | relative_url }}" alt="" width="40" height="40">{% endif %}{{ s.name }}</h2>
+    <p class="dim">{{ s.where }}{% unless s.where contains 'only' or s.where contains '.' %}.{% endunless %}</p>
+    <p><strong>{{ s.job }}</strong></p>
+    <ul>{% for h in s.how %}<li>{{ h }}</li>{% endfor %}</ul>
+    {% if s.table %}<div class="scroll"><table class="data"><thead><tr><th>Power</th><th class="n">Top speed</th><th class="n">Fuel use</th><th class="n">Distance per tank</th></tr></thead><tbody>
+      <tr><td>Silent running</td><td class="n">3.25</td><td class="n">Half</td><td class="n">5,850</td></tr>
+      <tr><td>Cruise</td><td class="n">5</td><td class="n">Normal</td><td class="n">4,500</td></tr>
+      <tr><td>Overload</td><td class="n">10</td><td class="n">1.5 times</td><td class="n">6,000</td></tr></tbody></table></div>
+      <p class="dim">Distance is calculated from speed and fuel use, with every engine on the same setting.</p>{% endif %}
+    {% if s.note %}<p>{{ s.note }}</p>{% endif %}
+    {% if s.link %}<p><a href="{{ s.link[1] | relative_url }}">{{ s.link[0] }}</a></p>{% endif %}
+    {% if s.numbers %}<table class="data nums"><tbody>{% for n in s.numbers %}<tr><td>{{ n[0] }}</td><td class="n">{{ n[1] }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+  </div>
+  <div class="shots">{% if s.img %}<img loading="lazy" src="{{ '/assets/img/press/' | append: s.img | relative_url }}" alt="{{ s.alt }}" width="1400" height="788">{% endif %}{% if s.img2 %}<img loading="lazy" src="{{ '/assets/img/press/' | append: s.img2 | relative_url }}" alt="{{ s.alt2 }}" width="1400" height="788">{% endif %}{% if s.manual %}<img loading="lazy" src="{{ '/assets/img/manual/' | append: s.manual | append: '.webp' | relative_url }}" alt="{{ s.malt }}" width="1600" height="800">{% endif %}</div>
+</section>{% endfor %}
+<h2 id="faults" class="part">Faults</h2>
+<section class="station" id="fire"><div class="prose"><h3><img src="{{ '/assets/img/icons/fire.webp' | relative_url }}" alt="" width="40" height="40">Fire</h3>
+<p>Put out with a fire extinguisher from a tool rack. After burning for 10 seconds, a fire has a 10% chance to spread every second.</p><p>Tool racks are in the Upper Corridor (two) and the Cargo Bay on the Blackfin, and in the Control Room and Engine Room on the Triton. In Open World the Blackfin starts with one, in the Upper Corridor.</p></div>
+<div class="shots"><img loading="lazy" src="{{ '/assets/img/manual/9.webp' | relative_url }}" alt="Manual page about electrical faults and fires" width="1600" height="800"></div></section>
+<section class="station" id="fuses"><div class="prose"><h3><img src="{{ '/assets/img/icons/fuse.webp' | relative_url }}" alt="" width="40" height="40">Blown fuse</h3>
+<p>Shown by a red light and sparks on the breaker panel. The fuse is replaced with a new one from the shelf. A blown fuse can start a fire.</p><p>The Blackfin has eight fuse boxes and the Triton three.</p></div></section>
+<section class="station" id="pipe-leak"><div class="prose"><h3><img src="{{ '/assets/img/icons/pipe.webp' | relative_url }}" alt="" width="40" height="40">Pipe leak</h3>
+<p>Repaired with the wrench. A full repair takes about five seconds.</p></div>
+<div class="shots"><img loading="lazy" src="{{ '/assets/img/press/leaks.webp' | relative_url }}" alt="Two leaking pipes flooding a corridor while a crew member raises a wrench" width="1400" height="788"></div></section>
+<section class="station" id="hull-breach"><div class="prose"><h3><img src="{{ '/assets/img/icons/hull.webp' | relative_url }}" alt="" width="40" height="40">Hull breach</h3>
+<p>Sealed with the blowtorch. The wrench has no effect. A full repair takes about two and a half seconds.</p></div>
+<div class="shots"><img loading="lazy" src="{{ '/assets/img/manual/10.webp' | relative_url }}" alt="Manual page about leaks, hull breaches and water pumps" width="1600" height="800"></div></section>
+<section class="station" id="flooding"><div class="prose"><h3><img src="{{ '/assets/img/icons/pump.webp' | relative_url }}" alt="" width="40" height="40">Flooding</h3>
+<p>Every room has its own water pump, which drains the room while its button is held. The leak has to be sealed first. Water left in a room makes the submarine heavier and it starts to sink.</p></div></section>
+<section class="station" id="heat-and-noise"><div class="prose"><h3><img src="{{ '/assets/img/icons/fan.webp' | relative_url }}" alt="" width="40" height="40">Heat and noise</h3>
+<p>Turning the fans off lowers the noise and raises the temperature. Heat causes fires and blown fuses. The temperature is shown on a page of the Diagnostics station.</p>
+<p>Noise comes from the fans, the engines, the submarine's speed, the alarm, active sonar, the recovery tube and being on the surface.</p></div>
+<div class="shots"><img loading="lazy" src="{{ '/assets/img/manual/6.webp' | relative_url }}" alt="Manual page about silent running and fans" width="1600" height="800"></div></section>
+<h2 id="crew" class="part">Crew status</h2>
+<section class="station"><div class="prose">
+<table class="data nums"><tbody><tr><td>Full stamina lasts</td><td class="n">14.5 min</td></tr><tr><td>Full food bar lasts</td><td class="n">11.5 min</td></tr><tr><td>One coffee gives back</td><td class="n">80% stamina</td></tr><tr><td>A full sleep</td><td class="n">30 s</td></tr></tbody></table>
+<p>In this build, stamina drains at half speed while running or carrying a torpedo, mine, fuel can or treasure. Medkits fix burns and concussions. <a href="{{ '/food/' | relative_url }}">Food and supplies</a>.</p></div>
+<div class="shots"><img loading="lazy" src="{{ '/assets/img/press/common-room.webp' | relative_url }}" alt="Three crew members around the Common Room table with coffee" width="1400" height="788"></div></section>

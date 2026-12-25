@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{% assign w = site.data.weapons.data | where: "id", page.data_id | first %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    <p class="quote">{{ w.description }}</p>
+    {{ content }}
+    <h2>Hits to destroy</h2>
+    <p>Hits needed at base health.</p>
+    <table class="data">
+      <thead><tr><th>Target</th><th class="n">Health</th><th class="n">Hits</th></tr></thead>
+      <tbody>{% assign units = site.units | sort: "order" %}{% for p in units %}{% if p.data_id != "Player_Submarine" %}{% assign u = site.data.units.data | where: "id", p.data_id | first %}
+      <tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td class="n">{{ u.base_health }}</td><td class="n">{{ u.base_health | divided_by: w.damage | ceil }}</td></tr>{% endif %}{% endfor %}</tbody>
+    </table>
+    {% if w.id contains "Mine" %}<p>Some mines only reach certain depths and cannot hit every target listed.</p>{% endif %}
+  </div>
+  <aside class="sheet" aria-label="Stats">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/ui/torpedo.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
+    <img class="sheet-art" src="{{ '/assets/img/weapons/' | append: w.id | append: '.webp' | relative_url }}" alt="{{ page.title | escape }}" width="200" height="200">
+    <dl>
+      <div><dt>Damage</dt><dd>{{ w.damage }}</dd></div>
+      <div><dt>Blast radius</dt><dd>{{ w.blast_radius }}</dd></div>
+      {% if w.max_range %}<div><dt>Range</dt><dd>{{ w.max_range }}</dd></div>
+      <div><dt>Speed</dt><dd>{{ w.speed }}</dd></div>
+      <div><dt>Turn rate</dt><dd>{{ w.turn_rate }}</dd></div>{% endif %}
+      {% if w.seeker_range %}<div><dt>Seeker range</dt><dd>{{ w.seeker_range }}</dd></div>
+      <div><dt>Seeker cone</dt><dd>{{ w.seeker_half_angle_deg }}° each side</dd></div>{% endif %}
+    </dl>
+    <div class="sheet-foot"><span class="tab">Shop price</span>{% include coin.html n=w.price %}</div>
+  </aside>
+</article>

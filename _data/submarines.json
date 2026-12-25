@@ -1,0 +1,56 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": "blackfin",
+   "name": "S-6 Blackfin",
+   "crew": "1 to 6",
+   "description": "A powerful, high-performance diesel submarine designed to make the most of teamwork.",
+   "torpedo_tubes": 8,
+   "engines": 2,
+   "rooms": 15,
+   "slots": {
+    "Ammo": "24 (12 in Open World until you buy the arsenal)",
+    "Fuel": 16,
+    "Food": 36,
+    "Medkits": 12,
+    "Filters": 7,
+    "Decoys": 6,
+    "Coffee": 30
+   },
+   "start": {
+    "MK-3 Torpedo": 8,
+    "Fuel": 4,
+    "CO2 filters": 4,
+    "Medkits": 4
+   },
+   "note": "In Open World the second torpedo room and its four tubes come with the Expanded Torpedo Arsenal, which also doubles ammo storage from 12 to 24.",
+   "open_world": "In Missions and Deathmatch everything below is installed. In Open World these have to be bought first: snorkel, cameras, intercoms, coffee machine, grill, crew bunks, dart board, Torpedo Room 2, the second Upper Corridor tool rack, the Cargo Bay tool rack, the lower fuse shelf and two of the six fans."
+  },
+  {
+   "id": "triton",
+   "name": "S-2 Triton",
+   "crew": "1 to 2",
+   "description": "A compact experimental submarine optimized to let a single crew member take control of all its systems.",
+   "torpedo_tubes": 4,
+   "engines": 1,
+   "rooms": 5,
+   "slots": {
+    "Ammo": 20,
+    "Fuel": 16,
+    "Food": 16,
+    "Medkits": 4,
+    "Filters": 0,
+    "Decoys": 0,
+    "Coffee": 10
+   },
+   "start": {
+    "MK-3 Torpedo": 8,
+    "Fuel": 4,
+    "Medkits": 2
+   },
+   "note": "Ammo storage is 20 in every mode. Four more torpedoes fit in the tubes, so a fully loaded Triton carries 24.",
+   "open_world": "In Open World the coffee machine, grill, lights, intercom and dart board have to be bought first. Everything else is included."
+  }
+ ]
+}

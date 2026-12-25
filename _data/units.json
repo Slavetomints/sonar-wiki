@@ -1,0 +1,112 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": "Player_Submarine",
+      "name": "Player Submarine",
+      "base_health": 1.0,
+      "max_forward_speed": 5,
+      "max_vertical_speed": 20,
+      "max_turn_rate": 20,
+      "cruise_depth": 300
+    },
+    {
+      "id": "Enemy_Submarine",
+      "name": "Enemy Submarine",
+      "base_health": 1.0,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 20,
+      "max_turn_rate": 20,
+      "detection_radius": 146.25,
+      "cruise_depth": 300,
+      "base_reward": 13700
+    },
+    {
+      "id": "Enemy_Frigate",
+      "name": "Enemy Frigate",
+      "base_health": 1.0,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20,
+      "detection_radius": 170.625,
+      "base_reward": 10300
+    },
+    {
+      "id": "Enemy_Destroyer",
+      "name": "Enemy Destroyer",
+      "base_health": 1.2,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20,
+      "detection_radius": 170.625,
+      "base_reward": 11600
+    },
+    {
+      "id": "Enemy_AircraftCarrier",
+      "name": "Enemy Aircraft Carrier",
+      "base_health": 2.0,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20,
+      "detection_radius": 195,
+      "base_reward": 19100
+    },
+    {
+      "id": "Enemy_GiantKraken",
+      "name": "Hostile Kraken",
+      "base_health": 0.1,
+      "max_forward_speed": 10,
+      "max_vertical_speed": 20,
+      "max_turn_rate": 20,
+      "detection_radius": 195,
+      "cruise_depth": 600
+    },
+    {
+      "id": "Whale",
+      "name": "Whale",
+      "base_health": 0.1,
+      "max_forward_speed": 10,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 10,
+      "cruise_depth": 450
+    },
+    {
+      "id": "Civil_FishingBoat",
+      "name": "Civil Fishing Boat",
+      "base_health": 0.3,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20
+    },
+    {
+      "id": "Civil_Tugboat",
+      "name": "Civil Tugboat",
+      "base_health": 0.5,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20
+    },
+    {
+      "id": "Civil_OilTanker",
+      "name": "Civil Oil Tanker",
+      "base_health": 1.0,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20
+    },
+    {
+      "id": "Civil_ContainerShip",
+      "name": "Civil Container Ship",
+      "base_health": 2.0,
+      "max_forward_speed": 2.5,
+      "max_vertical_speed": 10,
+      "max_turn_rate": 20
+    },
+    {
+      "id": "Underwater_Base",
+      "name": "Underwater Base",
+      "base_health": 2.0,
+      "base_reward": 15800
+    }
+  ]
+}

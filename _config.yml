@@ -1,0 +1,18 @@
+title: S.O.N.A.R. Wiki
+description: Unofficial stats and reference for S.O.N.A.R. - Submarine Operators Not Actually Ready.
+url: https://notactuallyready.wiki
+goatcounter: https://sonar-wiki.goatcounter.com/count
+game_build: "27466263"
+studio_url: https://abylightstudios.com/game/sonar/
+steam_url: https://store.steampowered.com/app/4096830/
+collections:
+  weapons: { output: true, permalink: "/weapons/:name/" }
+  units: { output: true, permalink: "/units/:name/" }
+  missions: { output: true, permalink: "/missions/:name/" }
+  submarines: { output: true, permalink: "/submarines/:name/" }
+defaults:
+  - { scope: { type: missions }, values: { layout: mission } }
+  - { scope: { type: submarines }, values: { layout: submarine } }
+  - { scope: { type: weapons }, values: { layout: weapon } }
+  - { scope: { type: units }, values: { layout: unit } }
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

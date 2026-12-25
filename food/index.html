@@ -1,0 +1,13 @@
+---
+layout: default
+title: Food and supplies
+description: Effects, unlock levels and prices of food in S.O.N.A.R., and prices of fuel, filters and medkits.
+---
+<h1>Food and supplies</h1>
+<div class="scroll"><table class="data sortable"><thead><tr><th>Food</th><th class="n">Food bar</th><th class="n">Stamina</th><th class="n">Keeps you full</th><th class="n">Loadout unlock level</th><th class="n">Price</th></tr></thead>
+<tbody>{% for f in site.data.food.data %}<tr><td><span class="withart"><img src="{{ '/assets/img/food/' | append: f.id | append: '.webp' | relative_url }}" alt="" width="56" height="56" loading="lazy">{{ f.name }}</span></td><td class="n" data-v="{{ f.hunger }}">{{ f.hunger | times: 100 | round }}%</td><td class="n" data-v="{{ f.stamina }}">{{ f.stamina | times: 20 | round: 1 }}%</td><td class="n" data-v="{{ f.satiation }}">{% include time.html s=f.satiation %}</td><td class="n">{{ f.unlock_level }}</td><td class="n" data-v="{{ f.price }}">{% include coin.html n=f.price %}</td></tr>{% endfor %}</tbody></table></div>
+<h2>Cooking</h2>
+<p>Raw or burned food causes vomiting. So does eating with a full food bar while the last meal still has more than about 30 seconds left in the "Keeps you full" column. Vomiting costs a quarter of the stamina bar.</p>
+<div class="wall two"><img loading="lazy" src="{{ '/assets/img/press/galley.webp' | relative_url }}" alt="The galley grill with two chicken drumsticks cooking" width="1400" height="788"><img loading="lazy" src="{{ '/assets/img/posters/cook-before-eating.webp' | relative_url }}" alt="Galley poster: cook meat before eating, snacks are ready to eat" width="512" height="1024"></div>
+<h2>Other supplies</h2>
+<table class="data compare"><thead><tr><th>Item</th><th class="n">Price</th></tr></thead><tbody>{% for s in site.data.supplies.data %}{% case s.id %}{% when 'Fuel' %}{% assign i = 'FuelCanister' %}{% when 'Medikit' %}{% assign i = 'First_aid_case' %}{% when 'CoffeEmpty' %}{% assign i = 'CoffeEmpty' %}{% when 'Decoy' %}{% assign i = 'Decoy' %}{% when 'Filter' %}{% assign i = '' %}{% else %}{% assign i = '' %}{% endcase %}<tr><td><span class="withart">{% if i != '' %}<img src="{{ '/assets/img/food/' | append: i | append: '.webp' | relative_url }}" alt="" width="56" height="56" loading="lazy">{% endif %}{{ s.name }}</span></td><td class="n">{% include coin.html n=s.price %}</td></tr>{% endfor %}</tbody></table>

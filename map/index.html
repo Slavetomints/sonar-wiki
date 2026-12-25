@@ -1,0 +1,15 @@
+---
+layout: default
+title: Open world map
+description: Interactive map of the S.O.N.A.R. open world with every port, chest, base, mine and enemy.
+---
+<h1>Open world map</h1>
+{% include map.html id="open-world" on="port" label="the open world" %}
+<p class="dim">The playable area is 10,830 units across, about 36 minutes end to end at normal top speed. The empty sea around it is not shown.</p>
+<p>Landmarks, shipwrecks and skeletons are scenery with nothing to collect.</p>
+<h2>Sectors</h2>
+<p>Sector names are unofficial. Letters run west to east and numbers north to south. Chest value and bounty are the full amounts, which drop to 85% once every upgrade is owned.</p>
+<div class="scroll"><table class="data sortable">
+<thead><tr><th>Sector</th><th>Port</th><th class="n">Warships</th><th class="n">Krakens</th><th class="n">Underwater bases</th><th class="n">Mines</th><th class="n">Chests and minerals</th><th class="n">Their value</th><th class="n">Bounty</th></tr></thead>
+<tbody>{% for s in site.data.sectors.data %}<tr><td><button type="button" class="link" data-sector="{{ s.id }}">{{ s.id }}</button></td><td>{% if s.port %}<a href="{{ '/ports/#' | append: s.port_slug | relative_url }}">{{ s.port }}</a>{% endif %}</td><td class="n">{{ s.warships }}</td><td class="n">{{ s.krakens }}</td><td class="n">{{ s.bases }}</td><td class="n">{{ s.mines }}</td><td class="n">{{ s.chests }}</td><td class="n" data-v="{{ s.chest_value }}">{% include coin.html n=s.chest_value %}</td><td class="n" data-v="{{ s.bounty }}">{% include coin.html n=s.bounty %}</td></tr>{% endfor %}</tbody>
+</table></div>

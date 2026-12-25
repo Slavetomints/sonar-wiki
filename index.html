@@ -1,0 +1,46 @@
+---
+layout: default
+title: Home
+---
+<div class="intro">
+  <h1>S.O.N.A.R. Wiki</h1>
+  <p class="lede">Unofficial reference for Submarine Operators Not Actually Ready. Data comes from the game files.</p>
+</div>
+<section class="chart" aria-label="Depth chart" id="chart" data-limit="400">
+  <div class="sky">
+    {% assign surf = "enemy-frigate,enemy-destroyer,enemy-aircraft-carrier,civil-oil-tanker" | split: "," %}
+    {% for s in surf %}{% assign path = "/units/" | append: s | append: "/" %}{% assign p = site.units | where: "url", path | first %}<a class="ship{% if p.data_id contains 'Civil' %} civil{% endif %}" href="{{ p.url | relative_url }}"><img src="{{ '/assets/img/units/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="76" height="76"><span>{{ p.title }}</span></a>{% endfor %}
+  </div>
+  <div class="water">
+    <svg class="contours" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 330 L60 352 L96 420 L170 447 L214 520 L330 548 L420 590 L560 572 L640 584 L742 530 L800 455 L872 430 L905 340 L960 322 L1000 270 V600 H0Z"/><path class="l" d="M0 285 L72 312 L118 388 L190 414 L240 486 L345 512 L425 552 L556 534 L628 546 L716 496 L772 420 L846 396 L880 304 L944 286 L1000 230"/></svg>
+    {% for m in (0..6) %}{% assign d = m | times: 200 | plus: 200 %}<span class="tick" style="--d:{{ d }}">{% if d >= 1000 %}{{ d | divided_by: 1000 }},{{ d | modulo: 1000 | append: "00" | slice: 0, 3 }}{% else %}{{ d }}{% endif %} m</span>{% endfor %}
+    {% assign deep = "enemy-submarine:30,whale:78,hostile-kraken:63" | split: "," %}
+    {% for x in deep %}{% assign q = x | split: ":" %}{% assign path = "/units/" | append: q[0] | append: "/" %}{% assign p = site.units | where: "url", path | first %}{% assign u = site.data.units.data | where: "id", p.data_id | first %}<a class="deep" style="--d:{{ u.cruise_depth | round }};--x:{{ q[1] }}%" href="{{ p.url | relative_url }}"><img src="{{ '/assets/img/units/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="84" height="84"><span>{{ p.title }}, {{ u.cruise_depth | round }} m</span></a>{% endfor %}
+    <div class="crush" id="crush"><span id="crushtext">Hull fails at 400 m</span></div>
+    <div class="you" id="you"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="96" height="96"></div>
+    <input id="dive" type="range" min="0" max="1500" step="10" value="120" aria-label="Your depth in metres">
+  </div>
+  <div class="console">
+    <p id="status" aria-live="polite">Depth 120 m.</p>
+    <fieldset><legend>Hull</legend>
+      <label><input type="radio" name="weld" value="400" checked><span>No welds</span></label>
+      <label><input type="radio" name="weld" value="800"><span>High-Pressure Welds I</span></label>
+      <label><input type="radio" name="weld" value="1400"><span>High-Pressure Welds II</span></label>
+    </fieldset>
+  </div>
+</section>
+<p class="dim">Ships and creatures are shown at their default depth.</p>
+<div class="ways">
+  <a href="{{ '/map/' | relative_url }}"><img src="{{ '/assets/maps/open-world.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Open world map</h2></a>
+  <a href="{{ '/ports/' | relative_url }}"><img src="{{ '/assets/img/press/navigation-screen.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Ports</h2></a>
+  <a href="{{ '/missions/' | relative_url }}"><img src="{{ '/assets/img/press/key-art.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Missions</h2></a>
+  <a href="{{ '/submarines/' | relative_url }}"><img class="whole" src="{{ '/assets/img/plans/blackfin-side.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Submarines</h2></a>
+  <a href="{{ '/stations/' | relative_url }}"><img src="{{ '/assets/img/press/navigation.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Stations</h2></a>
+  <a href="{{ '/modes/' | relative_url }}"><img src="{{ '/assets/img/press/common-room.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Game modes</h2></a>
+  <a href="{{ '/weapons/' | relative_url }}"><img src="{{ '/assets/img/press/torpedo-room.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Weapons</h2></a>
+  <a href="{{ '/units/' | relative_url }}"><img src="{{ '/assets/img/press/periscope.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Units</h2></a>
+  <a href="{{ '/upgrades/' | relative_url }}"><img src="{{ '/assets/img/press/leaks.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Upgrades</h2></a>
+  <a href="{{ '/tutorial/' | relative_url }}"><img src="{{ '/assets/img/press/manual.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Tutorial</h2></a>
+  <a href="{{ '/food/' | relative_url }}"><img src="{{ '/assets/img/press/galley.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Food</h2></a>
+  <a href="{{ '/gallery/' | relative_url }}"><img src="{{ '/assets/img/posters/distracted-sailor.webp' | relative_url }}" alt="" width="640" height="360" loading="lazy"><h2>Gallery</h2></a>
+</div>

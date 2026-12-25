@@ -1,0 +1,83 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": "Torpedo1",
+      "name": "MK-3 Torpedo",
+      "description": "Propelled in a straight line.",
+      "damage": 0.66,
+      "blast_radius": 5,
+      "price": 250,
+      "speed": 15,
+      "max_range": 350,
+      "turn_rate": 5
+    },
+    {
+      "id": "Torpedo2",
+      "name": "Heavy \"Breaker\" Torpedo",
+      "description": "Propelled in a straight line with a dual explosive charge.",
+      "damage": 1.1,
+      "blast_radius": 5,
+      "price": 332,
+      "speed": 15,
+      "max_range": 180,
+      "turn_rate": 5
+    },
+    {
+      "id": "Torpedo3",
+      "name": "MK-9 Supercavitating Torpedo",
+      "description": "Propelled in a straight line with increased speed.",
+      "damage": 0.8,
+      "blast_radius": 5,
+      "price": 438,
+      "speed": 20,
+      "max_range": 400,
+      "turn_rate": 5
+    },
+    {
+      "id": "Torpedo4",
+      "name": "Seeker-2 Guided Torpedo",
+      "description": "Equipped with course-correction sensors for automatic maneuvering.",
+      "damage": 0.8,
+      "blast_radius": 5,
+      "price": 562,
+      "speed": 15,
+      "max_range": 500,
+      "turn_rate": 30,
+      "seeker_half_angle_deg": 45,
+      "seeker_range": 60
+    },
+    {
+      "id": "Mine1",
+      "name": "Naval Mine",
+      "description": "Maintains the depth at which it is deployed.",
+      "damage": 0.35,
+      "blast_radius": 25,
+      "price": 62
+    },
+    {
+      "id": "Mine2",
+      "name": "Juggernaut Heavy Mine",
+      "description": "It stays at its deployment depth and is equipped with a double explosive charge.",
+      "damage": 0.7,
+      "blast_radius": 25,
+      "price": 83
+    },
+    {
+      "id": "Mine3",
+      "name": "Sentinel 1 - Surface Mine",
+      "description": "Floats to the surface. Particularly effective against ships.",
+      "damage": 0.35,
+      "blast_radius": 25,
+      "price": 100
+    },
+    {
+      "id": "Mine4",
+      "name": "Rising-5 Mine",
+      "description": "Sinks to the seabed and features vertical ascent sensors.",
+      "damage": 1.0,
+      "blast_radius": 50,
+      "price": 100
+    }
+  ]
+}

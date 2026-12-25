@@ -1,0 +1,8 @@
+<div class="seamap" data-src="{{ include.id | prepend: '/assets/maps/' | append: '.json' | relative_url }}" data-on="{{ include.on }}">
+  <div class="layers" role="group" aria-label="Map layers"></div>
+  <div class="view" tabindex="0" role="application" aria-label="{{ include.label | escape }}. Arrow keys move, plus and minus zoom."><div class="plane"><img src="{{ include.id | prepend: '/assets/maps/' | append: '.webp' | relative_url }}" alt="Satellite view of {{ include.label | escape }}" draggable="false"><svg viewBox="0 0 1000 1000" aria-hidden="true"></svg></div>
+    <div class="zoom"><button type="button" data-z="1.6" aria-label="Zoom in">+</button><button type="button" data-z="0.625" aria-label="Zoom out">&minus;</button></div>
+  </div>
+  <noscript><p class="readout">Markers and zoom need JavaScript.</p></noscript>
+  <div class="readout" aria-live="polite">Select a marker for details.</div>
+</div>

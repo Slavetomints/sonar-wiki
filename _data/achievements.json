@@ -1,0 +1,293 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": 0,
+      "name": "First Blood",
+      "description": "Destroy your first enemy vessel.",
+      "condition": "DestroyEnemyAircraftCarrier > 0 || DestroyEnemyDestroyer > 0 || DestroyEnemyFrigate > 0 || DestroyEnemySubmarine > 0"
+    },
+    {
+      "id": 1,
+      "name": "What Was That Noise?",
+      "description": "Experience your first system failure.",
+      "condition": "FailureFire > 0 || FailureLeakingPipe > 0 || FailureHullBreach > 0 || FailureFuse > 0"
+    },
+    {
+      "id": 2,
+      "name": "Scourge of the Seas",
+      "description": "Destroy {0} enemy units.",
+      "condition": "DestroyEnemyAircraftCarrier + DestroyEnemyDestroyer + DestroyEnemyFrigate + DestroyEnemySubmarine >= 20"
+    },
+    {
+      "id": 3,
+      "name": "Treasure Hunter",
+      "description": "Recover {0} sunken treasures.",
+      "condition": "RecoverSunkenTreasure > 20"
+    },
+    {
+      "id": 4,
+      "name": "Trained Ear",
+      "description": "Correctly identify {0} different vessel classes using the sonar.",
+      "condition": "SonarDifferentShipsDetected >= 8"
+    },
+    {
+      "id": 5,
+      "name": "Song of the Deep",
+      "description": "Detect a whale on sonar.",
+      "condition": "SonarDetectWhale > 0"
+    },
+    {
+      "id": 6,
+      "name": "Something Lurks Below",
+      "description": "Detect a giant kraken on sonar.",
+      "condition": "SonarDetectEnemyKraken > 0"
+    },
+    {
+      "id": 7,
+      "name": "First Assignment",
+      "description": "Complete the tutorial mission.",
+      "condition": "CompleteMission(1) > 0"
+    },
+    {
+      "id": 8,
+      "name": "Seasoned Sailor",
+      "description": "Complete {0} missions.",
+      "condition": "MissionsCompleted >= 5"
+    },
+    {
+      "id": 9,
+      "name": "Sea Wolf",
+      "description": "Complete {0} missions.",
+      "condition": "MissionsCompleted >= 10"
+    },
+    {
+      "id": 10,
+      "name": "Nothing Left to Do",
+      "description": "Complete every mission.",
+      "condition": "Numero de misiones completadas  >= 39"
+    },
+    {
+      "id": 11,
+      "name": "Admiral of the Depths",
+      "description": "Reach the highest rank.",
+      "condition": "RankLevel == 20"
+    },
+    {
+      "id": 12,
+      "name": "All Ears",
+      "description": "Spend {0} minutes operating the sonar station.",
+      "condition": "TimeControllingSonar (seconds) >= 3600"
+    },
+    {
+      "id": 13,
+      "name": "Steady Hand",
+      "description": "Spend {0} minutes at the helm.",
+      "condition": "TimeControllingHelm (seconds) >= 3600"
+    },
+    {
+      "id": 14,
+      "name": "Dive Control",
+      "description": "Spend {0} minutes controlling depth.",
+      "condition": "TimeControllingDive (seconds)>= 1200"
+    },
+    {
+      "id": 15,
+      "name": "Eyes on the Horizon",
+      "description": "Spend {0} minutes using the periscope.",
+      "condition": "TimeControllingPeriscope (seconds) >= 600"
+    },
+    {
+      "id": 16,
+      "name": "Weapons Specialist",
+      "description": "Spend {0} minutes operating the weapons station.",
+      "condition": "TimeControllingWeapons (seconds) >= 600"
+    },
+    {
+      "id": 17,
+      "name": "Safer Seas",
+      "description": "Destroy {0} naval mines with torpedoes.",
+      "condition": "FireTorpedoToMine >= Achievement Value"
+    },
+    {
+      "id": 18,
+      "name": "Underwater Demolition",
+      "description": "Destroy an enemy base.",
+      "condition": "DestroyEnemyBase >= 1"
+    },
+    {
+      "id": 19,
+      "name": "Nautical Miles",
+      "description": "Travel {0} units aboard a submarine.",
+      "condition": "MilesTraveled >= 20000"
+    },
+    {
+      "id": 20,
+      "name": "Into the Abyss",
+      "description": "Reach a depth of {0}.",
+      "condition": "DiveDeepness >= -1300"
+    },
+    {
+      "id": 21,
+      "name": "Deathmatch in the Depths",
+      "description": "Destroy an enemy ship in Deathmatch mode.",
+      "condition": "WinADuel > 0"
+    },
+    {
+      "id": 22,
+      "name": "Deathmatch Champion",
+      "description": "Win {0} matches in Deathmatch mode.",
+      "condition": "WinADuel >= 10"
+    },
+    {
+      "id": 23,
+      "name": "Watch the Blowtorch!",
+      "description": "Set a crewmate on fire with a blowtorch.",
+      "condition": "SetAPlayerOnFire > 0"
+    },
+    {
+      "id": 24,
+      "name": "Traditional Motivation",
+      "description": "Give other players a total of {0} slaps.",
+      "condition": "SlapAPlayer >= 30"
+    },
+    {
+      "id": 25,
+      "name": "Friendly Fire",
+      "description": "Throw up on another player.",
+      "condition": "PukeOverAPlayer >= 0"
+    },
+    {
+      "id": 26,
+      "name": "Relief Valve",
+      "description": "Use the toilet.",
+      "condition": "UseTheToilet >= 0"
+    },
+    {
+      "id": 27,
+      "name": "Clean Hands",
+      "description": "Wash your hands.",
+      "condition": "WashYourHands >=0"
+    },
+    {
+      "id": 28,
+      "name": "Human Alarm Clock",
+      "description": "Wake up a crewmate with a well-placed slap.",
+      "condition": "SlapASleepingPlayer >= 0"
+    },
+    {
+      "id": 29,
+      "name": "Certified Technician",
+      "description": "Repair one failure of every type.",
+      "condition": "FixFailureFire > 0 &&  FixFailureLeakingPipe > 0 && FixFailureHullBreach > 0 && ReplaceFuse"
+    },
+    {
+      "id": 30,
+      "name": "Firefighter",
+      "description": "Extinguish a fire.",
+      "condition": "FixFailureFire >= 1"
+    },
+    {
+      "id": 31,
+      "name": "Emergency Electrician",
+      "description": "Replace a blown fuse.",
+      "condition": "ReplaceFuse >= 1"
+    },
+    {
+      "id": 32,
+      "name": "Patch the Hull",
+      "description": "Repair a hull breach.",
+      "condition": "FixFailureHullBreach >= 1"
+    },
+    {
+      "id": 33,
+      "name": "Deep Sea Plumber",
+      "description": "Repair a leaking pipe.",
+      "condition": "FixFailureLeakingPipe >= 1"
+    },
+    {
+      "id": 34,
+      "name": "Master Repairman",
+      "description": "Repair a total of {0} water leaks.",
+      "condition": "FixFailureLeakingPipe >= 100"
+    },
+    {
+      "id": 35,
+      "name": "Fire Brigade",
+      "description": "Put out a total of {0} fires.",
+      "condition": "FixFailureFire >= 30"
+    },
+    {
+      "id": 36,
+      "name": "Torpedo Barrage",
+      "description": "Fire {0} torpedoes.",
+      "condition": "FireTorpedo >= 100"
+    },
+    {
+      "id": 37,
+      "name": "Decoy Deployment",
+      "description": "Deploy {0} decoys.",
+      "condition": "DeployADecoy >= 200"
+    },
+    {
+      "id": 38,
+      "name": "Locked and Loaded",
+      "description": "Load a total of {0} torpedoes.",
+      "condition": "LoadTorpedo >= 50"
+    },
+    {
+      "id": 39,
+      "name": "Fresh Air Supply",
+      "description": "Replace {0} depleted oxygen filters.",
+      "condition": "ReplaceFilter >= 20"
+    },
+    {
+      "id": 40,
+      "name": "Galley Cook",
+      "description": "Cook a total of {0} meals on the grill.",
+      "condition": "CookOnGrill >= 50"
+    },
+    {
+      "id": 41,
+      "name": "Top Her Up",
+      "description": "Refuel the engines {0} times.",
+      "condition": "RefuelEngine >= 10"
+    },
+    {
+      "id": 42,
+      "name": "Chicken Dinner",
+      "description": "Eat {0} cooked chicken drumsticks.",
+      "condition": "EatCookedChicken >= 10"
+    },
+    {
+      "id": 43,
+      "name": "Healthy Diet",
+      "description": "Eat {0} pieces of fruit.",
+      "condition": "EatFruit >= 50"
+    },
+    {
+      "id": 44,
+      "name": "Sweet Tooth",
+      "description": "Eat {0} sweets.",
+      "condition": "EatSweet >= 50"
+    },
+    {
+      "id": 45,
+      "name": "Taste of the Sea",
+      "description": "Eat {0} fish fillets.",
+      "condition": "EatFishFillet >= 10"
+    },
+    {
+      "id": 46,
+      "name": "Power Nap",
+      "description": "Sleep for a total of {0} minutes.",
+      "condition": "TimeSleeping >= 300"
+    },
+    {
+      "id": 47,
+      "name": "Caffeine Overload",
+      "description": "Drink {0} cups of coffee.",
+      "condition": "DrinkACoffee >= 20"
+    }
+  ]
+}

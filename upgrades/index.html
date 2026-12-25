@@ -1,0 +1,13 @@
+---
+layout: default
+title: Upgrades
+description: Every submarine upgrade in S.O.N.A.R. with its shop price.
+---
+<h1>Upgrades</h1>
+<div class="tally" aria-live="polite"><span><b id="own">0</b> of <span id="total">{{ site.data.upgrades.data | size }}</span> owned</span><span><b id="left"></b> coins remaining</span>
+<label>Submarine <select id="usub"><option value="">Both</option><option value="0">S-6 Blackfin</option><option value="1">S-2 Triton</option></select></label>
+<label>Sort by <select id="usort"><option value="price">Price</option><option value="name">Name</option><option value="i">Game order</option></select></label></div>
+{% assign ups = site.data.upgrades.data | sort: "price" %}
+<ul class="shop" id="shop">{% for u in ups %}
+<li data-subs="{% if u.sub0 %}0{% endif %}{% if u.sub1 %}1{% endif %}" data-price="{{ u.price }}" data-name="{{ u.name | escape }}" data-i="{{ u.id }}" id="upgrade-{{ u.id }}"><label><input type="checkbox" value="{{ u.id }}"><span class="slot"><img src="{{ '/assets/img/upgrades/' | append: u.id | append: '.webp' | relative_url }}" alt="" width="60" height="60"></span><span class="what"><strong>{{ u.name }}</strong><span>{{ u.description }}{% unless u.sub0 and u.sub1 %} <em>{% if u.sub0 %}Blackfin{% else %}Triton{% endif %} only.</em>{% endunless %}</span></span>{% include coin.html n=u.price %}</label></li>{% endfor %}
+</ul>

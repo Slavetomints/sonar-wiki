@@ -1,0 +1,229 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": 0,
+      "name": "Coffee Maker",
+      "description": "Lets you brew coffee to quickly recover stamina.",
+      "sub0": true,
+      "sub1": true,
+      "price": 8500
+    },
+    {
+      "id": 1,
+      "name": "Crew Bunks",
+      "description": "Replaces the single bed with two stacked bunks for the crew to rest in.",
+      "sub0": true,
+      "sub1": false,
+      "price": 17000
+    },
+    {
+      "id": 2,
+      "name": "Cooking Grill",
+      "description": "Lets you cook raw food",
+      "sub0": true,
+      "sub1": true,
+      "price": 25500
+    },
+    {
+      "id": 3,
+      "name": "Snorkel Station",
+      "description": "Lets you collect air at the surface and store it for dives.",
+      "sub0": true,
+      "sub1": false,
+      "price": 25500
+    },
+    {
+      "id": 4,
+      "name": "Interior Security Cameras",
+      "description": "Lets you monitor the submarine's rooms through cameras.",
+      "sub0": true,
+      "sub1": false,
+      "price": 25500
+    },
+    {
+      "id": 5,
+      "name": "Onboard PA System",
+      "description": "Lets you broadcast voice messages to the entire crew.",
+      "sub0": true,
+      "sub1": true,
+      "price": 34000
+    },
+    {
+      "id": 7,
+      "name": "Expanded Torpedo Arsenal",
+      "description": "Adds a second torpedo room with more storage space and four torpedo tubes.",
+      "sub0": true,
+      "sub1": false,
+      "price": 42500
+    },
+    {
+      "id": 8,
+      "name": "Tool Rack I",
+      "description": "Adds a second set of tools in the corridor",
+      "sub0": true,
+      "sub1": false,
+      "price": 17000
+    },
+    {
+      "id": 9,
+      "name": "Tool Rack II",
+      "description": "Adds a third set of tools on the lower deck.",
+      "sub0": true,
+      "sub1": false,
+      "price": 34000
+    },
+    {
+      "id": 10,
+      "name": "Emergency Fuses II",
+      "description": "Adds a spare fuse rack on the lower deck.",
+      "sub0": true,
+      "sub1": false,
+      "price": 34000
+    },
+    {
+      "id": 11,
+      "name": "Engine Overdrive I",
+      "description": "Lets you temporarily boost engine thrust before it overheats.",
+      "sub0": true,
+      "sub1": true,
+      "price": 34000
+    },
+    {
+      "id": 12,
+      "name": "Engine Overdrive II",
+      "description": "Doubles the time engines can run in overdrive before shutting down due to overheating.",
+      "sub0": true,
+      "sub1": true,
+      "price": 68000
+    },
+    {
+      "id": 13,
+      "name": "Hull Armor I",
+      "description": "Increases the hull's resistance to impacts.",
+      "sub0": true,
+      "sub1": true,
+      "price": 17000
+    },
+    {
+      "id": 14,
+      "name": "Hull Armor II",
+      "description": "Further increases the hull's resistance to impacts.",
+      "sub0": true,
+      "sub1": true,
+      "price": 51000
+    },
+    {
+      "id": 15,
+      "name": "High-Pressure Welds I",
+      "description": "Reinforces the hull against pressure, allowing dives deeper than 400 m.",
+      "sub0": true,
+      "sub1": true,
+      "price": 34000
+    },
+    {
+      "id": 16,
+      "name": "High-Pressure Welds II",
+      "description": "Reinforces the hull against pressure, allowing dives deeper than 800 m to reach the deepest treasures.",
+      "sub0": true,
+      "sub1": true,
+      "price": 51000
+    },
+    {
+      "id": 17,
+      "name": "Soundproofing I",
+      "description": "Reduces the noise emitted by the submarine.",
+      "sub0": true,
+      "sub1": true,
+      "price": 34000
+    },
+    {
+      "id": 18,
+      "name": "Soundproofing II",
+      "description": "Further reduces the noise emitted by the submarine.",
+      "sub0": true,
+      "sub1": true,
+      "price": 68000
+    },
+    {
+      "id": 19,
+      "name": "Enhanced Ventilation I",
+      "description": "Adds one fan to dissipate heat and reduce the risk of fire.",
+      "sub0": true,
+      "sub1": false,
+      "price": 17000
+    },
+    {
+      "id": 20,
+      "name": "Enhanced Ventilation II",
+      "description": "Adds one more fan to improve heat dissipation and reduce the risk of fire.",
+      "sub0": true,
+      "sub1": false,
+      "price": 34000
+    },
+    {
+      "id": 21,
+      "name": "Exterior Cameras I",
+      "description": "Adds exterior cameras to view the surroundings from the bridge.",
+      "sub0": true,
+      "sub1": false,
+      "price": 8500
+    },
+    {
+      "id": 22,
+      "name": "Exterior Cameras II",
+      "description": "Adds extra monitors so you can also view the surroundings from the common room.",
+      "sub0": true,
+      "sub1": false,
+      "price": 17000
+    },
+    {
+      "id": 23,
+      "name": "Long-Range Sonar I",
+      "description": "Increases active sonar range to 300 m to detect enemies farther away.",
+      "sub0": true,
+      "sub1": true,
+      "price": 25500
+    },
+    {
+      "id": 24,
+      "name": "Long-Range Sonar II",
+      "description": "Further increases active sonar range to 500 m to detect enemies farther away.",
+      "sub0": true,
+      "sub1": true,
+      "price": 68000
+    },
+    {
+      "id": 25,
+      "name": "Darts Set",
+      "description": "Adds a dartboard and darts to the submarine. Finally, you can show off your aim without wasting torpedoes.",
+      "sub0": true,
+      "sub1": true,
+      "price": 17000
+    },
+    {
+      "id": 26,
+      "name": "Tennis Ball",
+      "description": "Adds a tennis ball to the submarine. Perfect for killing time and testing the captain's patience.",
+      "sub0": true,
+      "sub1": true,
+      "price": 8500
+    },
+    {
+      "id": 27,
+      "name": "Basketball",
+      "description": "Adds a basketball to the submarine. Because all these corridors were missing was someone bouncing a ball.",
+      "sub0": true,
+      "sub1": true,
+      "price": 8500
+    },
+    {
+      "id": 28,
+      "name": "Lighting Station",
+      "description": "Lets you select the submarine’s lighting: blue for silent running, neutral for normal conditions and red for emergencies.",
+      "sub0": false,
+      "sub1": true,
+      "price": 8500
+    }
+  ]
+}

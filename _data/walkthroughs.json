@@ -1,0 +1,744 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": 1,
+   "legs": [
+    {
+     "to": "In range of the Enemy Frigate",
+     "turns": "north 300, north-west 540",
+     "dist": 847,
+     "sec": 169,
+     "near": "2 mines"
+    },
+    {
+     "to": "Point 2",
+     "turns": "south-west 770, south 170",
+     "dist": 941,
+     "sec": 188,
+     "near": "2 mines"
+    }
+   ],
+   "total": 357,
+   "trail": false
+  },
+  {
+   "id": 14,
+   "legs": [
+    {
+     "to": "Along the Civil Container Ship's route",
+     "turns": "south-east 80, north-east 340, east 640, north-east 570, north 600, north-east 320",
+     "dist": 2561,
+     "sec": 512,
+     "near": "18 mines"
+    }
+   ],
+   "total": 512,
+   "trail": false
+  },
+  {
+   "id": 7,
+   "legs": [
+    {
+     "to": "Stop 1",
+     "turns": "north-east 900, east 30, north-east 40, east 30, south-east 80, south 120",
+     "dist": 1197,
+     "sec": 239,
+     "near": "Enemy Frigate (166), 1 mine"
+    },
+    {
+     "to": "Stop 2",
+     "turns": "north 130, north-west 270, north-west 280, west 160, south-west 20",
+     "dist": 872,
+     "sec": 174,
+     "near": "Enemy Frigate (46), 1 mine"
+    },
+    {
+     "to": "Stop 3",
+     "turns": "north-west 280, west 310, south-west 290, south 240, south-east 110",
+     "dist": 1226,
+     "sec": 245,
+     "near": "Enemy Frigate (155)"
+    }
+   ],
+   "total": 658,
+   "trail": false
+  },
+  {
+   "id": 17,
+   "legs": [
+    {
+     "to": "The marked point",
+     "turns": "south-east 240, south 500, south-east 60, then follow the line on the map",
+     "dist": 2356,
+     "sec": 471,
+     "near": "Enemy Destroyer (167), 1 mine"
+    }
+   ],
+   "total": 471,
+   "trail": false
+  },
+  {
+   "id": 19,
+   "legs": [
+    {
+     "to": "In range of the Enemy Frigate",
+     "turns": "north-west 1,320, west 190",
+     "dist": 1504,
+     "sec": 301,
+     "near": ""
+    }
+   ],
+   "total": 301,
+   "trail": false
+  },
+  {
+   "id": 34,
+   "legs": [
+    {
+     "to": "The ammo crate",
+     "turns": "north-west 560, north 460, north-west 50",
+     "dist": 1074,
+     "sec": 215,
+     "near": "Enemy Aircraft Carrier (88), Enemy Frigate (163), 6 mines"
+    },
+    {
+     "to": "Back down, south of the carrier",
+     "turns": "south-east 50, south 460",
+     "dist": 512,
+     "sec": 102,
+     "near": "Enemy Aircraft Carrier (87), Enemy Frigate (162), 6 mines"
+    },
+    {
+     "to": "The marked point",
+     "turns": "south-west 140, west 540",
+     "dist": 685,
+     "sec": 137,
+     "near": "Enemy Aircraft Carrier (165)"
+    }
+   ],
+   "total": 454,
+   "trail": false
+  },
+  {
+   "id": 24,
+   "legs": [
+    {
+     "to": "In range of the Enemy Submarine",
+     "turns": "south-east 130, east 480",
+     "dist": 612,
+     "sec": 122,
+     "near": ""
+    }
+   ],
+   "total": 122,
+   "trail": false
+  },
+  {
+   "id": 32,
+   "legs": [
+    {
+     "to": "Along the Enemy Submarine's route",
+     "turns": "north-east 2,280",
+     "dist": 2283,
+     "sec": 457,
+     "near": "2 × Enemy Frigate (1)"
+    },
+    {
+     "to": "In range of the underwater base",
+     "turns": "south-west 260",
+     "dist": 258,
+     "sec": 52,
+     "near": ""
+    }
+   ],
+   "total": 509,
+   "trail": false
+  },
+  {
+   "id": 2,
+   "legs": [
+    {
+     "to": "In range of the Enemy Destroyer",
+     "turns": "south-east 310, east 330, north-east 460, north 790",
+     "dist": 1891,
+     "sec": 378,
+     "near": "Enemy Frigate (2), 1 mine"
+    },
+    {
+     "to": "Point 2",
+     "turns": "south 870, south-east 30, south-east 160, east 160, south-east 140",
+     "dist": 1378,
+     "sec": 276,
+     "near": "Enemy Frigate (2), 1 mine"
+    }
+   ],
+   "total": 654,
+   "trail": false
+  },
+  {
+   "id": 20,
+   "legs": [
+    {
+     "to": "The satellite",
+     "turns": "north-east 510, east 160, south-east 60, south 230",
+     "dist": 953,
+     "sec": 191,
+     "near": ""
+    },
+    {
+     "to": "Point 2",
+     "turns": "north 230, north-west 60, west 160, south-west 470",
+     "dist": 919,
+     "sec": 184,
+     "near": ""
+    }
+   ],
+   "total": 375,
+   "trail": false
+  },
+  {
+   "id": 18,
+   "legs": [
+    {
+     "to": "The satellite",
+     "turns": "north-east 770, north 170, north-east 50, then follow the line on the map",
+     "dist": 2426,
+     "sec": 485,
+     "near": "2 × Enemy Frigate (0), Enemy Submarine (93), Enemy Destroyer (118)"
+    }
+   ],
+   "total": 485,
+   "trail": false
+  },
+  {
+   "id": 10,
+   "legs": [
+    {
+     "to": "The hidden trail to the marked point",
+     "turns": "south 40, north 350, north-west 210, then follow the line on the map",
+     "dist": 3951,
+     "sec": 790,
+     "near": "2 × Enemy Submarine (9)"
+    }
+   ],
+   "total": 790,
+   "trail": true
+  },
+  {
+   "id": 3,
+   "legs": [
+    {
+     "to": "In range of the port, south-west side",
+     "turns": "north-east 240, east 350, north-east 990, north 70",
+     "dist": 1652,
+     "sec": 330,
+     "near": "3 mines"
+    }
+   ],
+   "total": 330,
+   "trail": false
+  },
+  {
+   "id": 29,
+   "legs": [
+    {
+     "to": "Next to the Civil Fishing Boat",
+     "turns": "west 160",
+     "dist": 161,
+     "sec": 32,
+     "near": "2 × Enemy Destroyer (2)"
+    }
+   ],
+   "total": 32,
+   "trail": false
+  },
+  {
+   "id": 8,
+   "legs": [
+    {
+     "to": "The chest",
+     "turns": "north-west 1,190",
+     "dist": 1193,
+     "sec": 239,
+     "near": "Enemy Submarine (126), Enemy Destroyer (165)"
+    },
+    {
+     "to": "Point 2",
+     "turns": "south-east 720, east 370, north-east 260",
+     "dist": 1359,
+     "sec": 272,
+     "near": "Enemy Submarine (125), Enemy Destroyer (165)"
+    }
+   ],
+   "total": 511,
+   "trail": false
+  },
+  {
+   "id": 27,
+   "legs": [
+    {
+     "to": "The submarine's path, west of the middle",
+     "turns": "north-west 1,040, south-west 490, west 280, then follow the line on the map",
+     "dist": 2760,
+     "sec": 552,
+     "near": "Enemy Submarine (0), 13 mines"
+    }
+   ],
+   "total": 552,
+   "trail": false
+  },
+  {
+   "id": 25,
+   "legs": [
+    {
+     "to": "Along the Civil Fishing Boat's route",
+     "turns": "north-west 80, north 350, north-east 210, then follow the line on the map",
+     "dist": 5348,
+     "sec": 1070,
+     "near": "3 × Enemy Frigate (15), 2 × Enemy Destroyer (22), 2 mines"
+    }
+   ],
+   "total": 1070,
+   "trail": false
+  },
+  {
+   "id": 22,
+   "legs": [
+    {
+     "to": "The hidden trail to the marked point",
+     "turns": "north-east 220, north 170, north-west 320, west 170, north-west 1,120, west 430",
+     "dist": 2466,
+     "sec": 493,
+     "near": "3 × Enemy Submarine (1), Enemy Destroyer (35)"
+    }
+   ],
+   "total": 493,
+   "trail": true
+  },
+  {
+   "id": 28,
+   "legs": [
+    {
+     "to": "Along the Civil Container Ship's route",
+     "turns": "south-west 240, north-west 250, north 170, then follow the line on the map",
+     "dist": 2689,
+     "sec": 538,
+     "near": "2 × Enemy Frigate (135)"
+    }
+   ],
+   "total": 538,
+   "trail": false
+  },
+  {
+   "id": 12,
+   "legs": [
+    {
+     "to": "Next to the Civil Tugboat",
+     "turns": "south-east 900, south 100, south-east 560",
+     "dist": 1565,
+     "sec": 313,
+     "near": ""
+    },
+    {
+     "to": "The Chronodium",
+     "turns": "east 80",
+     "dist": 85,
+     "sec": 17,
+     "near": ""
+    }
+   ],
+   "total": 330,
+   "trail": false
+  },
+  {
+   "id": 39,
+   "legs": [
+    {
+     "to": "In range of the port",
+     "turns": "north 160, north-west 210, north-west 60, then follow the line on the map",
+     "dist": 2831,
+     "sec": 566,
+     "near": "11 mines"
+    }
+   ],
+   "total": 566,
+   "trail": false
+  },
+  {
+   "id": 38,
+   "legs": [
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "north-east 630",
+     "dist": 630,
+     "sec": 126,
+     "near": ""
+    },
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "east 400",
+     "dist": 398,
+     "sec": 80,
+     "near": "Enemy Destroyer (155)"
+    },
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "north-east 200",
+     "dist": 196,
+     "sec": 39,
+     "near": "Enemy Destroyer (124)"
+    },
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "north-east 210",
+     "dist": 208,
+     "sec": 42,
+     "near": "2 × Enemy Destroyer (124)"
+    },
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "north 230, west 500",
+     "dist": 730,
+     "sec": 146,
+     "near": "2 × Enemy Destroyer (7)"
+    },
+    {
+     "to": "Sonar range of an Enemy Destroyer",
+     "turns": "north-west 280",
+     "dist": 281,
+     "sec": 56,
+     "near": "Enemy Destroyer (101)"
+    }
+   ],
+   "total": 489,
+   "trail": false
+  },
+  {
+   "id": 4,
+   "legs": [
+    {
+     "to": "Next to the Civil Container Ship",
+     "turns": "east 320",
+     "dist": 316,
+     "sec": 63,
+     "near": ""
+    }
+   ],
+   "total": 63,
+   "trail": false
+  },
+  {
+   "id": 5,
+   "legs": [
+    {
+     "to": "Along the Civil Container Ship's route",
+     "turns": "north 760, north-east 110, east 220, then follow the line on the map",
+     "dist": 3506,
+     "sec": 701,
+     "near": "Enemy Submarine (4), Enemy Frigate (71), Enemy Destroyer (124)"
+    }
+   ],
+   "total": 701,
+   "trail": false
+  },
+  {
+   "id": 33,
+   "legs": [
+    {
+     "to": "Point 1",
+     "turns": "east 490, north-east 390, north 200, north-east 110, north-east 30, north 100",
+     "dist": 1327,
+     "sec": 265,
+     "near": "Enemy Frigate (113)"
+    },
+    {
+     "to": "Point 2",
+     "turns": "north-east 190, north-west 70, west 460",
+     "dist": 719,
+     "sec": 144,
+     "near": "2 × Enemy Submarine (70), Enemy Destroyer (109), Enemy Frigate (117)"
+    }
+   ],
+   "total": 409,
+   "trail": false
+  },
+  {
+   "id": 31,
+   "legs": [
+    {
+     "to": "In range of the port",
+     "turns": "north-east 280, east 590, south-east 570, south 190",
+     "dist": 1635,
+     "sec": 327,
+     "near": "2 × Enemy Frigate (2)"
+    }
+   ],
+   "total": 327,
+   "trail": false
+  },
+  {
+   "id": 6,
+   "legs": [
+    {
+     "to": "Stop 1",
+     "turns": "north-west 260, west 400",
+     "dist": 664,
+     "sec": 133,
+     "near": "Enemy Submarine (0)"
+    },
+    {
+     "to": "Stop 2",
+     "turns": "west 600, north-west 310",
+     "dist": 910,
+     "sec": 182,
+     "near": "Enemy Submarine (11)"
+    },
+    {
+     "to": "Stop 3",
+     "turns": "north-west 410, north 510, north-east 590",
+     "dist": 1518,
+     "sec": 304,
+     "near": "Enemy Submarine (4)"
+    },
+    {
+     "to": "Stop 4",
+     "turns": "east 780, south-east 650",
+     "dist": 1428,
+     "sec": 286,
+     "near": "Enemy Frigate (23)"
+    },
+    {
+     "to": "Stop 5",
+     "turns": "north-west 170, north 170, north-east 160, east 790",
+     "dist": 1296,
+     "sec": 259,
+     "near": "Enemy Frigate (1)"
+    }
+   ],
+   "total": 1164,
+   "trail": false
+  },
+  {
+   "id": 11,
+   "legs": [
+    {
+     "to": "Along the Civil Container Ship's route",
+     "turns": "west 240, north 80, north-east 50, then follow the line on the map",
+     "dist": 1840,
+     "sec": 368,
+     "near": "2 × Enemy Frigate (1)"
+    }
+   ],
+   "total": 368,
+   "trail": false
+  },
+  {
+   "id": 15,
+   "legs": [
+    {
+     "to": "The prototype",
+     "turns": "north-east 220, east 640, north 220, then follow the line on the map",
+     "dist": 1745,
+     "sec": 349,
+     "near": "2 × Enemy Frigate (0), 3 mines"
+    },
+    {
+     "to": "Point 2",
+     "turns": "north-west 1,200",
+     "dist": 1198,
+     "sec": 240,
+     "near": "2 × Enemy Frigate (0), Enemy Aircraft Carrier (2), 2 mines"
+    }
+   ],
+   "total": 589,
+   "trail": false
+  },
+  {
+   "id": 36,
+   "legs": [],
+   "total": 0,
+   "trail": false
+  },
+  {
+   "id": 37,
+   "legs": [
+    {
+     "to": "Stop 1",
+     "turns": "north 120, north-east 60, east 390, south-east 320",
+     "dist": 883,
+     "sec": 177,
+     "near": "2 × Enemy Frigate (2), Enemy Destroyer (7)"
+    }
+   ],
+   "total": 177,
+   "trail": false
+  },
+  {
+   "id": 23,
+   "legs": [
+    {
+     "to": "The Kraken Egg",
+     "turns": "north 620, north-east 160, north 190, north-west 80, west 60, south-west 180",
+     "dist": 1304,
+     "sec": 261,
+     "near": ""
+    },
+    {
+     "to": "The Kraken Egg",
+     "turns": "north-east 170, east 440, north-east 430, then follow the line on the map",
+     "dist": 2015,
+     "sec": 403,
+     "near": "2 × Hostile Kraken (71)"
+    },
+    {
+     "to": "The Kraken Egg",
+     "turns": "north-east 390, east 70, north-east 60, north 160, north-west 50, west 340",
+     "dist": 1109,
+     "sec": 222,
+     "near": "2 × Hostile Kraken (73)"
+    },
+    {
+     "to": "The Kraken Egg",
+     "turns": "north-east 150, north 40, north-west 80, then follow the line on the map",
+     "dist": 646,
+     "sec": 129,
+     "near": "Hostile Kraken (2)"
+    }
+   ],
+   "total": 1015,
+   "trail": false
+  },
+  {
+   "id": 35,
+   "legs": [
+    {
+     "to": "Along the Civil Tugboat's route",
+     "turns": "east 50, south-east 870, south 80, then follow the line on the map",
+     "dist": 3567,
+     "sec": 713,
+     "near": "3 × Enemy Frigate (42), Enemy Destroyer (114), 2 mines"
+    }
+   ],
+   "total": 713,
+   "trail": false
+  },
+  {
+   "id": 26,
+   "legs": [
+    {
+     "to": "In range of the Enemy Submarine",
+     "turns": "north-east 670, north-east 50, north-east 180, east 120",
+     "dist": 1078,
+     "sec": 216,
+     "near": "Enemy Destroyer (21), Enemy Frigate (71)"
+    }
+   ],
+   "total": 216,
+   "trail": false
+  },
+  {
+   "id": 13,
+   "legs": [],
+   "total": 0,
+   "trail": false
+  },
+  {
+   "id": 21,
+   "legs": [
+    {
+     "to": "In range of the Enemy Frigate",
+     "turns": "north-east 430, east 920, north-east 340, north 290, north-west 70",
+     "dist": 2052,
+     "sec": 410,
+     "near": ""
+    }
+   ],
+   "total": 410,
+   "trail": false
+  },
+  {
+   "id": 9,
+   "legs": [
+    {
+     "to": "In range of the underwater base",
+     "turns": "north 420, north-east 570, east 200, then follow the line on the map",
+     "dist": 2637,
+     "sec": 527,
+     "near": "3 × Enemy Frigate (76), Enemy Destroyer (154), Enemy Aircraft Carrier (171), 1 mine"
+    }
+   ],
+   "total": 527,
+   "trail": false
+  },
+  {
+   "id": 30,
+   "legs": [
+    {
+     "to": "The marked point",
+     "turns": "south-east 200, south 60, south 170, then follow the line on the map",
+     "dist": 1758,
+     "sec": 352,
+     "near": "Enemy Submarine (16)"
+    }
+   ],
+   "total": 352,
+   "trail": false
+  },
+  {
+   "id": 16,
+   "legs": [],
+   "total": 0,
+   "trail": false
+  },
+  {
+   "id": 101,
+   "legs": [
+    {
+     "to": "The golden toilet",
+     "turns": "north-east 270, north 540, north-west 350, north 100, north-east 170",
+     "dist": 1429,
+     "sec": 286,
+     "near": ""
+    },
+    {
+     "to": "Point 2",
+     "turns": "south-west 170, south 100, south-east 950, then follow the line on the map",
+     "dist": 3342,
+     "sec": 668,
+     "near": "3 mines"
+    }
+   ],
+   "total": 954,
+   "trail": false
+  },
+  {
+   "id": 40,
+   "legs": [
+    {
+     "to": "Point 1",
+     "turns": "north 180",
+     "dist": 183,
+     "sec": 37,
+     "near": ""
+    },
+    {
+     "to": "Point 2",
+     "turns": "east 150",
+     "dist": 151,
+     "sec": 30,
+     "near": ""
+    },
+    {
+     "to": "The chest",
+     "turns": "south-west 1,120",
+     "dist": 1115,
+     "sec": 223,
+     "near": ""
+    }
+   ],
+   "total": 290,
+   "trail": false
+  }
+ ]
+}

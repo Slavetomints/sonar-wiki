@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign s = site.data.submarines.data | where: "id", page.data_id | first %}{% assign u = site.data.units.data | where: "id", "Player_Submarine" | first %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    <p class="quote">{{ s.description }}</p>
+    <img class="sidehull" src="{{ '/assets/img/plans/' | append: page.data_id | append: '-side.webp' | relative_url }}" alt="{{ page.title | escape }} seen from the side, bow on the left">
+    {{ content }}
+    <h2>Maximum depth</h2>
+    <p>In Open World the hull fails at 400 m to start, 800 m with High-Pressure Welds I and 1,400 m with High-Pressure Welds II. In every other mode the limit is 1,400 m. <a href="{{ '/upgrades/' | relative_url }}">All upgrades</a>.</p>
+    <h2>Storage</h2>
+    <table class="data"><thead><tr><th>Item</th><th class="n">Slots</th></tr></thead><tbody>{% for x in s.slots %}<tr><td>{{ x[0] }}</td><td class="n">{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
+    {% if s.note %}<p>{{ s.note }}</p>{% endif %}
+    <h2>Starting supplies</h2>
+    <p>What a new Open World save starts with, plus a little food. In Missions, supplies depend on the crew's loadout.</p>
+    <table class="data"><thead><tr><th>Item</th><th class="n">Amount</th></tr></thead><tbody>{% for x in s.start %}<tr><td>{{ x[0] }}</td><td class="n">{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
+  </div>
+  <aside class="sheet" aria-label="Stats">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
+    <dl>
+      <div><dt>Crew</dt><dd>{{ s.crew }}</dd></div>
+      <div><dt>Torpedo tubes</dt><dd>{{ s.torpedo_tubes }}</dd></div>
+      <div><dt>Engines</dt><dd>{{ s.engines }}</dd></div>
+      <div><dt>Rooms</dt><dd>{{ s.rooms }}</dd></div>
+      <div><dt>Health</dt><dd>{{ u.base_health }}</dd></div>
+      <div><dt>Top speed</dt><dd>{{ u.max_forward_speed }}</dd></div>
+      <div><dt>Turn rate</dt><dd>{{ u.max_turn_rate }}</dd></div>
+    </dl>
+  </aside>
+</article>
+<h2>Floor plan</h2>
+{% include plan.html id=page.data_id %}
+<p class="dim">Render of the game's interior model from above, with the ceiling removed. The hull behind it is the exterior model, stretched to fit because the interior is larger. Station markers show where the user stands. <a href="{{ '/stations/' | relative_url }}">Stations</a>.</p>
+<h2>Rooms</h2>
+<p>{{ s.open_world }}</p>
+{% assign pl = site.data.plans.data | where: "id", page.data_id | first %}
+<div class="scroll"><table class="data"><thead><tr><th>Room</th><th>Deck</th><th>Contents</th></tr></thead><tbody>{% for d in pl.decks %}{% for r in d.rooms %}<tr><td>{{ r.name }}</td><td>{{ d.name | remove: " deck" | replace: "Only", "Single" }}</td><td>{% if r.name contains 'Torpedo Room' %}4 torpedo tubes, {{ r.has | downcase }}{% else %}{{ r.has }}{% endif %}</td></tr>{% endfor %}{% endfor %}</tbody></table></div>

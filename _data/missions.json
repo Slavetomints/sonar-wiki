@@ -1,0 +1,2544 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": 1,
+   "name": "Hit and Sunk",
+   "description": "An enemy officer has been located at a strategic position. His tactical expertise is inflicting heavy losses on our forces. Find and destroy the enemy ship near point 1. Once the attack is complete, head to point 2 for evacuation.",
+   "type": "Attack",
+   "difficulty": 0,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 600,
+   "order": 1,
+   "slug": "hit-and-sunk",
+   "difficulty_name": "Very easy",
+   "type_name": "Attack",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Sink Enemy Frigate",
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 24
+    }
+   ],
+   "enemies": 1
+  },
+  {
+   "id": 14,
+   "name": "Mined Waters",
+   "description": "To disrupt allied shipping, the enemy has laid mines in one of the main shipping channels. A civilian ship carrying cargo vital to our operations must cross the area and reach its destination safely. Your mission is to destroy the naval mines blocking its route with torpedoes.",
+   "type": "Escort",
+   "difficulty": 1,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 860,
+   "order": 2,
+   "slug": "mined-waters",
+   "difficulty_name": "Easy",
+   "type_name": "Escort",
+   "weather": "Night, clear",
+   "size": 2166,
+   "objectives": [
+    "Get Civil Container Ship to the marked point"
+   ],
+   "fails": [
+    "Civil Container Ship sunk"
+   ],
+   "units": [
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 2,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 1,
+     "health": 1.07,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 5,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 47
+    }
+   ],
+   "enemies": 0
+  },
+  {
+   "id": 7,
+   "name": "Underwatch",
+   "description": "The archipelago remains largely uncharted due to the conflict. This mission is part of basic reconnaissance training: explore the region and find key locations for future facilities.",
+   "type": "Exploration",
+   "difficulty": 0,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 800,
+   "order": 3,
+   "slug": "underwatch",
+   "difficulty_name": "Very easy",
+   "type_name": "Exploration",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Reach all 3 marked points"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 2,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 2,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 26
+    }
+   ],
+   "enemies": 1
+  },
+  {
+   "id": 17,
+   "name": "Low Profile",
+   "description": "Following the blow dealt in the previous mission, enemy forces have deployed units to find those responsible. Your submarine must cross an area teeming with enemy patrols. Stay undetected and complete the journey home.",
+   "type": "Stealth",
+   "difficulty": 0,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": true,
+   "target_time_sec": 550,
+   "order": 4,
+   "slug": "low-profile",
+   "difficulty_name": "Very easy",
+   "type_name": "Stealth",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 9
+    },
+    {
+     "name": "Rising-5 Mine",
+     "slug": "rising-5-mine",
+     "n": 3
+    }
+   ],
+   "enemies": 3
+  },
+  {
+   "id": 19,
+   "name": "Among Us",
+   "description": "An enemy frigate in our waters reveals a serious breach in our defenses. Enemy forces may be gathering critical intelligence. Locate and destroy it before the enemy satellite comes within range and the frigate can transmit the information.",
+   "type": "Attack",
+   "difficulty": 1,
+   "time_limit_min": 13,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 600,
+   "order": 5,
+   "slug": "among-us",
+   "difficulty_name": "Easy",
+   "type_name": "Attack",
+   "weather": "Day, clear",
+   "size": 2166,
+   "objectives": [
+    "Sink Enemy Frigate"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 8,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.6,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 5,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 3,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 1
+  },
+  {
+   "id": 34,
+   "name": "Experimental Recovery",
+   "description": "Sunken cargo has been located in an estuary partly controlled by the enemy. The area is dangerous, but the cargo has strategic value: a crate of experimental ammunition of unknown origin. Get in, recover it, and bring it back to base.",
+   "type": "Recovery",
+   "difficulty": 0,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 800,
+   "order": 6,
+   "slug": "experimental-recovery",
+   "difficulty_name": "Very easy",
+   "type_name": "Recovery",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Recover Enemy Ammo Crate",
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 1,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 7
+    }
+   ],
+   "enemies": 2
+  },
+  {
+   "id": 24,
+   "name": "A Fox in the Henhouse",
+   "description": "An enemy submarine is moving silently along civilian trade routes. It has already caused losses among recent convoys. Find and eliminate it before it attacks again.",
+   "type": "Attack",
+   "difficulty": 1,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 400,
+   "order": 7,
+   "slug": "a-fox-in-the-henhouse",
+   "difficulty_name": "Easy",
+   "type_name": "Attack",
+   "weather": "Night, clear",
+   "size": 1444,
+   "objectives": [
+    "Sink Enemy Submarine"
+   ],
+   "fails": [
+    "Any of Civil Tugboat, Civil Fishing Boat sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 5,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 10
+    }
+   ],
+   "enemies": 1
+  },
+  {
+   "id": 32,
+   "name": "Silent Tracking",
+   "description": "We have detected an enemy submarine following suspicious routes in seldom-traveled waters. Its behavior suggests it may be returning to a hidden base. Follow it undetected, identify its home base, and destroy the base.",
+   "type": "Stealth",
+   "difficulty": 1,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": true,
+   "target_time_sec": 800,
+   "order": 8,
+   "slug": "silent-tracking",
+   "difficulty_name": "Easy",
+   "type_name": "Stealth",
+   "weather": "Day, clear",
+   "size": 2166,
+   "objectives": [
+    "Destroy Underwater Base"
+   ],
+   "fails": [
+    "Enemy Submarine sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Underwater Base",
+     "unit": "underwater-base",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 1,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Rising-5 Mine",
+     "slug": "rising-5-mine",
+     "n": 3
+    }
+   ],
+   "enemies": 4
+  },
+  {
+   "id": 2,
+   "name": "Hunter Killer",
+   "description": "Dragan, the enemy general, plans to use one of his flagships in a major military display to boost his followers' morale. Destroying it in its own haven will send a clear message: nowhere is beyond our reach. Infiltrate the estuary without alerting enemy forces, then locate and destroy the target ship at point 1. After the attack, leave the area and reach point 2 for extraction before the enemy can intercept you.",
+   "type": "Attack",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1300,
+   "order": 9,
+   "slug": "hunter-killer",
+   "difficulty_name": "Normal",
+   "type_name": "Attack",
+   "weather": "Day, clear",
+   "size": 2166,
+   "objectives": [
+    "Sink Enemy Destroyer",
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 0.44,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 6
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 20,
+   "name": "UFO Recovery",
+   "description": "We want to recover a downed enemy satellite, but there is only a brief window before the enemy fleet establishes a defensive perimeter. Seize the opportunity, recover it, and leave the area immediately.",
+   "type": "Recovery",
+   "difficulty": 1,
+   "time_limit_min": 15,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 600,
+   "order": 10,
+   "slug": "ufo-recovery",
+   "difficulty_name": "Easy",
+   "type_name": "Recovery",
+   "weather": "Night, clear",
+   "size": 1444,
+   "objectives": [
+    "Reach point 1",
+    "Recover Enemy Satellite",
+    "Reach point 2"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [],
+   "enemies": 3
+  },
+  {
+   "id": 18,
+   "name": "Tactical Espionage Action",
+   "description": "A satellite has crashed into a bay north of your position, occupied by enemy forces. Its data is vital, and we must retrieve it before it falls into enemy hands. Find a safe infiltration route, locate the sunken satellite, and recover it. Avoid the direct approach, which is likely to be heavily defended.",
+   "type": "Stealth",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": true,
+   "target_time_sec": 900,
+   "order": 11,
+   "slug": "tactical-espionage-action",
+   "difficulty_name": "Hard",
+   "type_name": "Stealth",
+   "weather": "Night, clear",
+   "size": 2888,
+   "objectives": [
+    "Recover Enemy Satellite"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 5,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 3,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 16
+    }
+   ],
+   "enemies": 11
+  },
+  {
+   "id": 10,
+   "name": "Run Silent, Run Deep",
+   "description": "Following a recent defeat, large numbers of enemy forces are leaving the combat zone. Your submarine is trapped behind enemy lines. Use the confusion to navigate the underwater passages undetected until you find an escape point.",
+   "type": "Stealth",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": true,
+   "target_time_sec": 1700,
+   "order": 12,
+   "slug": "run-silent-run-deep",
+   "difficulty_name": "Normal",
+   "type_name": "Stealth",
+   "weather": "Day, rain",
+   "size": 2166,
+   "objectives": [
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 4,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [],
+   "enemies": 6
+  },
+  {
+   "id": 3,
+   "name": "Supply Cutoff",
+   "description": "We have received the location of an enemy facility vital to supplying their submarines. Your objective is to destroy the enemy base at point 1. You can fight your way through hostile forces or proceed stealthily to avoid unnecessary engagements.",
+   "type": "Attack",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1000,
+   "order": 13,
+   "slug": "supply-cutoff",
+   "difficulty_name": "Normal",
+   "type_name": "Attack",
+   "weather": "Sunrise",
+   "size": 2166,
+   "objectives": [
+    "Destroy Port"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 5,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy port",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 15
+    }
+   ],
+   "enemies": 8
+  },
+  {
+   "id": 29,
+   "name": "Allied Shield",
+   "description": "The enemy has detected an allied ship en route and is launching repeated attacks to destroy it. Maintain control of the area and protect the ship until it completes its mission and can evacuate.",
+   "type": "Waves",
+   "difficulty": 3,
+   "time_limit_min": 14,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1240,
+   "order": 14,
+   "slug": "allied-shield",
+   "difficulty_name": "Hard",
+   "type_name": "Defense",
+   "weather": "Night, rain",
+   "size": 1444,
+   "objectives": [
+    "Hold out until the timer ends"
+   ],
+   "fails": [
+    "Civil Fishing Boat sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 2,
+     "health": 1.2,
+     "respawns": 1,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 3.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 3
+  },
+  {
+   "id": 8,
+   "name": "I want to be a pirate!",
+   "description": "The Red Emperor's treasure, lost in the ocean years ago, has been found. We have received a report on its location, and it is about to be moved out of the area under cover of darkness. Recover the object before dawn and bring it safely to the extraction point.",
+   "type": "Recovery",
+   "difficulty": 2,
+   "time_limit_min": 15,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 800,
+   "order": 15,
+   "slug": "i-want-to-be-a-pirate",
+   "difficulty_name": "Normal",
+   "type_name": "Recovery",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Reach point 1",
+    "Recover Corsair Chest",
+    "Reach point 2"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 2,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 2
+  },
+  {
+   "id": 27,
+   "name": "Hunter Hunted",
+   "description": "We have detected an enemy submarine returning to base after sinking one of our units. If it reaches its destination, we will lose our chance to neutralize it. Intercept and destroy it before it reaches the base. Proceed with caution: enemy fleet units are likely escorting it.",
+   "type": "Attack",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1050,
+   "order": 16,
+   "slug": "hunter-hunted",
+   "difficulty_name": "Normal",
+   "type_name": "Attack",
+   "weather": "Sunset",
+   "size": 2888,
+   "objectives": [
+    "Sink Enemy Submarine"
+   ],
+   "fails": [
+    "Enemy Submarine reaching the marked point"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 2,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Underwater Base",
+     "unit": "underwater-base",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 2,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 33
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 25,
+   "name": "Fishermen's Escort",
+   "description": "A fishing boat is following its usual route, unaware that these waters have been claimed by the enemy. It is in grave danger, and only your submarine is close enough to prevent a tragedy. Escort the boat and ensure its safety.",
+   "type": "Escort",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1320,
+   "order": 17,
+   "slug": "fishermens-escort",
+   "difficulty_name": "Hard",
+   "type_name": "Escort",
+   "weather": "Day, clear",
+   "size": 2166,
+   "objectives": [
+    "Get Civil Fishing Boat to the marked point"
+   ],
+   "fails": [
+    "Civil Fishing Boat sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 0.64,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 3.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 5
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 22,
+   "name": "Under Cover of Darkness",
+   "description": "Darkness offers a rare opportunity to cross enemy-patrolled routes. The patrols' visibility is reduced, but their presence is not. Cross the area and reach the destination to the northwest.",
+   "type": "Stealth",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": true,
+   "target_time_sec": 1200,
+   "order": 18,
+   "slug": "under-cover-of-darkness",
+   "difficulty_name": "Normal",
+   "type_name": "Stealth",
+   "weather": "Night, clear",
+   "size": 2166,
+   "objectives": [
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [],
+   "enemies": 4
+  },
+  {
+   "id": 28,
+   "name": "Night Convoy",
+   "description": "Nightfall is our only chance to evacuate this civilian convoy. The enemy could be watching the escape routes for any movement. Accompany the convoy throughout the operation and prevent any enemy ambushes.",
+   "type": "Escort",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1200,
+   "order": 19,
+   "slug": "night-convoy",
+   "difficulty_name": "Normal",
+   "type_name": "Escort",
+   "weather": "Night, clear",
+   "size": 2166,
+   "objectives": [
+    "Get 2 × Civil Container Ship to the marked point"
+   ],
+   "fails": [
+    "Any of 2 × Civil Container Ship sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 2,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 10
+    }
+   ],
+   "enemies": 4
+  },
+  {
+   "id": 12,
+   "name": "Give me a ping",
+   "description": "During a routine operation, an allied tugboat detected a highly valuable mineral beneath the water. The crew has secured the area but lacks the means to recover the cargo. Use sonar to locate the tugboat and recover the object from underwater.",
+   "type": "Recovery",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 600,
+   "order": 20,
+   "slug": "give-me-a-ping",
+   "difficulty_name": "Hard",
+   "type_name": "Recovery",
+   "weather": "Day, storm",
+   "size": 2888,
+   "objectives": [
+    "Recover Chronodium"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 2,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 23
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 39,
+   "name": "Crazy Ivan Maneuver",
+   "description": "We need to destroy this base at any cost! The enemy knows its importance and has completely blocked the approaches with mines, bombs, and every kind of explosive. Clear a path to the base and destroy it.",
+   "type": "Attack",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1000,
+   "order": 21,
+   "slug": "crazy-ivan-maneuver",
+   "difficulty_name": "Hard",
+   "type_name": "Attack",
+   "weather": "Night, clear",
+   "size": 2166,
+   "objectives": [
+    "Destroy Port"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy port",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Rising-5 Mine",
+     "slug": "rising-5-mine",
+     "n": 16
+    },
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 93
+    },
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 9
+    }
+   ],
+   "enemies": 1
+  },
+  {
+   "id": 38,
+   "name": "Fireworks",
+   "description": "A large concentration of enemy destroyers has been located, but a direct attack would pose an unacceptable risk. Instead, an allied bomber will carry out a precision strike. Slip between the patrols at maximum depth, identify the six targets, and await the sign of success: the glow of impacts lighting up the horizon like fireworks.",
+   "type": "Exploration",
+   "difficulty": 2,
+   "time_limit_min": 12,
+   "fog_of_war": false,
+   "stealth": true,
+   "target_time_sec": 900,
+   "order": 22,
+   "slug": "fireworks",
+   "difficulty_name": "Normal",
+   "type_name": "Exploration",
+   "weather": "Day, rain",
+   "size": 2166,
+   "objectives": [
+    "Tag 6 enemies"
+   ],
+   "fails": [
+    "Any of 8 × Enemy Destroyer sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 8,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 4,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 8
+  },
+  {
+   "id": 4,
+   "name": "Sink the Fleet",
+   "description": "Enemy forces have discovered the location of an oil platform in our territory, from which one of our supply ships has departed. Defend the ship at all costs.",
+   "type": "Waves",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 500,
+   "order": 23,
+   "slug": "sink-the-fleet",
+   "difficulty_name": "Normal",
+   "type_name": "Defense",
+   "weather": "Day, rain",
+   "size": 1444,
+   "objectives": [
+    "Sink 2 × Enemy Frigate, Enemy Destroyer, Enemy Submarine; Sink 4 enemies"
+   ],
+   "fails": [
+    "Civil Container Ship sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 4
+  },
+  {
+   "id": 5,
+   "name": "Channel Switch",
+   "description": "The channel has become a frequent ambush site since the enemy began hostilities. An allied freighter must cross it to supply an isolated region. Protect it from enemy attacks and keep it safe until it reaches its destination.",
+   "type": "Escort",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1350,
+   "order": 24,
+   "slug": "channel-switch",
+   "difficulty_name": "Hard",
+   "type_name": "Escort",
+   "weather": "Sunset",
+   "size": 1444,
+   "objectives": [
+    "Get Civil Container Ship to the marked point"
+   ],
+   "fails": [
+    "Civil Container Ship sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 1,
+     "health": 20.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 4
+  },
+  {
+   "id": 33,
+   "name": "The Lion's Den",
+   "description": "A heavily fortified enemy base has been located. The mission is difficult, but not impossible: stay hidden until you are inside the lion's den. Once inside, unleash hell with your torpedoes until nothing is left standing.",
+   "type": "Stealth",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": true,
+   "target_time_sec": 1200,
+   "order": 25,
+   "slug": "the-lions-den",
+   "difficulty_name": "Normal",
+   "type_name": "Stealth",
+   "weather": "Night, clear",
+   "size": 1444,
+   "objectives": [
+    "Reach point 1",
+    "Reach point 2",
+    "Destroy Underwater Base"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 3,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Underwater Base (friendly)",
+     "unit": "underwater-base",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Underwater Base",
+     "unit": "underwater-base",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 2
+    },
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 26
+    }
+   ],
+   "enemies": 9
+  },
+  {
+   "id": 31,
+   "name": "Base Duel",
+   "description": "The conflict in this region has settled into a static front: two opposing ports a short distance apart. To break the deadlock, your mission is to destroy the enemy port without losing ours in the process.",
+   "type": "Attack",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 400,
+   "order": 26,
+   "slug": "base-duel",
+   "difficulty_name": "Hard",
+   "type_name": "Attack",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Destroy Port"
+   ],
+   "fails": [
+    "Port destroyed",
+    "Any of 2 × Enemy Destroyer, 2 × Enemy Frigate reaching the marked point"
+   ],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 3,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy port",
+     "unit": null,
+     "n": 1,
+     "health": null,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 45
+    }
+   ],
+   "enemies": 6
+  },
+  {
+   "id": 6,
+   "name": "Phantom Signals",
+   "description": "The enemy has set up several facilities in a remote archipelago, but their exact purpose is unknown. Sail past these facilities and map them before the enemy launches a full-scale attack. Time is against us.",
+   "type": "Exploration",
+   "difficulty": 3,
+   "time_limit_min": 15,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1400,
+   "order": 27,
+   "slug": "phantom-signals",
+   "difficulty_name": "Hard",
+   "type_name": "Exploration",
+   "weather": "Sunset",
+   "size": 2888,
+   "objectives": [
+    "Reach all 5 marked points"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 3,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 2
+    },
+    {
+     "name": "Sentinel 1 - Surface Mine",
+     "slug": "sentinel-1-surface-mine",
+     "n": 3
+    },
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 25
+    }
+   ],
+   "enemies": 4
+  },
+  {
+   "id": 11,
+   "name": "Convoy Babysitter",
+   "description": "We are traveling with several freighters carrying cargo so valuable that losing it could change the course of the campaign. Knowing this, the enemy has deployed units to intercept them. Secure the convoy and ensure the cargo reaches its destination intact.",
+   "type": "Escort",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 750,
+   "order": 28,
+   "slug": "convoy-babysitter",
+   "difficulty_name": "Hard",
+   "type_name": "Escort",
+   "weather": "Day, clear",
+   "size": 1444,
+   "objectives": [
+    "Get Civil Container Ship to the marked point"
+   ],
+   "fails": [
+    "Any of 2 × Civil Container Ship sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 2,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [],
+   "enemies": 4
+  },
+  {
+   "id": 15,
+   "name": "The Prototype",
+   "description": "Recent reports suggest the enemy is close to completing a prototype capable of shifting the naval balance of the war. A component that broke off during a test has been located on the seabed. Infiltrate the area, seize the device, and escape before you are intercepted so we can study it.",
+   "type": "Recovery",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1400,
+   "order": 29,
+   "slug": "the-prototype",
+   "difficulty_name": "Hard",
+   "type_name": "Recovery",
+   "weather": "Night, storm",
+   "size": 2166,
+   "objectives": [
+    "Recover Enemy Prototype",
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.52,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.04,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 2,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 20
+    }
+   ],
+   "enemies": 7
+  },
+  {
+   "id": 36,
+   "name": "The Final Offensive",
+   "description": "Dragan's forces have lost control of the sector but are trying to turn the tide with a massive counterattack. Our base is their primary target. Hold the line and eliminate every enemy wave.",
+   "type": "Waves",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1000,
+   "order": 30,
+   "slug": "the-final-offensive",
+   "difficulty_name": "Hard",
+   "type_name": "Defense",
+   "weather": "Day, storm",
+   "size": 2166,
+   "objectives": [
+    "Sink 3 × Enemy Submarine, 2 × Enemy Destroyer; Sink 5 enemies"
+   ],
+   "fails": [
+    "Port destroyed"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 2,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 20
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 37,
+   "name": "Widowmaker",
+   "description": "Intelligence has identified a sea route that several enemy units will use in the coming hours. A direct confrontation would be too risky, so we will use a more discreet approach. Mine the route unseen and let the enemy sail into their own trap.",
+   "type": "Stealth",
+   "difficulty": 2,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": true,
+   "target_time_sec": 900,
+   "order": 31,
+   "slug": "widowmaker",
+   "difficulty_name": "Normal",
+   "type_name": "Stealth",
+   "weather": "Sunset",
+   "size": 1444,
+   "objectives": [
+    "Sink 2 × Enemy Frigate, Enemy Destroyer"
+   ],
+   "fails": [
+    "Any of 2 × Enemy Frigate, Enemy Destroyer reaching the marked point"
+   ],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 2,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [],
+   "enemies": 3
+  },
+  {
+   "id": 23,
+   "name": "20.000 Leagues",
+   "description": "Enemy forces have been secretly experimenting on young Kraken in a marine area whose origins were unknown until now. Infiltrate the area, recover all the Kraken eggs, and evacuate. Adults patrol the area, so proceed with extreme caution.",
+   "type": "Exploration",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1250,
+   "order": 32,
+   "slug": "20-000-leagues",
+   "difficulty_name": "Hard",
+   "type_name": "Exploration",
+   "weather": "Blood ocean",
+   "size": 2166,
+   "objectives": [
+    "Recover 4 items",
+    "Reach all 3 marked points; Recover Kraken Egg",
+    "Recover Kraken Egg"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Hostile Kraken",
+     "unit": "hostile-kraken",
+     "n": 3,
+     "health": 0.1,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 10
+    }
+   ],
+   "enemies": 3
+  },
+  {
+   "id": 35,
+   "name": "Last Stand",
+   "description": "The enemy has used prior intelligence to prepare an offensive at our units' return point. The allied convoy is vulnerable, and the enemy fleet is already in position. Defend the convoy and defeat the enemy forces before they reach it.",
+   "type": "Escort",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 1250,
+   "order": 33,
+   "slug": "last-stand",
+   "difficulty_name": "Hard",
+   "type_name": "Escort",
+   "weather": "Day, clear",
+   "size": 2166,
+   "objectives": [
+    "Get Civil Fishing Boat to the marked point",
+    "Get Civil Tugboat to the marked point"
+   ],
+   "fails": [
+    "Any of Civil Tugboat, Civil Fishing Boat sunk"
+   ],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 0.54,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 1,
+     "health": 0.91,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 1,
+     "health": 1.48,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 6
+    }
+   ],
+   "enemies": 5
+  },
+  {
+   "id": 26,
+   "name": "Operation Snakehead",
+   "description": "After taking damage in combat, an enemy submarine has begun a hasty retreat. Its current condition makes it vulnerable, but if it escapes, it will become a threat again. Cut off its escape.",
+   "type": "Attack",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 800,
+   "order": 34,
+   "slug": "operation-snakehead",
+   "difficulty_name": "Hard",
+   "type_name": "Attack",
+   "weather": "Day, clear",
+   "size": 2888,
+   "objectives": [
+    "Sink Enemy Submarine"
+   ],
+   "fails": [
+    "Enemy Submarine reaching the marked point"
+   ],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 1,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [],
+   "enemies": 6
+  },
+  {
+   "id": 13,
+   "name": "Resistance is futile",
+   "description": "Your submarine has been discovered in hostile territory, and you have requested urgent support. Reinforcements have confirmed they are on their way, but the enemy has also intercepted the transmission. Hold off the waves of attacks until help arrives.",
+   "type": "Waves",
+   "difficulty": 4,
+   "time_limit_min": 10,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 900,
+   "order": 35,
+   "slug": "resistance-is-futile",
+   "difficulty_name": "Very hard",
+   "type_name": "Defense",
+   "weather": "Day, storm",
+   "size": 2888,
+   "objectives": [
+    "Hold out until the timer ends"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 2.51,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 5,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 7,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 3,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 9
+    }
+   ],
+   "enemies": 16
+  },
+  {
+   "id": 21,
+   "name": "Closing the loop",
+   "description": "The enemy has been located within our zone of control, but all signs suggest they are preparing to withdraw. If they escape, we will lose a key opportunity to disrupt their operations. Find and destroy them before they join Dragan's forces.",
+   "type": "Attack",
+   "difficulty": 4,
+   "time_limit_min": 20,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 600,
+   "order": 36,
+   "slug": "closing-the-loop",
+   "difficulty_name": "Very hard",
+   "type_name": "Attack",
+   "weather": "Day, storm",
+   "size": 2888,
+   "objectives": [
+    "Sink Enemy Frigate"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Offshore Platform",
+     "unit": null,
+     "n": 2,
+     "health": null,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 11,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Tugboat",
+     "unit": "civil-tugboat",
+     "n": 8,
+     "health": 0.5,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 10,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Container Ship",
+     "unit": "civil-container-ship",
+     "n": 7,
+     "health": 2.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 1,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 26
+    }
+   ],
+   "enemies": 1
+  },
+  {
+   "id": 9,
+   "name": "Uncharted Waters",
+   "description": "Recent reports suggest an enemy facility exists in barely charted waters. Find it and destroy it. The mission must remain completely covert to prevent the enemy from reinforcing their positions before the fireworks begin.",
+   "type": "Stealth",
+   "difficulty": 4,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": true,
+   "target_time_sec": 1500,
+   "order": 37,
+   "slug": "uncharted-waters",
+   "difficulty_name": "Very hard",
+   "type_name": "Stealth",
+   "weather": "Night, rain",
+   "size": 1444,
+   "objectives": [
+    "Destroy Underwater Base"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 3,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Aircraft Carrier",
+     "unit": "enemy-aircraft-carrier",
+     "n": 2,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Underwater Base",
+     "unit": "underwater-base",
+     "n": 1,
+     "health": 2.0,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 7
+    }
+   ],
+   "enemies": 9
+  },
+  {
+   "id": 30,
+   "name": "Operation Thaw",
+   "description": "After a failed reconnaissance operation, your submarine is trapped in the enemy archipelago. High command has identified several extraction points, although most are heavily defended. Find one guarded by allied ships and use it to escape.",
+   "type": "Exploration",
+   "difficulty": 3,
+   "time_limit_min": null,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 500,
+   "order": 38,
+   "slug": "operation-thaw",
+   "difficulty_name": "Hard",
+   "type_name": "Exploration",
+   "weather": "Day, clear",
+   "size": 2888,
+   "objectives": [
+    "Reach the marked point"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 5,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 7,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 4,
+     "health": 1.2,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Civil Fishing Boat",
+     "unit": "civil-fishing-boat",
+     "n": 3,
+     "health": 0.3,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Civil Oil Tanker",
+     "unit": "civil-oil-tanker",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "other"
+    },
+    {
+     "name": "Whale",
+     "unit": "whale",
+     "n": 1,
+     "health": 0.1,
+     "respawns": null,
+     "side": "other"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 13
+    }
+   ],
+   "enemies": 16
+  },
+  {
+   "id": 16,
+   "name": "The Dawn Destroyer",
+   "description": "Darkness and the storm had kept you hidden, but a destroyer from Dragan's forces has pinpointed your position. It has gathered a large fleet ready to blow your submarine to pieces, while the storm makes any retreat difficult. Hold out until first light, when allied reinforcements will arrive.",
+   "type": "Waves",
+   "difficulty": 4,
+   "time_limit_min": 20,
+   "fog_of_war": true,
+   "stealth": false,
+   "target_time_sec": 1500,
+   "order": 39,
+   "slug": "the-dawn-destroyer",
+   "difficulty_name": "Very hard",
+   "type_name": "Defense",
+   "weather": "Night, storm",
+   "size": 2166,
+   "objectives": [
+    "Sink 9 enemies; Hold out until the timer ends"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Enemy Submarine",
+     "unit": "enemy-submarine",
+     "n": 4,
+     "health": 1.0,
+     "respawns": 5,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 3,
+     "health": 1.0,
+     "respawns": 5,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Frigate",
+     "unit": "enemy-frigate",
+     "n": 1,
+     "health": 1.0,
+     "respawns": null,
+     "side": "enemy"
+    },
+    {
+     "name": "Enemy Destroyer",
+     "unit": "enemy-destroyer",
+     "n": 3,
+     "health": 1.2,
+     "respawns": 5,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 8
+    }
+   ],
+   "enemies": 11
+  },
+  {
+   "id": 101,
+   "name": "Golden Throne",
+   "description": "Mafia boss Tony is building a new mansion in a tropical paradise, but one of his outrageous luxuries fell into the sea during transport: a solid-gold toilet, now sitting on the ocean floor. And hey, stealing from a thief hardly counts as stealing… so let's go get that throne! Just one thing: once you've got it, get out of there fast! Word is Tony's boats are packing military-grade weapons, and the boss doesn't like people meddling in his business… especially his bathroom business!",
+   "type": "Attack",
+   "difficulty": 4,
+   "time_limit_min": 20,
+   "fog_of_war": false,
+   "stealth": false,
+   "target_time_sec": 900,
+   "order": 40,
+   "slug": "golden-throne",
+   "difficulty_name": "Very hard",
+   "type_name": "Attack",
+   "weather": "Vice City",
+   "size": 2888,
+   "objectives": [
+    "Reach point 1",
+    "Recover Golden Throne",
+    "Reach point 2"
+   ],
+   "fails": [],
+   "units": [
+    {
+     "name": "Hostile fishing boat",
+     "unit": null,
+     "n": 24,
+     "health": 0.3,
+     "respawns": null,
+     "side": "enemy"
+    }
+   ],
+   "mines": [
+    {
+     "name": "Juggernaut Heavy Mine",
+     "slug": "juggernaut-heavy-mine",
+     "n": 49
+    },
+    {
+     "name": "Naval Mine",
+     "slug": "naval-mine",
+     "n": 13
+    }
+   ],
+   "enemies": 24
+  }
+ ]
+}

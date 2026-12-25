@@ -1,0 +1,19 @@
+---
+layout: default
+title: Weapons
+description: Damage, range, speed and price for every torpedo and mine in S.O.N.A.R.
+---
+{% assign ws = site.weapons | sort: "order" %}{% assign us = site.units | sort: "order" %}
+<h1>Weapons</h1>
+<div class="scroll"><table class="data sortable">
+<thead><tr><th>Weapon</th><th class="n">Damage</th><th class="n">Blast radius</th><th class="n">Range</th><th class="n">Speed</th><th class="n">Turn rate</th><th class="n">Price</th></tr></thead>
+<tbody>{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}
+<tr><td><a class="withart" href="{{ p.url | relative_url }}"><span class="plate"><img src="{{ '/assets/img/weapons/' | append: w.id | append: '.webp' | relative_url }}" alt="" width="44" height="44"></span>{{ p.title }}</a></td><td class="n">{{ w.damage }}</td><td class="n">{{ w.blast_radius }}</td><td class="n">{{ w.max_range | default: "" }}</td><td class="n">{{ w.speed | default: "" }}</td><td class="n">{{ w.turn_rate | default: "" }}</td><td class="n" data-v="{{ w.price }}">{% include coin.html n=w.price %}</td></tr>{% endfor %}</tbody>
+</table></div>
+<p class="dim">Mines have no range, speed or turn rate.</p>
+<h2>Hits to destroy</h2>
+<p>Hits needed at base health. Missions can raise or lower a ship's health. One-hit kills are in ochre.</p>
+<div class="scroll"><table class="data matrix">
+<thead><tr><th>Target</th>{% for p in ws %}<th class="n"><a href="{{ p.url | relative_url }}">{{ p.title | replace: ' Torpedo','' | replace: ' - Surface Mine','' | replace: 'Juggernaut ','' }}</a></th>{% endfor %}</tr></thead>
+<tbody>{% for t in us %}{% if t.data_id != "Player_Submarine" and t.data_id != "Whale" %}{% assign u = site.data.units.data | where: "id", t.data_id | first %}<tr><td><a href="{{ t.url | relative_url }}">{{ t.title }}</a></td>{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}{% assign h = u.base_health | divided_by: w.damage | ceil %}<td class="n{% if h == 1 %} one{% endif %}">{{ h }}</td>{% endfor %}</tr>{% endif %}{% endfor %}</tbody>
+</table></div>

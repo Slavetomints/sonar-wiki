@@ -1,0 +1,117 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "name": "Helmsman",
+   "why": "Spent the most time at the helm"
+  },
+  {
+   "name": "Sleepyhead",
+   "why": "Slept the longest"
+  },
+  {
+   "name": "Chatterbox",
+   "why": "Spent the most time talking over the intercom"
+  },
+  {
+   "name": "Lookout",
+   "why": "Spent the most time using the periscope"
+  },
+  {
+   "name": "Diver",
+   "why": "Spent the most time operating the dive controls"
+  },
+  {
+   "name": "Voyeur",
+   "why": "Spent the most time watching the cameras"
+  },
+  {
+   "name": "Bookworm",
+   "why": "Spent the most time consulting the manual"
+  },
+  {
+   "name": "Control Freak",
+   "why": "Spent the most time on the Diagnostics screen"
+  },
+  {
+   "name": "Gunner",
+   "why": "Fired the most torpedoes"
+  },
+  {
+   "name": "Handyman",
+   "why": "Completed the most repairs"
+  },
+  {
+   "name": "Cook",
+   "why": "Cooked the most meals"
+  },
+  {
+   "name": "Barista",
+   "why": "Brewed the most coffee"
+  },
+  {
+   "name": "Accident-Prone",
+   "why": "Was injured the most times"
+  },
+  {
+   "name": "Pyromaniac",
+   "why": "Set the most crewmates on fire"
+  },
+  {
+   "name": "Bully",
+   "why": "Dealt out the most slaps"
+  },
+  {
+   "name": "Treasure Hunter",
+   "why": "Recovered the most treasures"
+  },
+  {
+   "name": "Firefighter",
+   "why": "Extinguished the most fires"
+  },
+  {
+   "name": "AFK",
+   "why": "Contributed the least"
+  },
+  {
+   "name": "Queasy",
+   "why": "Threw up the most times"
+  },
+  {
+   "name": "Bathroom Regular",
+   "why": "Spent the most time in the bathroom"
+  },
+  {
+   "name": "Clean Freak",
+   "why": "Washed their hands the most times"
+  },
+  {
+   "name": "Navigator",
+   "why": "Plotted the most routes"
+  },
+  {
+   "name": "Armorer",
+   "why": "Loaded the most ammunition"
+  },
+  {
+   "name": "Refueler",
+   "why": "Refueled the engines most often"
+  },
+  {
+   "name": "Glutton",
+   "why": "Ate the most food"
+  },
+  {
+   "name": "Coffee Addict",
+   "why": "Drank the most coffee"
+  },
+  {
+   "name": "Purifier",
+   "why": "Replaced the most CO2 filters"
+  },
+  {
+   "name": "Keen Ear",
+   "why": "Spent the most time operating sonar"
+  }
+ ]
+}

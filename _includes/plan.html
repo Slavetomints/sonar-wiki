@@ -1,0 +1,16 @@
+{% assign p = site.data.plans.data | where: "id", include.id | first %}
+<div class="plan" data-plan>
+  <div class="layers" role="group" aria-label="What to show">
+    {% assign ls = "station:Stations|tube:Torpedo tube pairs|pump:Water pumps|tool:Tool racks|fuse:Fuse boxes|fan:Fan switches|intercom:Intercoms|camera:Cameras|home:Bunk, food and toilet" | split: "|" %}
+    {% for l in ls %}{% assign q = l | split: ":" %}{% assign k = q[0] %}{% assign n = p.counts[k] %}{% if n %}<button type="button" data-show="{{ k }}" aria-pressed="{% if k == 'station' or k == 'tube' %}true{% else %}false{% endif %}">{{ q[1] }} ({{ n }})</button>{% endif %}{% endfor %}
+  </div>
+  <div class="paper sea"><div class="paper-in">
+  {% for d in p.decks %}{% if p.decks.size > 1 %}<p class="deckname">{{ d.name }}</p>{% endif %}
+  <svg viewBox="0 0 1000 {{ d.h }}" role="group" aria-label="{{ d.name }} floor plan, bow on the left">
+    <image href="{{ '/assets/img/plans/' | append: d.img | append: '.webp' | relative_url }}" width="1000" height="{{ d.h }}"/>
+    {% for r in d.rooms %}<g class="room" tabindex="0" role="button" data-n="{{ r.name | escape }}" data-has="{{ r.has | escape }}" aria-label="{{ r.name }}"><rect x="{{ r.x }}" y="{{ r.y }}" width="{{ r.w }}" height="{{ r.h }}" rx="8"/>{% for t in r.lines %}<text text-anchor="middle" x="{{ r.tx }}" y="{{ forloop.index0 | times: 13 | plus: r.ty }}">{{ t }}</text>{% endfor %}</g>{% endfor %}
+    {% for m in d.marks %}{% case m.g %}{% when 'station' %}{% assign ic = m.href %}{% if ic == 'super-station' %}{% assign ic = 'console' %}{% endif %}{% when 'tube' %}{% assign ic = 'weapons' %}{% when 'tool' %}{% assign ic = 'pipe' %}{% when 'camera' %}{% assign ic = 'cameras' %}{% when 'home' %}{% case m.n %}{% when 'Bunk' %}{% assign ic = 'bed' %}{% when 'Toilet' %}{% assign ic = 'wc' %}{% when 'Grill' %}{% assign ic = 'fire' %}{% when 'Coffee machine' %}{% assign ic = 'coffee' %}{% else %}{% assign ic = 'home' %}{% endcase %}{% else %}{% assign ic = m.g %}{% endcase %}<g class="mk {{ m.g }}{% unless m.g == 'station' or m.g == 'tube' %} off{% endunless %}" data-n="{{ m.n | escape }}"{% if m.href %} data-href="{{ '/stations/#' | append: m.href | relative_url }}"{% endif %} tabindex="0" role="button" aria-label="{{ m.n }}"><circle cx="{{ m.x }}" cy="{{ m.y }}" r="{% if m.g == 'station' %}10.5{% else %}8{% endif %}"/>{% if ic == 'home' %}<circle class="in" cx="{{ m.x }}" cy="{{ m.y }}" r="3"/>{% elsif ic == 'lights' %}<path class="rays" transform="translate({{ m.x }} {{ m.y }})" d="M0-7v2.500M0 7v-2.500M-7 0h2.500M7 0h-2.500M-5-5l1.800 1.800M5-5l-1.800 1.800M-5 5l1.800-1.800M5 5l-1.800-1.800M-1.500 0h3"/>{% else %}{% if m.g == 'station' %}<image href="{{ '/assets/img/icons/' | append: ic | append: '.webp' | relative_url }}" x="{{ m.x | minus: 7 }}" y="{{ m.y | minus: 7 }}" width="14" height="14"/>{% else %}<image href="{{ '/assets/img/icons/' | append: ic | append: '.webp' | relative_url }}" x="{{ m.x | minus: 5.5 }}" y="{{ m.y | minus: 5.5 }}" width="11" height="11"/>{% endif %}{% endif %}</g>{% endfor %}
+  </svg>{% endfor %}
+  </div></div>
+  <div class="readout" aria-live="polite">Select a room or marker for details. The bow is on the left.</div>
+</div>

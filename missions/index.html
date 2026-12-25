@@ -1,0 +1,16 @@
+---
+layout: default
+title: Missions
+description: Every S.O.N.A.R. mission with difficulty, target time, enemy count and map.
+---
+<h1>Missions</h1>
+<div class="tally" id="mfilter"><span><b id="mcount">{{ site.data.missions.data | size }}</b> shown</span>
+<label>Type <select id="mtype"><option value="">All</option>{% assign types = site.data.missions.data | map: "type_name" | uniq | sort %}{% for t in types %}<option>{{ t }}</option>{% endfor %}</select></label>
+<label>Difficulty <select id="mdiff"><option value="">All</option><option>Very easy</option><option>Easy</option><option>Normal</option><option>Hard</option><option>Very hard</option></select></label></div>
+<div class="scroll"><table class="data sortable" id="mtable">
+<thead><tr><th>Mission</th><th>Type</th><th class="n">Difficulty</th><th class="n">Enemies</th><th class="n">Target time</th><th class="n">Time limit</th><th>Conditions</th></tr></thead>
+<tbody>{% for m in site.data.missions.data %}<tr data-type="{{ m.type_name }}" data-diff="{{ m.difficulty_name }}"><td><a href="{{ '/missions/' | append: m.slug | append: '/' | relative_url }}">{{ m.name }}</a></td><td>{{ m.type_name }}</td><td class="n" data-v="{{ m.difficulty }}">{{ m.difficulty_name }}</td><td class="n">{{ m.enemies }}</td><td class="n" data-v="{{ m.target_time_sec }}">{% include time.html s=m.target_time_sec %}</td><td class="n" data-v="{{ m.time_limit_min }}">{% if m.time_limit_min %}{{ m.time_limit_min }} min{% endif %}</td><td>{{ m.weather }}{% if m.fog_of_war %}, fog of war{% endif %}{% if m.stealth %}, stealth{% endif %}</td></tr>{% endfor %}</tbody>
+</table></div>
+<h2 id="deathmatch">Deathmatch maps</h2>
+<p>Both teams have the same number of buoys. Every match has a 20 minute limit.</p>
+<div class="dmaps">{% for d in site.data.deathmatch.data %}<details><summary><strong>{{ d.name }}</strong> <span>{{ d.buoys }} buoys per team. {{ d.weather }}.</span></summary><template>{% include map.html id=d.id on="start,buoyr,buoyb" label=d.name %}</template></details>{% endfor %}</div>

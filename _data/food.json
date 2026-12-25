@@ -1,0 +1,205 @@
+{
+  "game_build": "27466263",
+  "data": [
+    {
+      "id": "Sandwich",
+      "name": "Sandwich",
+      "hunger": 0.3,
+      "stamina": 0.2,
+      "satiation": 90,
+      "cook_time": 35,
+      "unlock_level": 1,
+      "price": 250
+    },
+    {
+      "id": "Sausage",
+      "name": "Sausage",
+      "hunger": 0.42,
+      "stamina": 0.25,
+      "satiation": 150,
+      "cook_time": 40,
+      "unlock_level": 2,
+      "price": 500
+    },
+    {
+      "id": "DonutClean",
+      "name": "Donut",
+      "hunger": 0.32,
+      "stamina": 0.35,
+      "satiation": 100,
+      "cook_time": 20,
+      "unlock_level": 3,
+      "price": 250
+    },
+    {
+      "id": "Banana",
+      "name": "Banana",
+      "hunger": 0.34,
+      "stamina": 0.4,
+      "satiation": 110,
+      "cook_time": 20,
+      "unlock_level": 4,
+      "price": 250
+    },
+    {
+      "id": "Sandwich2",
+      "name": "Sub Sandwich",
+      "hunger": 0.36,
+      "stamina": 0.25,
+      "satiation": 125,
+      "cook_time": 35,
+      "unlock_level": 5,
+      "price": 500
+    },
+    {
+      "id": "Hamburger",
+      "name": "Hamburger Patty",
+      "hunger": 0.56,
+      "stamina": 0.45,
+      "satiation": 240,
+      "cook_time": 50,
+      "unlock_level": 6,
+      "price": 750
+    },
+    {
+      "id": "Apple",
+      "name": "Apple",
+      "hunger": 0.38,
+      "stamina": 0.28,
+      "satiation": 140,
+      "cook_time": 20,
+      "unlock_level": 7,
+      "price": 500
+    },
+    {
+      "id": "Chips",
+      "name": "Chips",
+      "hunger": 0.4,
+      "stamina": 0.35,
+      "satiation": 150,
+      "cook_time": 20,
+      "unlock_level": 8,
+      "price": 500
+    },
+    {
+      "id": "Croissant",
+      "name": "Croissant",
+      "hunger": 0.42,
+      "stamina": 0.4,
+      "satiation": 165,
+      "cook_time": 20,
+      "unlock_level": 9,
+      "price": 500
+    },
+    {
+      "id": "Chicken",
+      "name": "Chicken drumstick",
+      "hunger": 0.7,
+      "stamina": 0.45,
+      "satiation": 360,
+      "cook_time": 40,
+      "unlock_level": 10,
+      "price": 1000
+    },
+    {
+      "id": "Cookie",
+      "name": "Cookie",
+      "hunger": 0.44,
+      "stamina": 0.45,
+      "satiation": 180,
+      "cook_time": 20,
+      "unlock_level": 11,
+      "price": 500
+    },
+    {
+      "id": "Orange",
+      "name": "Orange",
+      "hunger": 0.46,
+      "stamina": 0.35,
+      "satiation": 195,
+      "cook_time": 20,
+      "unlock_level": 12,
+      "price": 500
+    },
+    {
+      "id": "Barrita",
+      "name": "Cereal bar",
+      "hunger": 0.48,
+      "stamina": 0.6,
+      "satiation": 215,
+      "cook_time": 20,
+      "unlock_level": 13,
+      "price": 750
+    },
+    {
+      "id": "FishSteak",
+      "name": "Fish Steak",
+      "hunger": 0.84,
+      "stamina": 0.5,
+      "satiation": 510,
+      "cook_time": 40,
+      "unlock_level": 14,
+      "price": 1500
+    },
+    {
+      "id": "Pear",
+      "name": "Pear",
+      "hunger": 0.5,
+      "stamina": 0.38,
+      "satiation": 235,
+      "cook_time": 20,
+      "unlock_level": 15,
+      "price": 750
+    },
+    {
+      "id": "Muffin",
+      "name": "Muffin",
+      "hunger": 0.52,
+      "stamina": 0.5,
+      "satiation": 255,
+      "cook_time": 20,
+      "unlock_level": 16,
+      "price": 750
+    },
+    {
+      "id": "Bagel",
+      "name": "Bagel",
+      "hunger": 0.54,
+      "stamina": 0.48,
+      "satiation": 280,
+      "cook_time": 35,
+      "unlock_level": 17,
+      "price": 750
+    },
+    {
+      "id": "Pretzel",
+      "name": "Pretzel",
+      "hunger": 0.56,
+      "stamina": 0.5,
+      "satiation": 300,
+      "cook_time": 20,
+      "unlock_level": 18,
+      "price": 1000
+    },
+    {
+      "id": "DonutPink",
+      "name": "Pink Donut",
+      "hunger": 0.58,
+      "stamina": 0.6,
+      "satiation": 320,
+      "cook_time": 20,
+      "unlock_level": 19,
+      "price": 1000
+    },
+    {
+      "id": "Beef",
+      "name": "Beef Steak",
+      "hunger": 1.0,
+      "stamina": 0.55,
+      "satiation": 720,
+      "cook_time": 60,
+      "unlock_level": 20,
+      "price": 2000
+    }
+  ]
+}

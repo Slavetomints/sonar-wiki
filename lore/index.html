@@ -1,0 +1,37 @@
+---
+layout: default
+title: Lore
+description: Story, sea floor scenery, treasure descriptions, crew titles and references in S.O.N.A.R.
+---
+<h1>Lore</h1>
+<p class="dim">Contains mission spoilers.</p>
+<section class="station"><div class="prose">
+<h2>The war with Dragan</h2>
+<p>The enemy fleet is led by a general called Dragan. He is first mentioned in <a href="{{ '/missions/hunter-killer/' | relative_url }}">Hunter Killer</a>, where the target is a flagship he plans to use in a military display.</p>
+<p>In <a href="{{ '/missions/the-prototype/' | relative_url }}">The Prototype</a> the enemy is building a prototype that could shift the naval war, and the objective is a component that broke off in testing. In <a href="{{ '/missions/the-final-offensive/' | relative_url }}">The Final Offensive</a> Dragan's forces have lost the sector and launch a counterattack on the player's base.</p>
+<p>His forces are also mentioned in <a href="{{ '/missions/closing-the-loop/' | relative_url }}">Closing the loop</a> and <a href="{{ '/missions/the-dawn-destroyer/' | relative_url }}">The Dawn Destroyer</a>. No briefing says what happens to him.</p>
+<h2>Kraken experiments</h2>
+<p><a href="{{ '/missions/20-000-leagues/' | relative_url }}">20.000 Leagues</a> says the enemy has been secretly experimenting on young krakens. The objective is to recover the eggs while adult krakens patrol the area. The ocean on this map is blood red.</p>
+<p>The egg's description reads: "A huge egg of unknown origin. Something is moving inside."</p>
+<h2>The Red Emperor</h2>
+<p><a href="{{ '/missions/i-want-to-be-a-pirate/' | relative_url }}">I want to be a pirate!</a> is about recovering the Red Emperor's lost treasure. The game does not say who the Red Emperor was.</p>
+<h2>Tony's toilet</h2>
+<p>Mafia boss Tony is building a mansion in the tropics, and his solid gold toilet fell into the sea on the way. <a href="{{ '/missions/golden-throne/' | relative_url }}">Golden Throne</a> is the mission to steal it. The weather setting for that map is named Vice City.</p>
+</div><div class="shots"><img src="{{ '/assets/img/posters/red-movember.webp' | relative_url }}" alt="Red poster of a moustached officer: The Hunt for Red Movember" width="512" height="1024"></div></section>
+<h2>Scenery</h2>
+<p class="prose">Open world scenery that no mission or description mentions. All of it is marked on <a href="{{ '/map/' | relative_url }}">the open world map</a>.</p>
+<div class="finds">
+{% assign f = "48:Winged tentacle statue:The file is named after Cthulhu.,50:Horned demon statue:Ten of them. One is underwater.,49:Fish creature statue:Eight of them.,104:Giant skeleton:21 of them. 15 are underwater.,65:Octopus medallion:A stone disc covered in tentacles.,64:Mound of growths:The file calls it biomass.,47:Skull rock:A cliff with a face.,68:Crashed 747:19 in total. Three are underwater.,67:Crashed cargo plane:The file says Antonov.,134:Aircraft carrier wreck:Two on the seabed and one beached.,137:Submarine wreck:Eight on the seabed.,78:Bucket wheel excavator:Three of these mining machines." | split: "," %}
+{% for x in f %}{% assign q = x | split: ":" %}<figure><img loading="lazy" src="{{ '/assets/img/landmarks/' | append: q[0] | append: '.webp' | relative_url }}" alt="" width="150" height="150"><figcaption><strong>{{ q[1] }}</strong>{{ q[2] }}</figcaption></figure>{% endfor %}
+</div>
+<p class="dim">Names are unofficial, based on appearance and file names.</p>
+<h2>Treasure descriptions</h2>
+<div class="scroll"><table class="data"><thead><tr><th>Treasure</th><th>Description in the game</th><th class="n">Open world value</th></tr></thead><tbody>{% for t in site.data.treasure_text.data %}<tr><td>{{ t.name }}</td><td>{{ t.text }}</td><td class="n">{% if t.value %}{% include coin.html n=t.value %}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<h2>The saboteur</h2>
+<details class="spoiler"><summary>Spoiler: sabotage missions</summary><div class="prose"><p>Every 15th mission with three or more players gives one random crew member a TOP SECRET order to make the mission fail. A successful saboteur earns triple XP and this report:</p>
+<blockquote>The submarine went down, but not before serving its purpose. With determination, ingenuity and a complete lack of survival instinct, our saboteur saw the mission through to its bitter end.</blockquote></div></details>
+<h2 id="titles">Crew titles</h2>
+<p class="prose">The game awards titles at the end of a mission. There are {{ site.data.roles.data.size }}.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Title</th><th>How you get it</th></tr></thead><tbody>{% for r in site.data.roles.data %}<tr><td>{{ r.name }}</td><td>{{ r.why }}</td></tr>{% endfor %}</tbody></table></div>
+<h2>References</h2>
+<ul class="prose"><li>The Hunt for Red Movember poster is a parody of The Hunt for Red October. <a href="{{ '/missions/crazy-ivan-maneuver/' | relative_url }}">Crazy Ivan Maneuver</a> is named after a move from the same story.</li><li><a href="{{ '/missions/run-silent-run-deep/' | relative_url }}">Run Silent, Run Deep</a> shares its name with a 1958 submarine film.</li><li><a href="{{ '/missions/tactical-espionage-action/' | relative_url }}">Tactical Espionage Action</a> is the tagline from Metal Gear Solid.</li><li><a href="{{ '/missions/resistance-is-futile/' | relative_url }}">Resistance is futile</a> is a Borg line from Star Trek.</li><li>Two posters are redraws of "This is fine" and the distracted boyfriend photo. <a href="{{ '/gallery/' | relative_url }}">Posters in the gallery</a>.</li></ul>
