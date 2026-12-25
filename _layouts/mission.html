@@ -34,7 +34,7 @@ layout: default
   <div class="prose">{{ content }}</div>
   {% if w.legs.size > 0 %}<p><button type="button" class="act" data-route aria-pressed="false">Draw the route on the map</button></p>
   <div class="scroll"><table class="data"><thead><tr><th>Leg</th><th>Heading and distance</th><th class="n">Total</th><th class="n">Time at cruise</th><th>Comes close to</th></tr></thead><tbody>{% for l in w.legs %}<tr><td>{{ l.to }}</td><td>{{ l.turns }}</td><td class="n">{{ l.dist }}</td><td class="n">{% include time.html s=l.sec %}</td><td>{{ l.near }}</td></tr>{% endfor %}</tbody></table></div>
-  <p class="dim">{% if w.trail %}The route is the trail of checkpoints in the mission file.{% else %}The route is plotted from the mission file and avoids land, mines and detection circles where possible.{% endif %} Numbers in brackets are the closest distance to that enemy's start or patrol line, and 0 means the route crosses it. The route has not been playtested and may cross shallow seabed.</p>{% endif %}
+  <p class="dim">{% if w.trail %}The route is the trail of checkpoints in the mission file.{% else %}The route is plotted from the mission file and avoids land, mines and detection circles where possible.{% endif %} Numbers in brackets are the closest distance to that enemy's start or patrol line, and 0 means the route crosses it. The route may cross shallow seabed.</p>{% endif %}
 </div></details>
 <h2>Ships and targets</h2>
 {% assign respawning = m.units | where_exp: "u", "u.respawns" %}<div class="scroll"><table class="data"><thead><tr><th>Name</th><th class="n">Count</th><th class="n">Health each</th>{% if respawning.size > 0 %}<th class="n">Respawns</th>{% endif %}</tr></thead><tbody>
