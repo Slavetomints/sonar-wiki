@@ -16,6 +16,7 @@ layout: default
     <dl>
       <div><dt>Type</dt><dd>{{ m.type_name }}</dd></div>
       <div><dt>Difficulty</dt><dd>{{ m.difficulty_name }}</dd></div>
+      <div><dt>Mission XP</dt><dd>{% case m.difficulty %}{% when 0 %}100{% when 1 %}300{% when 2 %}500{% when 3 %}800{% else %}1,000{% endcase %}</dd></div>
       <div><dt>Time limit</dt><dd>{% if m.time_limit_min %}{{ m.time_limit_min }} min{% else %}None{% endif %}</dd></div>
       <div><dt>Conditions</dt><dd>{{ m.weather }}</dd></div>
       <div><dt>Fog of war</dt><dd>{% if m.fog_of_war %}Yes{% else %}No{% endif %}</dd></div>
@@ -25,6 +26,9 @@ layout: default
     <div class="sheet-foot"><span class="tab">Target time</span><strong>{% include time.html s=m.target_time_sec %}</strong></div>
   </aside>
 </article>
+<h2>Grade times</h2>
+{% assign ta = m.target_time_sec | times: 0.6 | round %}{% assign tb = m.target_time_sec | times: 0.8 | round %}{% assign tc = m.target_time_sec | times: 1.2 | round %}<div class="prose"><table class="data"><thead><tr><th class="n">S</th><th class="n">A</th><th class="n">B</th><th class="n">C</th></tr></thead><tbody><tr><td class="n">{% include time.html s=ta %}</td><td class="n">{% include time.html s=tb %}</td><td class="n">{% include time.html s=m.target_time_sec %}</td><td class="n">{% include time.html s=tc %}</td></tr></tbody></table>
+<p>Before <a href="{{ '/levels/#grades' | relative_url }}">adjustments</a> for enemies, treasure and hits taken.</p></div>
 <h2>Map</h2>
 {% include map.html id=m.id on="start,goal,port" label=page.title %}
 <p class="dim">Enemies, mines and loot are hidden by default. Selecting a ship shows its patrol route.</p>

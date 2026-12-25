@@ -1,0 +1,57 @@
+{
+ "game_build": "27466263",
+ "data": {
+  "plus": [
+   [
+    "Treasure recovered",
+    50.0
+   ],
+   [
+    "Enemy destroyed",
+    50.0
+   ],
+   [
+    "Fuse replaced",
+    5.0
+   ],
+   [
+    "Hull breach repaired",
+    3.0
+   ],
+   [
+    "Pipe leak repaired",
+    3.0
+   ],
+   [
+    "Fire put out",
+    2.0
+   ]
+  ],
+  "minus": [
+   [
+    "Ally destroyed",
+    20.0
+   ],
+   [
+    "Torpedo hit taken",
+    15.0
+   ],
+   [
+    "Mine hit taken",
+    15.0
+   ],
+   [
+    "Collision",
+    15.0
+   ]
+  ],
+  "grade": {
+   "enemies": "20%",
+   "treasure": "20%",
+   "allies": "20%",
+   "torpedo": "10%",
+   "mine": "10%",
+   "collision": "14%"
+  }
+ }
+}

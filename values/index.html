@@ -1,0 +1,11 @@
+---
+layout: default
+title: Game values
+seo_title: "Game values: detection, faults, repairs and range"
+description: "Gameplay numbers from the S.O.N.A.R. files: detection, sonar range, hull damage, fault chances, flooding, repairs, fuel, crew and Open World."
+---
+<h1>Game values</h1>
+<ul class="also">{% for g in site.data.values.data %}<li><a href="#{{ g.id }}">{{ g.name }}</a></li>{% endfor %}</ul>
+<div class="cols">{% for g in site.data.values.data %}<section><h2 id="{{ g.id }}">{{ g.name }}</h2><table class="data"><tbody>{% for r in g.rows %}<tr><td>{{ r[0] }}</td><td class="n">{{ r[1] }}</td></tr>{% endfor %}</tbody></table>{% if g.id == "faults" %}<p>Chances are for each roll. With one player on the submarine, only heat causes random faults.</p>{% endif %}</section>{% endfor %}</div>
+<h2>Noise sources</h2>
+<p class="prose">Listed on the <a href="{{ '/stations/heat-and-noise/' | relative_url }}">heat and noise page</a>. <a href="{{ '/about/' | relative_url }}">What the units mean</a>.</p>

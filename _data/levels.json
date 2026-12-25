@@ -1,85 +1,485 @@
 {
-  "game_build": "27466263",
-  "data": [
+ "game_build": "27466263",
+ "data": [
+  {
+   "level": 1,
+   "next": 100,
+   "total": 0,
+   "food": [
     {
-      "level": 1,
-      "xp": 100
-    },
-    {
-      "level": 2,
-      "xp": 400
-    },
-    {
-      "level": 3,
-      "xp": 600
-    },
-    {
-      "level": 4,
-      "xp": 800
-    },
-    {
-      "level": 5,
-      "xp": 850
-    },
-    {
-      "level": 6,
-      "xp": 900
-    },
-    {
-      "level": 7,
-      "xp": 1050
-    },
-    {
-      "level": 8,
-      "xp": 1250
-    },
-    {
-      "level": 9,
-      "xp": 1500
-    },
-    {
-      "level": 10,
-      "xp": 1800
-    },
-    {
-      "level": 11,
-      "xp": 2250
-    },
-    {
-      "level": 12,
-      "xp": 2500
-    },
-    {
-      "level": 13,
-      "xp": 2700
-    },
-    {
-      "level": 14,
-      "xp": 3050
-    },
-    {
-      "level": 15,
-      "xp": 3150
-    },
-    {
-      "level": 16,
-      "xp": 3200
-    },
-    {
-      "level": 17,
-      "xp": 3300
-    },
-    {
-      "level": 18,
-      "xp": 3400
-    },
-    {
-      "level": 19,
-      "xp": 3500
-    },
-    {
-      "level": 20,
-      "xp": 3600
+     "name": "Sandwich",
+     "slug": "sandwich"
     }
-  ]
+   ],
+   "wear": [
+    {
+     "name": "Striped Sailor Uniform",
+     "slug": "striped-sailor-uniform"
+    },
+    {
+     "name": "Sailor Uniform",
+     "slug": "sailor-uniform"
+    },
+    {
+     "name": "Blue Sailor Uniform",
+     "slug": "blue-sailor-uniform"
+    },
+    {
+     "name": "Anchor Shirt",
+     "slug": "anchor-shirt"
+    },
+    {
+     "name": "Striped Sailor Hat",
+     "slug": "striped-sailor-hat"
+    },
+    {
+     "name": "Sailor Hat",
+     "slug": "sailor-hat"
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "next": 400,
+   "total": 100,
+   "food": [
+    {
+     "name": "Sausage",
+     "slug": "sausage"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Mechanic Coveralls",
+     "slug": "mechanic-coveralls"
+    },
+    {
+     "name": "Beanie",
+     "slug": "beanie"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "next": 600,
+   "total": 500,
+   "food": [
+    {
+     "name": "Donut",
+     "slug": "donut"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Comms Operator Suit",
+     "slug": "comms-operator-suit"
+    },
+    {
+     "name": "Comms Beanie",
+     "slug": "comms-beanie"
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "next": 800,
+   "total": 1100,
+   "food": [
+    {
+     "name": "Banana",
+     "slug": "banana"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Dark Uniform",
+     "slug": "dark-uniform"
+    },
+    {
+     "name": "Red Beret",
+     "slug": "red-beret"
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "next": 850,
+   "total": 1900,
+   "food": [
+    {
+     "name": "Sub Sandwich",
+     "slug": "sub-sandwich"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Chef Clothes",
+     "slug": "chef-clothes"
+    },
+    {
+     "name": "Cook Hat",
+     "slug": "cook-hat"
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "next": 900,
+   "total": 2750,
+   "food": [
+    {
+     "name": "Hamburger Patty",
+     "slug": "hamburger-patty"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Captain Uniform",
+     "slug": "captain-uniform"
+    },
+    {
+     "name": "White Navy Shirt",
+     "slug": "white-navy-shirt"
+    },
+    {
+     "name": "Captain Cap",
+     "slug": "captain-cap"
+    },
+    {
+     "name": "Navy Sailor Cap",
+     "slug": "navy-sailor-cap"
+    }
+   ]
+  },
+  {
+   "level": 7,
+   "next": 1050,
+   "total": 3650,
+   "food": [
+    {
+     "name": "Apple",
+     "slug": "apple"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Damage Control Suit",
+     "slug": "damage-control-suit"
+    },
+    {
+     "name": "Safety Helmet",
+     "slug": "safety-helmet"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "next": 1250,
+   "total": 4700,
+   "food": [
+    {
+     "name": "Chips",
+     "slug": "chips"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Dark Captain Uniform",
+     "slug": "dark-captain-uniform"
+    },
+    {
+     "name": "Anchor Cap",
+     "slug": "anchor-cap"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "next": 1500,
+   "total": 5950,
+   "food": [
+    {
+     "name": "Croissant",
+     "slug": "croissant"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Medic Coat",
+     "slug": "medic-coat"
+    },
+    {
+     "name": "Nurse Cap",
+     "slug": "nurse-cap"
+    }
+   ]
+  },
+  {
+   "level": 10,
+   "next": 1800,
+   "total": 7450,
+   "food": [
+    {
+     "name": "Chicken drumstick",
+     "slug": "chicken-drumstick"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Pajama Set",
+     "slug": "pajama-set"
+    },
+    {
+     "name": "Marine Gear",
+     "slug": "marine-gear"
+    },
+    {
+     "name": "Marine Helmet",
+     "slug": "marine-helmet"
+    }
+   ]
+  },
+  {
+   "level": 11,
+   "next": 2250,
+   "total": 9250,
+   "food": [
+    {
+     "name": "Cookie",
+     "slug": "cookie"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Commander Uniform",
+     "slug": "commander-uniform"
+    },
+    {
+     "name": "Commander Cap",
+     "slug": "commander-cap"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "next": 2500,
+   "total": 11500,
+   "food": [
+    {
+     "name": "Orange",
+     "slug": "orange"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Rebel Comms Suit",
+     "slug": "rebel-comms-suit"
+    },
+    {
+     "name": "Leather Greatcoat",
+     "slug": "leather-greatcoat"
+    },
+    {
+     "name": "Rebel Headset",
+     "slug": "rebel-headset"
+    },
+    {
+     "name": "Fur Cap",
+     "slug": "fur-cap"
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "next": 2700,
+   "total": 14000,
+   "food": [
+    {
+     "name": "Cereal bar",
+     "slug": "cereal-bar"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Hull Maintenance Suit",
+     "slug": "hull-maintenance-suit"
+    },
+    {
+     "name": "Mariner's Cap",
+     "slug": "mariners-cap"
+    }
+   ]
+  },
+  {
+   "level": 14,
+   "next": 3050,
+   "total": 16700,
+   "food": [
+    {
+     "name": "Fish Steak",
+     "slug": "fish-steak"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Dark Commander Uniform",
+     "slug": "dark-commander-uniform"
+    },
+    {
+     "name": "Fedora",
+     "slug": "fedora"
+    }
+   ]
+  },
+  {
+   "level": 15,
+   "next": 3150,
+   "total": 19750,
+   "food": [
+    {
+     "name": "Pear",
+     "slug": "pear"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Physical Training Uniform",
+     "slug": "physical-training-uniform"
+    }
+   ]
+  },
+  {
+   "level": 16,
+   "next": 3200,
+   "total": 22900,
+   "food": [
+    {
+     "name": "Muffin",
+     "slug": "muffin"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Quartermaster Vintage Clothes",
+     "slug": "quartermaster-vintage-clothes"
+    },
+    {
+     "name": "Life Vest",
+     "slug": "life-vest"
+    },
+    {
+     "name": "Mortarboard",
+     "slug": "mortarboard"
+    }
+   ]
+  },
+  {
+   "level": 17,
+   "next": 3300,
+   "total": 26100,
+   "food": [
+    {
+     "name": "Bagel",
+     "slug": "bagel"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Cyberpunk Suit",
+     "slug": "cyberpunk-suit"
+    },
+    {
+     "name": "Quartermaster Helmet",
+     "slug": "quartermaster-helmet"
+    }
+   ]
+  },
+  {
+   "level": 18,
+   "next": 3400,
+   "total": 29400,
+   "food": [
+    {
+     "name": "Pretzel",
+     "slug": "pretzel"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Diving Suit",
+     "slug": "diving-suit"
+    },
+    {
+     "name": "Decorated Officer Uniform",
+     "slug": "decorated-officer-uniform"
+    },
+    {
+     "name": "Frog Bucket Hat",
+     "slug": "frog-bucket-hat"
+    },
+    {
+     "name": "Decorated Officer Cap",
+     "slug": "decorated-officer-cap"
+    }
+   ]
+  },
+  {
+   "level": 19,
+   "next": 3500,
+   "total": 32800,
+   "food": [
+    {
+     "name": "Pink Donut",
+     "slug": "pink-donut"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Shower Wrap",
+     "slug": "shower-wrap"
+    },
+    {
+     "name": "Diving Mask",
+     "slug": "diving-mask"
+    }
+   ]
+  },
+  {
+   "level": 20,
+   "next": null,
+   "total": 36300,
+   "food": [
+    {
+     "name": "Beef Steak",
+     "slug": "beef-steak"
+    }
+   ],
+   "wear": [
+    {
+     "name": "Dark Admiral Uniform",
+     "slug": "dark-admiral-uniform"
+    },
+    {
+     "name": "Admiral Uniform",
+     "slug": "admiral-uniform"
+    },
+    {
+     "name": "Shower Cap",
+     "slug": "shower-cap"
+    },
+    {
+     "name": "Cowboy Hat",
+     "slug": "cowboy-hat"
+    },
+    {
+     "name": "Admiral Cap",
+     "slug": "admiral-cap"
+    },
+    {
+     "name": "Tricorn",
+     "slug": "tricorn"
+    }
+   ]
+  }
+ ]
 }

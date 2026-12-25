@@ -1,0 +1,22 @@
+---
+layout: default
+title: Levels and XP
+seo_title: "Levels, XP and mission grades"
+description: "XP needed for all 20 levels in S.O.N.A.R., what each level unlocks, how mission XP is added up and how the S to D grade is worked out."
+---
+{% assign s = site.data.scoring.data %}{% assign lv = site.data.levels.data %}
+<h1>Levels and XP</h1>
+<div class="scroll"><table class="data"><thead><tr><th>Level</th><th class="n">XP to next level</th><th class="n">Total XP</th><th>Unlocks</th></tr></thead><tbody>
+{% for l in lv %}<tr id="level-{{ l.level }}"><td>{{ l.level }}</td><td class="n">{% if l.next %}{% include num.html n=l.next %}{% endif %}</td><td class="n">{% include num.html n=l.total %}</td><td>{% for f in l.food %}<a href="{{ '/items/' | append: f.slug | append: '/' | relative_url }}">{{ f.name }}</a>{% unless forloop.last and l.wear.size == 0 %}, {% endunless %}{% endfor %}{% for c in l.wear %}<a href="{{ '/clothing/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
+{% endfor %}</tbody></table></div>
+<h2 id="mission-xp">Mission XP</h2>
+<div class="cols"><table class="data"><thead><tr><th>Mission reward</th><th class="n">XP</th></tr></thead><tbody><tr><td>Very easy</td><td class="n">100</td></tr><tr><td>Easy</td><td class="n">300</td></tr><tr><td>Normal</td><td class="n">500</td></tr><tr><td>Hard</td><td class="n">800</td></tr><tr><td>Very hard</td><td class="n">1,000</td></tr><tr><td>Never spotted by an enemy</td><td class="n">+50</td></tr></tbody></table>
+<table class="data"><thead><tr><th>For each</th><th class="n">XP</th></tr></thead><tbody>{% for r in s.plus %}<tr><td>{{ r[0] }}</td><td class="n">+{{ r[1] | round }}</td></tr>{% endfor %}{% for r in s.minus %}<tr><td>{{ r[0] }}</td><td class="n">&minus;{{ r[1] | round }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="prose">The total never goes below zero. A successful <a href="{{ '/modes/missions/' | relative_url }}">saboteur</a> gets three times the mission reward instead.</p>
+<h2 id="open-world-xp">Open World XP</h2>
+<p class="prose">2% of the coins earned, so 10,000 coins give 200 XP.</p>
+<h2 id="grades">Mission grades</h2>
+<p class="prose">The grade depends on time. The game takes the mission time, adds or removes a share of the mission's target time for each row below, and compares the result with the target. The grade does not change XP.</p>
+<div class="cols"><table class="data"><thead><tr><th>Grade</th><th class="n">Final time, up to</th></tr></thead><tbody><tr><td>S</td><td class="n">60% of target</td></tr><tr><td>A</td><td class="n">80% of target</td></tr><tr><td>B</td><td class="n">Target time</td></tr><tr><td>C</td><td class="n">120% of target</td></tr><tr><td>D</td><td class="n">Anything slower</td></tr></tbody></table>
+<table class="data"><thead><tr><th>Adjustment</th><th class="n">Share of target time</th></tr></thead><tbody><tr><td>All enemies destroyed</td><td class="n">&minus;{{ s.grade.enemies }}</td></tr><tr><td>All treasure recovered</td><td class="n">&minus;{{ s.grade.treasure }}</td></tr><tr><td>All allies destroyed</td><td class="n">+{{ s.grade.allies }}</td></tr><tr><td>Each torpedo hit taken</td><td class="n">+{{ s.grade.torpedo }}</td></tr><tr><td>Each mine hit taken</td><td class="n">+{{ s.grade.mine }}</td></tr><tr><td>Each collision</td><td class="n">+{{ s.grade.collision }}</td></tr></tbody></table></div>
+<p class="prose">Destroying half the enemies removes half of that 20%, and treasure and allies work the same way. Target times are on the <a href="{{ '/missions/' | relative_url }}">mission pages</a>.</p>

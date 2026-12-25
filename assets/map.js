@@ -18,6 +18,7 @@ const LAYERS = {
 };
 const LABELLED = ['port', 'start', 'goal'];
 const SCENERY = ['mark', 'wreck', 'bone'];
+const NOISE_RADIUS = 168.75; // added to every detection radius at 100% noise
 const MAX_ZOOM = 12;
 const COLUMNS = 'ABCDE';
 const BASE = document.querySelector('script[data-base]').dataset.base;
@@ -114,20 +115,29 @@ async function seamap(root) {
 
   // --- selecting a marker
   let patrol;
-  const clearPatrol = () => { patrol?.remove(); patrol = null; };
+  let sweep; // the water covered by the selected ship's detection circle along its patrol
+  const clearPatrol = () => { patrol?.remove(); sweep?.remove(); patrol = sweep = null; };
   const select = (marker, pin) => {
     plane.querySelector('.pin.on')?.classList.remove('on');
     pin.classList.add('on');
     clearPatrol();
     if (marker.r) {
       patrol = svg(marker.c ? 'polygon' : 'polyline', { class: 'route', points: linePoints(marker.r) });
+      if (marker.ring) {
+        sweep = svg(marker.c ? 'polygon' : 'polyline', { class: 'sweep', points: linePoints(marker.r) });
+        sweep.style.setProperty('--c', LAYERS[marker.l][1]);
+        sweep.marker = marker;
+        lines.append(sweep);
+      }
       lines.append(patrol);
+      if (sweep) drawRings();
     }
 
     const facts = [];
     if (marker.s) facts.push(`Sector ${marker.s}`);
     if (marker.d) facts.push(`Depth ${number(marker.d)} m`);
     if (marker.v) facts.push(`Worth ${number(marker.v)} coins`);
+    if (marker.ring) facts.push(`Detection radius ${Math.round(radii[marker.i])}, plus up to ${Math.round(NOISE_RADIUS)} for noise`);
     if (marker.r) facts.push('Patrol route shown');
     readout.replaceChildren(el('strong', { textContent: marker.n }), '. ' + facts.map(f => f + '. ').join(''));
 
@@ -156,6 +166,47 @@ async function seamap(root) {
     (pins[marker.l] ??= []).push(pin);
     plane.append(pin);
   }
+  // --- detection: an enemy spots the submarine when the 3D distance is below its own radius plus the
+  // submarine's noise radius. The circle is that sphere cut at the submarine's depth.
+  const radii = Object.fromEntries((root.dataset.radii || '').split(',').filter(Boolean).map(r => r.split(':')));
+  const watchers = data.m.filter(m => radii[m.i]);
+  const sub = { noise: 60, depth: 0 };
+  const reach = marker => {
+    const sphere = Number(radii[marker.i]) + NOISE_RADIUS * sub.noise / 100;
+    const below = sub.depth - (marker.d || 0);
+    return Math.sqrt(Math.max(0, sphere * sphere - below * below));
+  };
+  const rings = {}; // layer -> svg group
+  for (const marker of watchers) {
+    if (!rings[marker.l]) lines.append(rings[marker.l] = svg('g', {}));
+    marker.ring = svg('circle', { class: 'ring', cx: mapX(marker.x) * 1000, cy: mapY(marker.z) * 1000 });
+    marker.ring.style.setProperty('--c', LAYERS[marker.l][1]);
+    rings[marker.l].append(marker.ring);
+  }
+  const drawRings = () => {
+    for (const marker of watchers) marker.ring.setAttribute('r', reach(marker) / width * 1000);
+    if (sweep) sweep.setAttribute('stroke-width', reach(sweep.marker) / width * 2000);
+  };
+  const spotting = el('div', { className: 'spotting' });
+  const slider = (name, key, max, step, unit) => {
+    const label = el('label', { textContent: name + ' ' });
+    const input = el('input', { type: 'range', min: 0, max, step, value: sub[key] });
+    const shown = el('output', { textContent: number(sub[key]) + unit });
+    input.addEventListener('input', () => {
+      sub[key] = Number(input.value);
+      shown.textContent = number(sub[key]) + unit;
+      drawRings();
+    });
+    label.append(input, shown);
+    spotting.append(label);
+  };
+  if (watchers.length) {
+    slider('Your depth', 'depth', 1400, 10, ' m');
+    slider('Your noise', 'noise', 100, 5, '%');
+    root.querySelector('.layers').after(spotting);
+    drawRings();
+  }
+  const updateSpotting = () => { spotting.hidden = !Object.values(rings).some(ring => ring.style.display !== 'none'); };
   const showLayer = {};
   for (const [layer, [name, colour]] of Object.entries(LAYERS)) {
     if (!pins[layer]) continue;
@@ -165,6 +216,7 @@ async function seamap(root) {
     showLayer[layer] = show => {
       button.setAttribute('aria-pressed', show);
       pins[layer].forEach(pin => { pin.hidden = !show; });
+      if (rings[layer]) { rings[layer].style.display = show ? '' : 'none'; updateSpotting(); }
       if (!show && pins[layer].some(pin => pin.classList.contains('on'))) clearPatrol();
     };
     showLayer[layer](visible.has(layer));

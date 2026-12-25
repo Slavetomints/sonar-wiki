@@ -1,0 +1,1 @@
+{% assign num_s = include.n | append: "" %}{% assign num_len = num_s | size %}{% if num_len > 3 %}{% assign num_cut = num_len | minus: 3 %}{{ num_s | slice: 0, num_cut }},{{ num_s | slice: num_cut, 3 }}{% else %}{{ num_s }}{% endif %}

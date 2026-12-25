@@ -1,0 +1,15 @@
+---
+layout: default
+title: Achievements
+seo_title: "All 48 achievements and how to get them"
+description: "All 48 S.O.N.A.R. - Submarine Operators Not Actually Ready achievements with their icons and the exact number each one needs."
+---
+<h1>Achievements</h1>
+<div class="scroll"><table class="data ach"><thead><tr><th colspan="2">Achievement</th><th>How to get it</th></tr></thead><tbody>
+{% for a in site.data.achievements.data %}<tr id="{{ a.slug }}"><td><img src="{{ '/assets/img/achievements/' | append: a.id | append: '.webp' | relative_url }}" alt="" width="56" height="56" loading="lazy"></td><td><a href="#{{ a.slug }}">{{ a.name }}</a></td><td>{{ a.how }}</td></tr>
+{% endfor %}</tbody></table></div>
+<h2>Counting</h2>
+<ul class="prose"><li>First Blood and Scourge of the Seas count aircraft carriers, destroyers, frigates and submarines. <a href="{{ '/units/hostile-kraken/' | relative_url }}">Krakens</a> and <a href="{{ '/units/underwater-base/' | relative_url }}">bases</a> do not count.</li>
+<li>Admiral of the Depths needs <a href="{{ '/levels/' | relative_url }}">level 20</a>.</li></ul>
+<h2>Unfinished achievements</h2>
+<p class="prose">Four more are in the game files with no name: win 50 Deathmatch matches, claim a bounty, and recover 10 and 50 treasures in Open World.</p>

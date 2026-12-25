@@ -1,0 +1,337 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "name": "Detection",
+   "id": "detection",
+   "rows": [
+    [
+     "Your noise radius at 100% noise",
+     "169"
+    ],
+    [
+     "With Soundproofing I",
+     "143"
+    ],
+    [
+     "With Soundproofing II",
+     "118"
+    ],
+    [
+     "Time in range before being spotted",
+     "4 s"
+    ],
+    [
+     "Time out of range before being forgotten",
+     "12 s"
+    ],
+    [
+     "A ship that spots you alerts others within",
+     "300"
+    ],
+    [
+     "Noise radius multiplier in Deathmatch",
+     "1.8"
+    ]
+   ]
+  },
+  {
+   "name": "Enemy ships",
+   "id": "enemy-ships",
+   "rows": [
+    [
+     "Time between torpedo shots",
+     "5 to 10 s"
+    ],
+    [
+     "Firing cone",
+     "45° each side"
+    ],
+    [
+     "Chase distance in Open World",
+     "300"
+    ],
+    [
+     "Keeps chasing after losing you for",
+     "60 s"
+    ],
+    [
+     "Kraken roar heard within",
+     "80"
+    ]
+   ]
+  },
+  {
+   "name": "Sonar and periscope",
+   "id": "sonar-periscope",
+   "rows": [
+    [
+     "Sonar range",
+     "500"
+    ],
+    [
+     "With Long-Range Sonar I",
+     "625"
+    ],
+    [
+     "With Long-Range Sonar II",
+     "750"
+    ],
+    [
+     "Periscope tagging range",
+     "600"
+    ],
+    [
+     "Deepest the periscope works",
+     "44.5 m"
+    ]
+   ]
+  },
+  {
+   "name": "Hull and damage",
+   "id": "hull",
+   "rows": [
+    [
+     "Damage taken in Open World",
+     "120%"
+    ],
+    [
+     "With Hull Armor I",
+     "100%"
+    ],
+    [
+     "With Hull Armor II",
+     "75%"
+    ],
+    [
+     "Submarine is lost with more than",
+     "20 faults"
+    ],
+    [
+     "In Deathmatch, more than",
+     "15 faults"
+    ],
+    [
+     "Hull limit in Open World",
+     "400 m"
+    ],
+    [
+     "With High-Pressure Welds I",
+     "800 m"
+    ],
+    [
+     "With High-Pressure Welds II",
+     "1,400 m"
+    ]
+   ]
+  },
+  {
+   "name": "Random faults",
+   "id": "faults",
+   "rows": [
+    [
+     "Faults are rolled every",
+     "3 s"
+    ],
+    [
+     "Leak, any time",
+     "0.23%"
+    ],
+    [
+     "Fire, any time",
+     "0.06%"
+    ],
+    [
+     "Blown fuse, any time",
+     "0.06%"
+    ],
+    [
+     "Fire when warm",
+     "0.28%"
+    ],
+    [
+     "Fire when hot",
+     "1.53%"
+    ],
+    [
+     "Blown fuse when warm",
+     "0.34%"
+    ],
+    [
+     "Blown fuse when hot",
+     "1.84%"
+    ],
+    [
+     "Leak past half of maximum depth",
+     "0.23%"
+    ],
+    [
+     "Leak past three quarters of it",
+     "1.22%"
+    ],
+    [
+     "Fire with 2 to 4 blown fuses",
+     "0.11%"
+    ],
+    [
+     "Fire with 5 or more",
+     "0.61%"
+    ],
+    [
+     "\"Any time\" faults per match, at most",
+     "2 of each type"
+    ]
+   ]
+  },
+  {
+   "name": "Fire and flooding",
+   "id": "fire-flooding",
+   "rows": [
+    [
+     "Fire can spread after",
+     "10 s"
+    ],
+    [
+     "Chance to spread, every second",
+     "10%"
+    ],
+    [
+     "One leak adds water at",
+     "1% per second"
+    ],
+    [
+     "A pump removes water at",
+     "10% per second"
+    ]
+   ]
+  },
+  {
+   "name": "Repairs",
+   "id": "repairs",
+   "rows": [
+    [
+     "Fire extinguisher, full repair",
+     "2.5 s"
+    ],
+    [
+     "Blowtorch, full repair",
+     "2.5 s"
+    ],
+    [
+     "Wrench, full repair",
+     "5 s"
+    ]
+   ]
+  },
+  {
+   "name": "Engines, fuel and air",
+   "id": "engines",
+   "rows": [
+    [
+     "Full tank at cruise power",
+     "15 min"
+    ],
+    [
+     "Fuel use on silent running",
+     "50%"
+    ],
+    [
+     "Fuel use on overload",
+     "150%"
+    ],
+    [
+     "One fuel can fills",
+     "50%"
+    ],
+    [
+     "Overload before overheating",
+     "25 s"
+    ],
+    [
+     "With Engine Overdrive II",
+     "40 s"
+    ],
+    [
+     "Lockout after overheating",
+     "25 s"
+    ],
+    [
+     "Snorkel tank lasts",
+     "10 min"
+    ],
+    [
+     "One CO2 filter lasts",
+     "5 min"
+    ]
+   ]
+  },
+  {
+   "name": "Crew",
+   "id": "crew",
+   "rows": [
+    [
+     "Full stamina lasts",
+     "14.5 min"
+    ],
+    [
+     "Full food bar lasts",
+     "11.5 min"
+    ],
+    [
+     "A full sleep",
+     "30 s"
+    ],
+    [
+     "Shortest sleep",
+     "3 s"
+    ],
+    [
+     "Coffee gives back",
+     "80% stamina"
+    ]
+   ]
+  },
+  {
+   "name": "Mines and decoys",
+   "id": "mines",
+   "rows": [
+    [
+     "Your own mine arms after",
+     "10 s"
+    ],
+    [
+     "Decoy lasts",
+     "40 s"
+    ]
+   ]
+  },
+  {
+   "name": "Open World economy",
+   "id": "economy",
+   "rows": [
+    [
+     "Starting coins",
+     "10,000"
+    ],
+    [
+     "XP from coins earned",
+     "2%"
+    ]
+   ]
+  },
+  {
+   "name": "Sabotage missions",
+   "id": "sabotage",
+   "rows": [
+    [
+     "One sabotage mission every",
+     "15 missions"
+    ],
+    [
+     "Players needed",
+     "3"
+    ]
+   ]
+  }
+ ]
+}

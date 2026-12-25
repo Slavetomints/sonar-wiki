@@ -9,4 +9,23 @@ see: ["/stations/diagnostics/", "/upgrades/soundproofing-i/", "/upgrades/enhance
 ---
 Turning the fans off lowers the noise and raises the temperature. Heat causes fires and blown fuses. The temperature is shown on a page of the [Diagnostics](/stations/diagnostics/) station.
 
-Noise comes from the fans, the engines, the submarine's speed, the alarm, active sonar, the recovery tube and being on the surface.
+## Noise
+
+| Source | Noise |
+|---|---|
+| Engines on silent running, cruise, overload | 10%, 20%, 30% |
+| Moving, at full speed | 20% |
+| All fans on | 20% |
+| Active sonar | 20% |
+| Recovery tube | 20% |
+| On the surface | 10% |
+| Alarm | 10% |
+{:.data .nums}
+
+## Detection
+
+An enemy spots the submarine when the distance between them is less than the enemy's detection radius plus the submarine's noise radius. Distance includes depth. It takes four seconds in range to be spotted, and 12 seconds out of range to be forgotten.
+
+At 100% noise the noise radius is 169. In Open World, [Soundproofing I](/upgrades/soundproofing-i/) lowers that to 143 and [Soundproofing II](/upgrades/soundproofing-ii/) to 118.
+
+The [open world map](/map/) and the mission maps draw detection circles when warships or krakens are shown. The depth and noise sliders resize them.
