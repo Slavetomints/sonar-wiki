@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About this wiki
+description: "Where the stats on this unofficial S.O.N.A.R. - Submarine Operators Not Actually Ready wiki come from, and what the units mean."
 ---
 <div class="prose" markdown="1">
 
@@ -30,4 +31,4 @@ Screenshots and key art come from Abylight's public press kit. Posters, manual p
 
 ## Visitor statistics
 
-Page views are counted with [GoatCounter](https://www.goatcounter.com/), which does not use cookies.
+Page views are counted with [GoatCounter](https://www.goatcounter.com/), which does not use cookies. Details are on the [privacy page]({{ '/privacy/' | relative_url }}).

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign s = site.data.stations.data | where: "id", page.data_id | first %}{% if page.data_id %}{% assign icon = s.icon %}{% else %}{% assign icon = page.icon %}{% endif %}
+<section class="station solo">
+  <div class="prose">
+    <h1>{% if icon != "" %}<img src="{{ '/assets/img/icons/' | append: icon | append: '.webp' | relative_url }}" alt="" width="52" height="52">{% endif %}{{ page.title }}</h1>
+    {% if page.data_id %}
+    <p class="dim">{{ s.where }}{% unless s.where contains 'only' or s.where contains '.' %}.{% endunless %}</p>
+    <p><strong>{{ s.job }}</strong></p>
+    <ul>{% for h in s.how %}<li>{{ h }}</li>{% endfor %}</ul>
+    {% if s.table %}<div class="scroll"><table class="data"><thead><tr><th>Power</th><th class="n">Top speed</th><th class="n">Fuel use</th><th class="n">Distance per tank</th></tr></thead><tbody>
+      <tr><td>Silent running</td><td class="n">3.25</td><td class="n">Half</td><td class="n">5,850</td></tr>
+      <tr><td>Cruise</td><td class="n">5</td><td class="n">Normal</td><td class="n">4,500</td></tr>
+      <tr><td>Overload</td><td class="n">10</td><td class="n">1.5 times</td><td class="n">6,000</td></tr></tbody></table></div>
+      <p class="dim">Distance is calculated from speed and fuel use, with every engine on the same setting.</p>{% endif %}
+    {% if s.note %}<p>{{ s.note }}</p>{% endif %}
+    {% if s.link %}<p><a href="{{ s.link[1] | relative_url }}">{{ s.link[0] }}</a></p>{% endif %}
+    {% if s.numbers %}<table class="data nums"><tbody>{% for n in s.numbers %}<tr><td>{{ n[0] }}</td><td class="n">{{ n[1] }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+    {% endif %}
+    {{ content }}
+    {% include see.html %}
+  </div>
+  <div class="shots">{% if s.img %}<img loading="lazy" src="{{ '/assets/img/press/' | append: s.img | relative_url }}" alt="{{ s.alt }}" width="1400" height="788">{% endif %}{% if s.img2 %}<img loading="lazy" src="{{ '/assets/img/press/' | append: s.img2 | relative_url }}" alt="{{ s.alt2 }}" width="1400" height="788">{% endif %}{% if s.manual %}<img loading="lazy" src="{{ '/assets/img/manual/' | append: s.manual | append: '.webp' | relative_url }}" alt="{{ s.malt }}" width="1600" height="800">{% endif %}{% if page.img %}<img src="{{ '/assets/img/' | append: page.img | append: '.webp' | relative_url }}" alt="{{ page.alt | escape }}">{% endif %}</div>
+</section>
+{% assign all = site.stations | sort: "order" %}{% if page.group == "station" %}{% assign list = all | where: "group", "station" %}<h2>Stations</h2>{% else %}{% assign list = all | where_exp: "x", "x.group != 'station'" %}<h2>Faults and crew</h2>{% endif %}
+{% include stationtiles.html list=list %}

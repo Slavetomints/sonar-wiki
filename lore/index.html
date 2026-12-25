@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Lore
+seo_title: "Lore, story and easter eggs"
 description: Story, sea floor scenery, treasure descriptions, crew titles and references in S.O.N.A.R.
 ---
 <h1>Lore</h1>
@@ -26,7 +27,7 @@ description: Story, sea floor scenery, treasure descriptions, crew titles and re
 </div>
 <p class="dim">Names are unofficial, based on appearance and file names.</p>
 <h2>Treasure descriptions</h2>
-<div class="scroll"><table class="data"><thead><tr><th>Treasure</th><th>Description in the game</th><th class="n">Open world value</th></tr></thead><tbody>{% for t in site.data.treasure_text.data %}<tr><td>{{ t.name }}</td><td>{{ t.text }}</td><td class="n">{% if t.value %}{% include coin.html n=t.value %}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<div class="scroll"><table class="data"><thead><tr><th>Treasure</th><th>Description in the game</th><th class="n">Open world value</th></tr></thead><tbody>{% for t in site.data.treasure_text.data %}<tr><td>{% assign i = site.data.items.data | where: "name", t.name | first %}<a href="{{ '/items/' | append: i.slug | append: '/' | relative_url }}">{{ t.name }}</a></td><td>{{ t.text }}</td><td class="n">{% if t.value %}{% include coin.html n=t.value %}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
 <h2>The saboteur</h2>
 <details class="spoiler"><summary>Spoiler: sabotage missions</summary><div class="prose"><p>Every 15th mission with three or more players gives one random crew member a TOP SECRET order to make the mission fail. A successful saboteur earns triple XP and this report:</p>
 <blockquote>The submarine went down, but not before serving its purpose. With determination, ingenuity and a complete lack of survival instinct, our saboteur saw the mission through to its bitter end.</blockquote></div></details>

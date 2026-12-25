@@ -1,30 +1,13 @@
 ---
 layout: default
 title: Game modes
+seo_title: "Game modes: Missions, Open World and Deathmatch"
 description: "The four game modes in S.O.N.A.R.: Missions, Open World, Deathmatch and Tutorial."
 ---
 <h1>Game modes</h1>
-<div class="scroll"><table class="data modes"><thead><tr><td></td><th><a href="#missions">Missions</a></th><th><a href="#open-world">Open World</a></th><th><a href="#deathmatch">Deathmatch</a></th><th><a href="#tutorial">Tutorial</a></th></tr></thead><tbody>
+<div class="scroll"><table class="data modes"><thead><tr><td></td><th id="missions"><a href="{{ '/modes/missions/' | relative_url }}">Missions</a></th><th id="open-world"><a href="{{ '/modes/open-world/' | relative_url }}">Open World</a></th><th id="deathmatch"><a href="{{ '/modes/deathmatch/' | relative_url }}">Deathmatch</a></th><th id="tutorial"><a href="{{ '/tutorial/' | relative_url }}">Tutorial</a></th></tr></thead><tbody>
 <tr><td>Players</td><td>1 to 6</td><td>1 to 6</td><td>2 to 12</td><td>1</td></tr>
 <tr><td>Opponent</td><td>The game</td><td>The game</td><td>Another crew</td><td>None</td></tr>
 <tr><td>Where</td><td>40 maps</td><td>One map, 10,830 across</td><td>8 maps</td><td>A training hall</td></tr>
 <tr><td>Time limit</td><td>On some missions</td><td>None</td><td>20 min</td><td>None</td></tr>
 <tr><td>Goal</td><td>Complete the objectives</td><td>No end point</td><td>Sink the other submarine or its buoys</td><td>Complete 16 lessons</td></tr></tbody></table></div>
-<section id="missions"><h2>Missions</h2><div class="prose">
-<p>The campaign has 40 missions. Objectives include sinking ships, escorting convoys, avoiding patrols and recovering objects from the seabed.</p>
-<p>Each has a target time that counts toward the score. Some also have a time limit, fog of war or a storm.</p>
-<p><a href="{{ '/missions/' | relative_url }}">Mission list</a></p>
-<details class="spoiler"><summary>Spoiler: sabotage missions</summary><div><p>With three or more players, every 15th mission is a sabotage mission. One random crew member gets a TOP SECRET order to sabotage the rest of the crew and make the mission fail.</p><p>A successful saboteur earns triple the mission's XP. If anyone in the crew turns off "Allow Random Spy" in the settings, there is no sabotage mission.</p></div></details></div></section>
-<section id="open-world"><h2>Open World</h2><div class="prose">
-<p>A single map with ten ports. Treasure is sold in port and sunk enemies pay bounties. Coins buy supplies and permanent upgrades. The starting balance is 10,000 coins.</p>
-<p>There is no end point. Range is limited by fuel, food and air.</p>
-<p><a href="{{ '/map/' | relative_url }}">Open world map</a>, <a href="{{ '/ports/' | relative_url }}">ports</a>, <a href="{{ '/upgrades/' | relative_url }}">upgrades</a></p></div></section>
-<section id="deathmatch"><h2>Deathmatch</h2><div class="prose">
-<p>Two crews of up to six, with one submarine each. The first crew to sink the other submarine or destroy all of its buoys wins.</p>
-<p>At the 20 minute limit, the team that destroyed more buoys wins. If buoys are tied, the submarine with fewer active faults wins. If that is also tied, the match is a draw.</p>
-<ul><li>Noise carries 1.8 times as far as in other modes.</li><li>A submarine is lost with more than 15 faults at once. In other modes it is more than 20.</li><li>A crew wins if the other crew leaves.</li></ul>
-<table class="data"><thead><tr><th>Map</th><th class="n">Buoys per team</th><th>Conditions</th></tr></thead><tbody>{% for d in site.data.deathmatch.data %}<tr><td>{{ d.name }}</td><td class="n">{{ d.buoys }}</td><td>{{ d.weather }}</td></tr>{% endfor %}</tbody></table>
-<p><a href="{{ '/missions/#deathmatch' | relative_url }}">Deathmatch maps</a></p></div></section>
-<section id="tutorial"><h2>Tutorial</h2><div class="prose">
-<p>Single player. The training hall has 16 lessons, completed in order.</p>
-<p><a href="{{ '/tutorial/' | relative_url }}">Tutorial lessons</a></p></div></section>

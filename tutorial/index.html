@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Tutorial
+seo_title: "Tutorial: all 16 lessons"
 description: All 16 lessons of the S.O.N.A.R. tutorial in order, with a plan of the training hall and the training waters.
 ---
 <h1>Tutorial</h1>
@@ -10,6 +11,6 @@ description: All 16 lessons of the S.O.N.A.R. tutorial in order, with a plan of 
 <div class="readout">Spacing is to scale.</div></div>
 <ol class="lessons">{% for l in site.data.tutorial.data %}<li id="lesson-{{ l.n }}"><span class="badge"><img src="{{ '/assets/img/icons/' | append: l.icon | append: '.webp' | relative_url }}" alt="" width="40" height="40" loading="lazy"></span><div><h2>{{ l.n }}. {{ l.name }}</h2><p><strong>{{ l.goal }}</strong></p><p>{{ l.text }}</p>
 {% case l.n %}{% when 2 %}<p>The submarine starts at the surface. Filling the tank takes about 10 seconds.</p>{% when 5 %}<p>There are two marked points, one north of the start and one east of the first. Each needs a waypoint within 50 of it.</p>{% when 6 %}<p>The first waypoint is about 180 north of the start.</p>{% when 7 %}<p>The game moves the submarine next to the second waypoint. The training frigate is about 280 ahead, slightly left of north. Its signature is Enemy Frigate.</p>{% when 8 %}<p>The target is the same frigate. The game brings the submarine up to periscope depth when the lesson starts.</p>{% when 10 %}<p>The frigate has 1.0 health and an MK-3 does 0.66 damage, so sinking it takes both loaded torpedoes.</p>{% when 11 %}<p>The game moves the submarine next to the object.</p>{% when 12 %}<p>Sections with a fault show a red warning. The next four lessons cover the repairs.</p>{% when 16 %}<p>The tutorial ends at the far end of the hall.</p>{% endcase %}
-<p><a href="{{ '/stations/#' | append: l.station | relative_url }}">Details</a></p></div></li>{% endfor %}</ol>
+<p><a href="{{ '/stations/' | append: l.station | append: '/' | relative_url }}">Details</a></p></div></li>{% endfor %}</ol>
 <h2>Training waters</h2>
 {% include map.html id="40" on="start,goal,enemy,chest" label="the training waters" %}

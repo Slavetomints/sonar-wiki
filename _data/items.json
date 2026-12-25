@@ -1,0 +1,2621 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": "Sandwich",
+   "slug": "sandwich",
+   "name": "Sandwich",
+   "kind": "food",
+   "img": "food/Sandwich",
+   "price": 250,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "30%"
+    ],
+    [
+     "Stamina",
+     "4%"
+    ],
+    [
+     "Keeps you full",
+     "1:30"
+    ],
+    [
+     "Loadout unlock level",
+     "1"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Sausage",
+   "slug": "sausage",
+   "name": "Sausage",
+   "kind": "food",
+   "img": "food/Sausage",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "42%"
+    ],
+    [
+     "Stamina",
+     "5%"
+    ],
+    [
+     "Keeps you full",
+     "2:30"
+    ],
+    [
+     "Loadout unlock level",
+     "2"
+    ],
+    [
+     "Eaten",
+     "Cooked"
+    ]
+   ],
+   "cook": [
+    13,
+    26,
+    40
+   ]
+  },
+  {
+   "id": "DonutClean",
+   "slug": "donut",
+   "name": "Donut",
+   "kind": "food",
+   "img": "food/DonutClean",
+   "price": 250,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "32%"
+    ],
+    [
+     "Stamina",
+     "7%"
+    ],
+    [
+     "Keeps you full",
+     "1:40"
+    ],
+    [
+     "Loadout unlock level",
+     "3"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Banana",
+   "slug": "banana",
+   "name": "Banana",
+   "kind": "food",
+   "img": "food/Banana",
+   "price": 250,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "34%"
+    ],
+    [
+     "Stamina",
+     "8%"
+    ],
+    [
+     "Keeps you full",
+     "1:50"
+    ],
+    [
+     "Loadout unlock level",
+     "4"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Sandwich2",
+   "slug": "sub-sandwich",
+   "name": "Sub Sandwich",
+   "kind": "food",
+   "img": "food/Sandwich2",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "36%"
+    ],
+    [
+     "Stamina",
+     "5%"
+    ],
+    [
+     "Keeps you full",
+     "2:05"
+    ],
+    [
+     "Loadout unlock level",
+     "5"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Hamburger",
+   "slug": "hamburger-patty",
+   "name": "Hamburger Patty",
+   "kind": "food",
+   "img": "food/Hamburger",
+   "price": 750,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "56%"
+    ],
+    [
+     "Stamina",
+     "9%"
+    ],
+    [
+     "Keeps you full",
+     "4:00"
+    ],
+    [
+     "Loadout unlock level",
+     "6"
+    ],
+    [
+     "Eaten",
+     "Cooked"
+    ]
+   ],
+   "cook": [
+    17,
+    33,
+    50
+   ]
+  },
+  {
+   "id": "Apple",
+   "slug": "apple",
+   "name": "Apple",
+   "kind": "food",
+   "img": "food/Apple",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "38%"
+    ],
+    [
+     "Stamina",
+     "5.6%"
+    ],
+    [
+     "Keeps you full",
+     "2:20"
+    ],
+    [
+     "Loadout unlock level",
+     "7"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Chips",
+   "slug": "chips",
+   "name": "Chips",
+   "kind": "food",
+   "img": "food/Chips",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "40%"
+    ],
+    [
+     "Stamina",
+     "7%"
+    ],
+    [
+     "Keeps you full",
+     "2:30"
+    ],
+    [
+     "Loadout unlock level",
+     "8"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Croissant",
+   "slug": "croissant",
+   "name": "Croissant",
+   "kind": "food",
+   "img": "food/Croissant",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "42%"
+    ],
+    [
+     "Stamina",
+     "8%"
+    ],
+    [
+     "Keeps you full",
+     "2:45"
+    ],
+    [
+     "Loadout unlock level",
+     "9"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Chicken",
+   "slug": "chicken-drumstick",
+   "name": "Chicken drumstick",
+   "kind": "food",
+   "img": "food/Chicken",
+   "price": 1000,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "70%"
+    ],
+    [
+     "Stamina",
+     "9%"
+    ],
+    [
+     "Keeps you full",
+     "6:00"
+    ],
+    [
+     "Loadout unlock level",
+     "10"
+    ],
+    [
+     "Eaten",
+     "Cooked"
+    ]
+   ],
+   "cook": [
+    13,
+    26,
+    40
+   ]
+  },
+  {
+   "id": "Cookie",
+   "slug": "cookie",
+   "name": "Cookie",
+   "kind": "food",
+   "img": "food/Cookie",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "44%"
+    ],
+    [
+     "Stamina",
+     "9%"
+    ],
+    [
+     "Keeps you full",
+     "3:00"
+    ],
+    [
+     "Loadout unlock level",
+     "11"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Orange",
+   "slug": "orange",
+   "name": "Orange",
+   "kind": "food",
+   "img": "food/Orange",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "46%"
+    ],
+    [
+     "Stamina",
+     "7%"
+    ],
+    [
+     "Keeps you full",
+     "3:15"
+    ],
+    [
+     "Loadout unlock level",
+     "12"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Barrita",
+   "slug": "cereal-bar",
+   "name": "Cereal bar",
+   "kind": "food",
+   "img": "food/Barrita",
+   "price": 750,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "48%"
+    ],
+    [
+     "Stamina",
+     "12%"
+    ],
+    [
+     "Keeps you full",
+     "3:35"
+    ],
+    [
+     "Loadout unlock level",
+     "13"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "FishSteak",
+   "slug": "fish-steak",
+   "name": "Fish Steak",
+   "kind": "food",
+   "img": "food/FishSteak",
+   "price": 1500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "84%"
+    ],
+    [
+     "Stamina",
+     "10%"
+    ],
+    [
+     "Keeps you full",
+     "8:30"
+    ],
+    [
+     "Loadout unlock level",
+     "14"
+    ],
+    [
+     "Eaten",
+     "Cooked"
+    ]
+   ],
+   "cook": [
+    13,
+    26,
+    40
+   ]
+  },
+  {
+   "id": "Pear",
+   "slug": "pear",
+   "name": "Pear",
+   "kind": "food",
+   "img": "food/Pear",
+   "price": 750,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "50%"
+    ],
+    [
+     "Stamina",
+     "7.6%"
+    ],
+    [
+     "Keeps you full",
+     "3:55"
+    ],
+    [
+     "Loadout unlock level",
+     "15"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Muffin",
+   "slug": "muffin",
+   "name": "Muffin",
+   "kind": "food",
+   "img": "food/Muffin",
+   "price": 750,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "52%"
+    ],
+    [
+     "Stamina",
+     "10%"
+    ],
+    [
+     "Keeps you full",
+     "4:15"
+    ],
+    [
+     "Loadout unlock level",
+     "16"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Bagel",
+   "slug": "bagel",
+   "name": "Bagel",
+   "kind": "food",
+   "img": "food/Bagel",
+   "price": 750,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "54%"
+    ],
+    [
+     "Stamina",
+     "9.6%"
+    ],
+    [
+     "Keeps you full",
+     "4:40"
+    ],
+    [
+     "Loadout unlock level",
+     "17"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Pretzel",
+   "slug": "pretzel",
+   "name": "Pretzel",
+   "kind": "food",
+   "img": "food/Pretzel",
+   "price": 1000,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "56%"
+    ],
+    [
+     "Stamina",
+     "10%"
+    ],
+    [
+     "Keeps you full",
+     "5:00"
+    ],
+    [
+     "Loadout unlock level",
+     "18"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "DonutPink",
+   "slug": "pink-donut",
+   "name": "Pink Donut",
+   "kind": "food",
+   "img": "food/DonutPink",
+   "price": 1000,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "58%"
+    ],
+    [
+     "Stamina",
+     "12%"
+    ],
+    [
+     "Keeps you full",
+     "5:20"
+    ],
+    [
+     "Loadout unlock level",
+     "19"
+    ],
+    [
+     "Eaten",
+     "As it is"
+    ]
+   ]
+  },
+  {
+   "id": "Beef",
+   "slug": "beef-steak",
+   "name": "Beef Steak",
+   "kind": "food",
+   "img": "food/Beef",
+   "price": 2000,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Food bar",
+     "100%"
+    ],
+    [
+     "Stamina",
+     "11%"
+    ],
+    [
+     "Keeps you full",
+     "12:00"
+    ],
+    [
+     "Loadout unlock level",
+     "20"
+    ],
+    [
+     "Eaten",
+     "Cooked"
+    ]
+   ],
+   "cook": [
+    20,
+    40,
+    60
+   ]
+  },
+  {
+   "id": "Fuel",
+   "slug": "fuel-can",
+   "name": "Fuel can",
+   "kind": "supply",
+   "img": "food/FuelCanister",
+   "text": "Refuel the engines and keep your submarine moving without interruption.",
+   "price": 500,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "One can fills",
+     "Half a tank"
+    ],
+    [
+     "Storage on the Blackfin",
+     "16"
+    ],
+    [
+     "Storage on the Triton",
+     "16"
+    ]
+   ]
+  },
+  {
+   "id": "Filter",
+   "slug": "co2-filter",
+   "name": "CO2 filter",
+   "kind": "supply",
+   "img": "items/Filter",
+   "text": "Keep the air clean and stay submerged longer without using the snorkel.",
+   "price": 400,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Lasts",
+     "5 min"
+    ],
+    [
+     "Storage on the Blackfin",
+     "7"
+    ],
+    [
+     "Storage on the Triton",
+     "None"
+    ]
+   ]
+  },
+  {
+   "id": "Medikit",
+   "slug": "medkit",
+   "name": "Medkit",
+   "kind": "supply",
+   "img": "food/First_aid_case",
+   "text": "Treat burns and bruises to restore your health and get back in action.",
+   "price": 100,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Heals",
+     "Burns, concussions"
+    ],
+    [
+     "Storage on the Blackfin",
+     "12"
+    ],
+    [
+     "Storage on the Triton",
+     "4"
+    ]
+   ]
+  },
+  {
+   "id": "CoffeEmpty",
+   "slug": "cup",
+   "name": "Cup",
+   "kind": "supply",
+   "img": "items/CoffeEmpty",
+   "text": "Make coffee with the submarine's coffee maker and stay energized throughout the mission.",
+   "price": 25,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Storage on the Blackfin",
+     "30"
+    ],
+    [
+     "Storage on the Triton",
+     "10"
+    ]
+   ]
+  },
+  {
+   "id": "CoffeFull",
+   "slug": "coffee",
+   "name": "Coffee",
+   "kind": "supply",
+   "img": "items/CoffeFull",
+   "facts": [
+    [
+     "Stamina",
+     "80%"
+    ],
+    [
+     "Made from",
+     "A cup"
+    ],
+    [
+     "Brewing time",
+     "3 s"
+    ]
+   ]
+  },
+  {
+   "id": "Decoy",
+   "slug": "decoy",
+   "name": "Decoy",
+   "kind": "supply",
+   "img": "food/Decoy",
+   "text": "Divert enemy torpedoes and keep them from hitting your submarine.",
+   "price": 75,
+   "price_tag": "Shop price",
+   "facts": [
+    [
+     "Lasts",
+     "40 s"
+    ],
+    [
+     "Storage on the Blackfin",
+     "6"
+    ],
+    [
+     "Storage on the Triton",
+     "None"
+    ]
+   ]
+  },
+  {
+   "id": "Wrench",
+   "slug": "wrench",
+   "name": "Wrench",
+   "kind": "tool",
+   "img": "items/Wrench",
+   "facts": [
+    [
+     "Repairs",
+     "Pipe leaks"
+    ],
+    [
+     "Full repair",
+     "5 s"
+    ],
+    [
+     "Kept on",
+     "Tool racks"
+    ]
+   ]
+  },
+  {
+   "id": "Welder",
+   "slug": "blowtorch",
+   "name": "Blowtorch",
+   "kind": "tool",
+   "img": "items/Welder",
+   "facts": [
+    [
+     "Also called",
+     "Welder"
+    ],
+    [
+     "Repairs",
+     "Hull breaches"
+    ],
+    [
+     "Full repair",
+     "2.5 s"
+    ],
+    [
+     "Kept on",
+     "Tool racks"
+    ]
+   ]
+  },
+  {
+   "id": "Extinhuisher",
+   "slug": "fire-extinguisher",
+   "name": "Fire extinguisher",
+   "kind": "tool",
+   "img": "items/Extinhuisher",
+   "facts": [
+    [
+     "Puts out",
+     "Fires"
+    ],
+    [
+     "Kept on",
+     "Tool racks"
+    ]
+   ]
+  },
+  {
+   "id": "Fuse",
+   "slug": "fuse",
+   "name": "Fuse",
+   "kind": "tool",
+   "img": "items/Fuse",
+   "facts": [
+    [
+     "Repairs",
+     "Blown fuses"
+    ],
+    [
+     "Kept on",
+     "Fuse shelves"
+    ],
+    [
+     "Fuse boxes, Blackfin",
+     "8"
+    ],
+    [
+     "Fuse boxes, Triton",
+     "3"
+    ]
+   ]
+  },
+  {
+   "id": "Notebook",
+   "slug": "manual",
+   "name": "Manual",
+   "kind": "tool",
+   "img": "press/manual",
+   "facts": [
+    [
+     "Pages",
+     "13"
+    ]
+   ],
+   "wide": true
+  },
+  {
+   "id": "Plato",
+   "slug": "plate",
+   "name": "Plate",
+   "kind": "tool",
+   "img": "items/Plato",
+   "facts": []
+  },
+  {
+   "id": "Treasure1",
+   "slug": "corsair-chest",
+   "name": "Corsair Chest",
+   "kind": "treasure",
+   "img": "items/Treasure1",
+   "text": "An old pirate chest packed with treasure plundered from the depths.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A2",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "A4",
+     1
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     2
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D1",
+     1
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E1",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E3",
+     2
+    ],
+    [
+     "E5",
+     1
+    ]
+   ],
+   "count": 26,
+   "missions": [
+    {
+     "slug": "hit-and-sunk",
+     "name": "Hit and Sunk",
+     "n": 1
+    },
+    {
+     "slug": "i-want-to-be-a-pirate",
+     "name": "I want to be a pirate!",
+     "n": 1
+    }
+   ],
+   "group": "Container",
+   "facts": [
+    [
+     "Type",
+     "Container"
+    ],
+    [
+     "In the open world",
+     "26"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ],
+   "price": 11300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure2",
+   "slug": "chronodium",
+   "name": "Chronodium",
+   "kind": "treasure",
+   "img": "items/Treasure2",
+   "text": "A strange mineral capable of storing energy that defies the laws of time.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "D1",
+     1
+    ],
+    [
+     "D2",
+     1
+    ]
+   ],
+   "count": 9,
+   "missions": [
+    {
+     "slug": "mined-waters",
+     "name": "Mined Waters",
+     "n": 1
+    },
+    {
+     "slug": "underwatch",
+     "name": "Underwatch",
+     "n": 1
+    },
+    {
+     "slug": "give-me-a-ping",
+     "name": "Give me a ping",
+     "n": 1
+    },
+    {
+     "slug": "closing-the-loop",
+     "name": "Closing the loop",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 1",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 1"
+    ],
+    [
+     "In the open world",
+     "9"
+    ],
+    [
+     "Missions",
+     "4"
+    ]
+   ],
+   "price": 7300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure3",
+   "slug": "enemy-prototype",
+   "name": "Enemy Prototype",
+   "kind": "treasure",
+   "img": "items/Treasure3",
+   "text": "A prototype of enemy technology, still shrouded in secrets and experimental parts.",
+   "sectors": [],
+   "count": 0,
+   "missions": [
+    {
+     "slug": "the-prototype",
+     "name": "The Prototype",
+     "n": 1
+    }
+   ],
+   "group": "Mission item",
+   "facts": [
+    [
+     "Type",
+     "Mission item"
+    ],
+    [
+     "In the open world",
+     "No"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "Treasure4",
+   "slug": "enemy-satellite",
+   "name": "Enemy Satellite",
+   "kind": "treasure",
+   "img": "items/Treasure4",
+   "text": "It fell from the sky and ended up on the ocean floor. Surprisingly, some of its technology is still active.",
+   "sectors": [],
+   "count": 0,
+   "missions": [
+    {
+     "slug": "ufo-recovery",
+     "name": "UFO Recovery",
+     "n": 1
+    },
+    {
+     "slug": "tactical-espionage-action",
+     "name": "Tactical Espionage Action",
+     "n": 1
+    }
+   ],
+   "group": "Mission item",
+   "facts": [
+    [
+     "Type",
+     "Mission item"
+    ],
+    [
+     "In the open world",
+     "No"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "Treasure5",
+   "slug": "kraken-egg",
+   "name": "Kraken Egg",
+   "kind": "treasure",
+   "img": "items/Treasure5",
+   "text": "A huge egg of unknown origin. Something is moving inside.",
+   "sectors": [
+    [
+     "C5",
+     3
+    ],
+    [
+     "D4",
+     3
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E3",
+     1
+    ],
+    [
+     "E4",
+     2
+    ],
+    [
+     "E5",
+     3
+    ]
+   ],
+   "count": 13,
+   "missions": [
+    {
+     "slug": "20-000-leagues",
+     "name": "20.000 Leagues",
+     "n": 4
+    }
+   ],
+   "group": "Egg",
+   "facts": [
+    [
+     "Type",
+     "Egg"
+    ],
+    [
+     "In the open world",
+     "13"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 14200,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure6",
+   "slug": "enemy-ammo-crate",
+   "name": "Enemy Ammo Crate",
+   "kind": "treasure",
+   "img": "items/Treasure6",
+   "text": "A perfectly sealed crate of enemy ammunition, ready to use.",
+   "sectors": [],
+   "count": 0,
+   "missions": [
+    {
+     "slug": "hit-and-sunk",
+     "name": "Hit and Sunk",
+     "n": 1
+    },
+    {
+     "slug": "experimental-recovery",
+     "name": "Experimental Recovery",
+     "n": 1
+    }
+   ],
+   "group": "Mission item",
+   "facts": [
+    [
+     "Type",
+     "Mission item"
+    ],
+    [
+     "In the open world",
+     "No"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "Treasure7",
+   "slug": "lost-chest",
+   "name": "Lost Chest",
+   "kind": "treasure",
+   "img": "items/Treasure7",
+   "text": "A small chest lost in the depths. You never know what it might be hiding.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A2",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "A4",
+     1
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D1",
+     1
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E1",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E3",
+     1
+    ],
+    [
+     "E4",
+     1
+    ],
+    [
+     "E5",
+     1
+    ]
+   ],
+   "count": 24,
+   "missions": [],
+   "group": "Container",
+   "facts": [
+    [
+     "Type",
+     "Container"
+    ],
+    [
+     "In the open world",
+     "24"
+    ],
+    [
+     "Missions",
+     "None"
+    ]
+   ],
+   "price": 11300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure8",
+   "slug": "chest",
+   "name": "Chest",
+   "kind": "treasure",
+   "img": "items/Treasure8",
+   "text": "An old chest found beneath the sea. Its contents remain a mystery.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A2",
+     1
+    ],
+    [
+     "A3",
+     2
+    ],
+    [
+     "A4",
+     1
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     2
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D1",
+     1
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E1",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E3",
+     1
+    ],
+    [
+     "E4",
+     1
+    ]
+   ],
+   "count": 25,
+   "missions": [
+    {
+     "slug": "fishermens-escort",
+     "name": "Fishermen's Escort",
+     "n": 1
+    },
+    {
+     "slug": "night-convoy",
+     "name": "Night Convoy",
+     "n": 1
+    },
+    {
+     "slug": "convoy-babysitter",
+     "name": "Convoy Babysitter",
+     "n": 1
+    },
+    {
+     "slug": "last-stand",
+     "name": "Last Stand",
+     "n": 1
+    }
+   ],
+   "group": "Container",
+   "facts": [
+    [
+     "Type",
+     "Container"
+    ],
+    [
+     "In the open world",
+     "25"
+    ],
+    [
+     "Missions",
+     "4"
+    ]
+   ],
+   "price": 11300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure9",
+   "slug": "barrel",
+   "name": "Barrel",
+   "kind": "treasure",
+   "img": "items/Treasure9",
+   "text": "An old barrel sunk on the seabed. It may still hold something valuable.",
+   "sectors": [
+    [
+     "A2",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "A4",
+     1
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D1",
+     1
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E1",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E4",
+     2
+    ],
+    [
+     "E5",
+     2
+    ]
+   ],
+   "count": 25,
+   "missions": [
+    {
+     "slug": "among-us",
+     "name": "Among Us",
+     "n": 1
+    },
+    {
+     "slug": "under-cover-of-darkness",
+     "name": "Under Cover of Darkness",
+     "n": 1
+    }
+   ],
+   "group": "Container",
+   "facts": [
+    [
+     "Type",
+     "Container"
+    ],
+    [
+     "In the open world",
+     "25"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ],
+   "price": 11300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure10",
+   "slug": "sapphire",
+   "name": "Sapphire",
+   "kind": "treasure",
+   "img": "items/Treasure10",
+   "text": "Flawless blue, natural sparkle, and a downright indecent value for a stone.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B4",
+     2
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "E1",
+     2
+    ]
+   ],
+   "count": 10,
+   "missions": [],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "10"
+    ],
+    [
+     "Missions",
+     "None"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure11",
+   "slug": "emerald",
+   "name": "Emerald",
+   "kind": "treasure",
+   "img": "items/Treasure11",
+   "text": "A brilliant green gem, as beautiful as it is hard to find at these depths.",
+   "sectors": [
+    [
+     "A4",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "D2",
+     2
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     2
+    ],
+    [
+     "E2",
+     2
+    ],
+    [
+     "E3",
+     1
+    ]
+   ],
+   "count": 14,
+   "missions": [
+    {
+     "slug": "closing-the-loop",
+     "name": "Closing the loop",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 2",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 2"
+    ],
+    [
+     "In the open world",
+     "14"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 6000,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure12",
+   "slug": "tourmaline",
+   "name": "Tourmaline",
+   "kind": "treasure",
+   "img": "items/Treasure12",
+   "text": "A vividly colored crystal that seems to capture light even in the dark.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A2",
+     2
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "A4",
+     1
+    ],
+    [
+     "A5",
+     2
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     2
+    ],
+    [
+     "B5",
+     3
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "D1",
+     3
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "E5",
+     2
+    ]
+   ],
+   "count": 23,
+   "missions": [
+    {
+     "slug": "fishermens-escort",
+     "name": "Fishermen's Escort",
+     "n": 1
+    },
+    {
+     "slug": "night-convoy",
+     "name": "Night Convoy",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 2",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 2"
+    ],
+    [
+     "In the open world",
+     "23"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ],
+   "price": 6000,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure13",
+   "slug": "fluorite",
+   "name": "Fluorite",
+   "kind": "treasure",
+   "img": "items/Treasure13",
+   "text": "A translucent crystal with violet hues, strangely luminous underwater.",
+   "sectors": [
+    [
+     "A4",
+     1
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E4",
+     1
+    ]
+   ],
+   "count": 5,
+   "missions": [],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "5"
+    ],
+    [
+     "Missions",
+     "None"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure14",
+   "slug": "rose-quartz",
+   "name": "Rose Quartz",
+   "kind": "treasure",
+   "img": "items/Treasure14",
+   "text": "A delicate pink crystal, shaped over centuries by the forces of the ocean.",
+   "sectors": [
+    [
+     "A2",
+     1
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "E1",
+     1
+    ]
+   ],
+   "count": 6,
+   "missions": [
+    {
+     "slug": "low-profile",
+     "name": "Low Profile",
+     "n": 1
+    },
+    {
+     "slug": "supply-cutoff",
+     "name": "Supply Cutoff",
+     "n": 1
+    },
+    {
+     "slug": "closing-the-loop",
+     "name": "Closing the loop",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 1",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 1"
+    ],
+    [
+     "In the open world",
+     "6"
+    ],
+    [
+     "Missions",
+     "3"
+    ]
+   ],
+   "price": 7300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure15",
+   "slug": "mossy-ore",
+   "name": "Mossy Ore",
+   "kind": "treasure",
+   "img": "items/Treasure15",
+   "text": "A strange mineral covered in verdigris that has remained hidden for centuries.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "B2",
+     2
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "E2",
+     2
+    ],
+    [
+     "E3",
+     1
+    ]
+   ],
+   "count": 12,
+   "missions": [
+    {
+     "slug": "last-stand",
+     "name": "Last Stand",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 1",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 1"
+    ],
+    [
+     "In the open world",
+     "12"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 7300,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure16",
+   "slug": "gold",
+   "name": "Gold",
+   "kind": "treasure",
+   "img": "items/Treasure16",
+   "text": "A precious metal that has survived centuries beneath the ocean completely intact.",
+   "sectors": [
+    [
+     "A2",
+     2
+    ],
+    [
+     "A3",
+     3
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C5",
+     2
+    ],
+    [
+     "D1",
+     2
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E5",
+     1
+    ]
+   ],
+   "count": 17,
+   "missions": [
+    {
+     "slug": "among-us",
+     "name": "Among Us",
+     "n": 1
+    },
+    {
+     "slug": "night-convoy",
+     "name": "Night Convoy",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "17"
+    ],
+    [
+     "Missions",
+     "2"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure17",
+   "slug": "azurite",
+   "name": "Azurite",
+   "kind": "treasure",
+   "img": "items/Treasure17",
+   "text": "A mineral with an intense blue color, as deep as the waters hiding it.",
+   "sectors": [
+    [
+     "A1",
+     2
+    ],
+    [
+     "A5",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     2
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "D5",
+     1
+    ],
+    [
+     "E1",
+     3
+    ],
+    [
+     "E3",
+     1
+    ]
+   ],
+   "count": 15,
+   "missions": [
+    {
+     "slug": "mined-waters",
+     "name": "Mined Waters",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "15"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure18",
+   "slug": "ruby",
+   "name": "Ruby",
+   "kind": "treasure",
+   "img": "items/Treasure18",
+   "text": "A brilliant red gem, rare and valuable even in the depths.",
+   "sectors": [
+    [
+     "A2",
+     2
+    ],
+    [
+     "A4",
+     2
+    ],
+    [
+     "A5",
+     3
+    ],
+    [
+     "B1",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B3",
+     2
+    ],
+    [
+     "B5",
+     3
+    ],
+    [
+     "C1",
+     2
+    ],
+    [
+     "C4",
+     2
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D1",
+     2
+    ],
+    [
+     "D2",
+     1
+    ],
+    [
+     "D3",
+     1
+    ],
+    [
+     "D4",
+     1
+    ],
+    [
+     "E4",
+     1
+    ],
+    [
+     "E5",
+     2
+    ]
+   ],
+   "count": 27,
+   "missions": [
+    {
+     "slug": "fishermens-escort",
+     "name": "Fishermen's Escort",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "27"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure19",
+   "slug": "amethyst",
+   "name": "Amethyst",
+   "kind": "treasure",
+   "img": "items/Treasure19",
+   "text": "A beautiful violet crystal that seems to hold a glow of its own.",
+   "sectors": [
+    [
+     "A4",
+     3
+    ],
+    [
+     "B1",
+     2
+    ],
+    [
+     "B3",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "B5",
+     1
+    ],
+    [
+     "C1",
+     1
+    ],
+    [
+     "C2",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C4",
+     1
+    ],
+    [
+     "E3",
+     1
+    ],
+    [
+     "E4",
+     2
+    ],
+    [
+     "E5",
+     1
+    ]
+   ],
+   "count": 16,
+   "missions": [
+    {
+     "slug": "low-profile",
+     "name": "Low Profile",
+     "n": 1
+    },
+    {
+     "slug": "among-us",
+     "name": "Among Us",
+     "n": 1
+    },
+    {
+     "slug": "supply-cutoff",
+     "name": "Supply Cutoff",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "16"
+    ],
+    [
+     "Missions",
+     "3"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure20",
+   "slug": "obsidian",
+   "name": "Obsidian",
+   "kind": "treasure",
+   "img": "items/Treasure20",
+   "text": "A sharp black volcanic rock, born of fire and cooled by the sea.",
+   "sectors": [
+    [
+     "A1",
+     1
+    ],
+    [
+     "A3",
+     1
+    ],
+    [
+     "B2",
+     1
+    ],
+    [
+     "B4",
+     1
+    ],
+    [
+     "C3",
+     1
+    ],
+    [
+     "C5",
+     1
+    ],
+    [
+     "D2",
+     2
+    ],
+    [
+     "E2",
+     1
+    ],
+    [
+     "E3",
+     1
+    ],
+    [
+     "E4",
+     1
+    ]
+   ],
+   "count": 11,
+   "missions": [
+    {
+     "slug": "fishermens-escort",
+     "name": "Fishermen's Escort",
+     "n": 1
+    }
+   ],
+   "group": "Mineral, tier 3",
+   "facts": [
+    [
+     "Type",
+     "Mineral, tier 3"
+    ],
+    [
+     "In the open world",
+     "11"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ],
+   "price": 4600,
+   "price_tag": "Open world value"
+  },
+  {
+   "id": "Treasure21",
+   "slug": "golden-throne",
+   "name": "Golden Throne",
+   "kind": "treasure",
+   "img": "items/Treasure21",
+   "text": null,
+   "sectors": [],
+   "count": 0,
+   "missions": [
+    {
+     "slug": "golden-throne",
+     "name": "Golden Throne",
+     "n": 1
+    }
+   ],
+   "group": "Mission item",
+   "facts": [
+    [
+     "Type",
+     "Mission item"
+    ],
+    [
+     "In the open world",
+     "No"
+    ],
+    [
+     "Missions",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "DartPin",
+   "slug": "dart",
+   "name": "Dart",
+   "kind": "toy",
+   "img": "items/DartPin",
+   "facts": [
+    [
+     "Open World",
+     "Bought as an upgrade"
+    ]
+   ]
+  },
+  {
+   "id": "TennisBall",
+   "slug": "tennis-ball",
+   "name": "Tennis ball",
+   "kind": "toy",
+   "img": "items/TennisBall",
+   "facts": [
+    [
+     "Open World",
+     "Bought as an upgrade"
+    ]
+   ]
+  },
+  {
+   "id": "BasketBall",
+   "slug": "basketball",
+   "name": "Basketball",
+   "kind": "toy",
+   "img": "items/BasketBall",
+   "facts": [
+    [
+     "Open World",
+     "Bought as an upgrade"
+    ]
+   ]
+  }
+ ]
+}

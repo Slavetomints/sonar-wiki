@@ -1,0 +1,572 @@
+{
+ "game_build": "27466263",
+ "data": [
+  {
+   "id": "outfit-0",
+   "slug": "striped-sailor-uniform",
+   "name": "Striped Sailor Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 1,
+   "described": false
+  },
+  {
+   "id": "outfit-1",
+   "slug": "sailor-uniform",
+   "name": "Sailor Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 1,
+   "described": false
+  },
+  {
+   "id": "outfit-2",
+   "slug": "blue-sailor-uniform",
+   "name": "Blue Sailor Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 1,
+   "described": false
+  },
+  {
+   "id": "outfit-3",
+   "slug": "mechanic-coveralls",
+   "name": "Mechanic Coveralls",
+   "kind": "outfit",
+   "how": "level",
+   "level": 2,
+   "described": false
+  },
+  {
+   "id": "outfit-4",
+   "slug": "comms-operator-suit",
+   "name": "Comms Operator Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 3,
+   "described": false
+  },
+  {
+   "id": "outfit-5",
+   "slug": "dark-uniform",
+   "name": "Dark Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 4,
+   "described": false
+  },
+  {
+   "id": "outfit-6",
+   "slug": "chef-clothes",
+   "name": "Chef Clothes",
+   "kind": "outfit",
+   "how": "level",
+   "level": 5,
+   "described": false
+  },
+  {
+   "id": "outfit-7",
+   "slug": "captain-uniform",
+   "name": "Captain Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 6,
+   "described": false
+  },
+  {
+   "id": "outfit-8",
+   "slug": "damage-control-suit",
+   "name": "Damage Control Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 7,
+   "described": false
+  },
+  {
+   "id": "outfit-9",
+   "slug": "dark-captain-uniform",
+   "name": "Dark Captain Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 8,
+   "described": false
+  },
+  {
+   "id": "outfit-10",
+   "slug": "medic-coat",
+   "name": "Medic Coat",
+   "kind": "outfit",
+   "how": "level",
+   "level": 9,
+   "described": false
+  },
+  {
+   "id": "outfit-11",
+   "slug": "pajama-set",
+   "name": "Pajama Set",
+   "kind": "outfit",
+   "how": "level",
+   "level": 10,
+   "described": false
+  },
+  {
+   "id": "outfit-12",
+   "slug": "marine-gear",
+   "name": "Marine Gear",
+   "kind": "outfit",
+   "how": "level",
+   "level": 10,
+   "described": false
+  },
+  {
+   "id": "outfit-13",
+   "slug": "commander-uniform",
+   "name": "Commander Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 11,
+   "described": false
+  },
+  {
+   "id": "outfit-14",
+   "slug": "rebel-comms-suit",
+   "name": "Rebel Comms Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 12,
+   "described": false
+  },
+  {
+   "id": "outfit-15",
+   "slug": "hull-maintenance-suit",
+   "name": "Hull Maintenance Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 13,
+   "described": false
+  },
+  {
+   "id": "outfit-16",
+   "slug": "dark-commander-uniform",
+   "name": "Dark Commander Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 14,
+   "described": false
+  },
+  {
+   "id": "outfit-17",
+   "slug": "physical-training-uniform",
+   "name": "Physical Training Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 15,
+   "described": false
+  },
+  {
+   "id": "outfit-18",
+   "slug": "quartermaster-vintage-clothes",
+   "name": "Quartermaster Vintage Clothes",
+   "kind": "outfit",
+   "how": "level",
+   "level": 16,
+   "described": false
+  },
+  {
+   "id": "outfit-19",
+   "slug": "cyberpunk-suit",
+   "name": "Cyberpunk Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 17,
+   "described": false
+  },
+  {
+   "id": "outfit-20",
+   "slug": "diving-suit",
+   "name": "Diving Suit",
+   "kind": "outfit",
+   "how": "level",
+   "level": 18,
+   "described": false
+  },
+  {
+   "id": "outfit-21",
+   "slug": "shower-wrap",
+   "name": "Shower Wrap",
+   "kind": "outfit",
+   "how": "level",
+   "level": 19,
+   "described": false
+  },
+  {
+   "id": "outfit-22",
+   "slug": "dark-admiral-uniform",
+   "name": "Dark Admiral Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 20,
+   "described": false
+  },
+  {
+   "id": "outfit-23",
+   "slug": "admiral-uniform",
+   "name": "Admiral Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 20,
+   "described": false
+  },
+  {
+   "id": "outfit-24",
+   "slug": "daisy-shirt",
+   "name": "Daisy Shirt",
+   "kind": "outfit",
+   "how": "dlc",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "outfit-25",
+   "slug": "navy-officer-jacket",
+   "name": "Navy Officer Jacket",
+   "kind": "outfit",
+   "how": "dlc",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "outfit-26",
+   "slug": "high-collar-uniform",
+   "name": "High Collar Uniform",
+   "kind": "outfit",
+   "how": "dlc",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "outfit-27",
+   "slug": "playtester-vest",
+   "name": "Playtester Vest",
+   "kind": "outfit",
+   "how": "playtest",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "outfit-28",
+   "slug": "white-navy-shirt",
+   "name": "White Navy Shirt",
+   "kind": "outfit",
+   "how": "level",
+   "level": 6,
+   "described": true
+  },
+  {
+   "id": "outfit-29",
+   "slug": "leather-greatcoat",
+   "name": "Leather Greatcoat",
+   "kind": "outfit",
+   "how": "level",
+   "level": 12,
+   "described": true
+  },
+  {
+   "id": "outfit-30",
+   "slug": "life-vest",
+   "name": "Life Vest",
+   "kind": "outfit",
+   "how": "level",
+   "level": 16,
+   "described": true
+  },
+  {
+   "id": "outfit-31",
+   "slug": "decorated-officer-uniform",
+   "name": "Decorated Officer Uniform",
+   "kind": "outfit",
+   "how": "level",
+   "level": 18,
+   "described": true
+  },
+  {
+   "id": "outfit-32",
+   "slug": "pirate-coat",
+   "name": "Pirate Coat",
+   "kind": "outfit",
+   "how": "none",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "outfit-33",
+   "slug": "anchor-shirt",
+   "name": "Anchor Shirt",
+   "kind": "outfit",
+   "how": "level",
+   "level": 1,
+   "described": true
+  },
+  {
+   "id": "hat-0",
+   "slug": "striped-sailor-hat",
+   "name": "Striped Sailor Hat",
+   "kind": "hat",
+   "how": "level",
+   "level": 1,
+   "described": false
+  },
+  {
+   "id": "hat-1",
+   "slug": "sailor-hat",
+   "name": "Sailor Hat",
+   "kind": "hat",
+   "how": "level",
+   "level": 1,
+   "described": false
+  },
+  {
+   "id": "hat-2",
+   "slug": "beanie",
+   "name": "Beanie",
+   "kind": "hat",
+   "how": "level",
+   "level": 2,
+   "described": false
+  },
+  {
+   "id": "hat-3",
+   "slug": "comms-beanie",
+   "name": "Comms Beanie",
+   "kind": "hat",
+   "how": "level",
+   "level": 3,
+   "described": false
+  },
+  {
+   "id": "hat-4",
+   "slug": "red-beret",
+   "name": "Red Beret",
+   "kind": "hat",
+   "how": "level",
+   "level": 4,
+   "described": false
+  },
+  {
+   "id": "hat-5",
+   "slug": "cook-hat",
+   "name": "Cook Hat",
+   "kind": "hat",
+   "how": "level",
+   "level": 5,
+   "described": false
+  },
+  {
+   "id": "hat-6",
+   "slug": "captain-cap",
+   "name": "Captain Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 6,
+   "described": false
+  },
+  {
+   "id": "hat-7",
+   "slug": "safety-helmet",
+   "name": "Safety Helmet",
+   "kind": "hat",
+   "how": "level",
+   "level": 7,
+   "described": false
+  },
+  {
+   "id": "hat-8",
+   "slug": "anchor-cap",
+   "name": "Anchor Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 8,
+   "described": false
+  },
+  {
+   "id": "hat-9",
+   "slug": "nurse-cap",
+   "name": "Nurse Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 9,
+   "described": false
+  },
+  {
+   "id": "hat-10",
+   "slug": "marine-helmet",
+   "name": "Marine Helmet",
+   "kind": "hat",
+   "how": "level",
+   "level": 10,
+   "described": false
+  },
+  {
+   "id": "hat-11",
+   "slug": "commander-cap",
+   "name": "Commander Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 11,
+   "described": false
+  },
+  {
+   "id": "hat-12",
+   "slug": "rebel-headset",
+   "name": "Rebel Headset",
+   "kind": "hat",
+   "how": "level",
+   "level": 12,
+   "described": false
+  },
+  {
+   "id": "hat-13",
+   "slug": "mariners-cap",
+   "name": "Mariner's Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 13,
+   "described": false
+  },
+  {
+   "id": "hat-14",
+   "slug": "fedora",
+   "name": "Fedora",
+   "kind": "hat",
+   "how": "level",
+   "level": 14,
+   "described": false
+  },
+  {
+   "id": "hat-16",
+   "slug": "mortarboard",
+   "name": "Mortarboard",
+   "kind": "hat",
+   "how": "level",
+   "level": 16,
+   "described": false
+  },
+  {
+   "id": "hat-17",
+   "slug": "quartermaster-helmet",
+   "name": "Quartermaster Helmet",
+   "kind": "hat",
+   "how": "level",
+   "level": 17,
+   "described": false
+  },
+  {
+   "id": "hat-18",
+   "slug": "frog-bucket-hat",
+   "name": "Frog Bucket Hat",
+   "kind": "hat",
+   "how": "level",
+   "level": 18,
+   "described": false
+  },
+  {
+   "id": "hat-19",
+   "slug": "diving-mask",
+   "name": "Diving Mask",
+   "kind": "hat",
+   "how": "level",
+   "level": 19,
+   "described": false
+  },
+  {
+   "id": "hat-20",
+   "slug": "shower-cap",
+   "name": "Shower Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 20,
+   "described": false
+  },
+  {
+   "id": "hat-21",
+   "slug": "cowboy-hat",
+   "name": "Cowboy Hat",
+   "kind": "hat",
+   "how": "level",
+   "level": 20,
+   "described": false
+  },
+  {
+   "id": "hat-22",
+   "slug": "admiral-cap",
+   "name": "Admiral Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 20,
+   "described": false
+  },
+  {
+   "id": "hat-23",
+   "slug": "white-officer-cap",
+   "name": "White Officer Cap",
+   "kind": "hat",
+   "how": "dlc",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "hat-24",
+   "slug": "safari-hat-and-aviators",
+   "name": "Safari Hat and Aviators",
+   "kind": "hat",
+   "how": "dlc",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "hat-25",
+   "slug": "playtester-cap",
+   "name": "Playtester Cap",
+   "kind": "hat",
+   "how": "playtest",
+   "level": null,
+   "described": true
+  },
+  {
+   "id": "hat-27",
+   "slug": "navy-sailor-cap",
+   "name": "Navy Sailor Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 6,
+   "described": true
+  },
+  {
+   "id": "hat-28",
+   "slug": "fur-cap",
+   "name": "Fur Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 12,
+   "described": true
+  },
+  {
+   "id": "hat-29",
+   "slug": "decorated-officer-cap",
+   "name": "Decorated Officer Cap",
+   "kind": "hat",
+   "how": "level",
+   "level": 18,
+   "described": true
+  },
+  {
+   "id": "hat-30",
+   "slug": "tricorn",
+   "name": "Tricorn",
+   "kind": "hat",
+   "how": "level",
+   "level": 20,
+   "described": true
+  }
+ ]
+}

@@ -1,16 +1,14 @@
 ---
 layout: default
 title: Ports
-description: The ten open world ports in S.O.N.A.R., with sectors, distances and sailing times.
+seo_title: "All 10 ports: map and sailing times"
+description: The ten open world ports in S.O.N.A.R., with sectors and sailing times.
 ---
 {% assign ports = site.data.ports.data | sort: "name" %}
 <h1>Ports</h1>
 {% include map.html id="open-world" on="port" label="the open world ports" %}
-<div class="portlist">{% for p in ports %}
-<section id="{{ p.slug }}"><h2>{{ p.name }}</h2>
-<p>Sector {{ p.sector }}. <button type="button" class="link" data-port="{{ p.slug }}">Show on map</button></p>
-<table class="data"><thead><tr><th>Closest ports</th><th class="n">Distance</th><th class="n">Sailing time</th></tr></thead><tbody>{% for r in p.routes limit: 3 %}<tr><td><a href="#{{ r.slug }}">{{ r.name }}</a></td><td class="n">{{ r.dist }}</td><td class="n">{{ r.min | round }} min</td></tr>{% endfor %}</tbody></table></section>{% endfor %}
-</div>
+<h2>All ports</h2>
+<div class="scroll"><table class="data sortable"><thead><tr><th>Port</th><th>Sector</th><th>Closest port</th><th class="n">Sailing time</th></tr></thead><tbody>{% for p in ports %}{% assign r = p.routes[0] %}<tr id="{{ p.slug }}"><td><a href="{{ '/ports/' | append: p.slug | append: '/' | relative_url }}">{{ p.name }}</a></td><td>{{ p.sector }}</td><td><a href="{{ '/ports/' | append: r.slug | append: '/' | relative_url }}">{{ r.name }}</a></td><td class="n" data-v="{{ r.min }}">{{ r.min | round }} min</td></tr>{% endfor %}</tbody></table></div>
 <h2>Sailing time between all ports</h2>
 <p>Minutes at normal top speed in a straight line, ignoring islands.</p>
-<div class="scroll"><table class="data matrix"><thead><tr><th>From</th>{% for q in ports %}<th class="n">{{ q.name | remove: "Port " }}</th>{% endfor %}</tr></thead><tbody>{% for p in ports %}<tr><td><a href="#{{ p.slug }}">{{ p.name | remove: "Port " }}</a></td>{% for q in ports %}<td class="n">{% assign r = p.routes | where: "slug", q.slug | first %}{% if r %}{{ r.min | round }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+<div class="scroll"><table class="data matrix"><thead><tr><th>From</th>{% for q in ports %}<th class="n">{{ q.name | remove: "Port " }}</th>{% endfor %}</tr></thead><tbody>{% for p in ports %}<tr><td><a href="{{ '/ports/' | append: p.slug | append: '/' | relative_url }}">{{ p.name | remove: "Port " }}</a></td>{% for q in ports %}<td class="n">{% assign r = p.routes | where: "slug", q.slug | first %}{% if r %}{{ r.min | round }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>

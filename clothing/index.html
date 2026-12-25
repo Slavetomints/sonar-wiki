@@ -1,0 +1,14 @@
+---
+layout: default
+title: Clothing
+seo_title: "All outfits and hats: unlock levels"
+description: Every outfit and hat in S.O.N.A.R. and the level that unlocks it.
+---
+<h1>Clothing</h1>
+<h2 id="outfits">Outfits</h2>
+{% assign list = site.data.clothing.data | where: "kind", "outfit" %}{% include clothestiles.html list=list levels=true %}
+<h2 id="hats">Hats</h2>
+{% assign list = site.data.clothing.data | where: "kind", "hat" %}{% include clothestiles.html list=list levels=true %}
+<p class="dim">The game does not name its clothes. Names come from the file names, or from appearance where the files have none. Outfits have a male and a female version, and the pictures show the male one.</p>
+<h2 id="levels">Unlocks by level</h2>
+<div class="scroll"><table class="data"><thead><tr><th class="n">Level</th><th>Outfits</th><th>Hats</th><th>Food in the loadout</th></tr></thead><tbody>{% for lv in (1..20) %}<tr><td class="n">{{ lv }}</td>{% assign kinds = "outfit,hat" | split: "," %}{% for k in kinds %}<td>{% assign got = site.data.clothing.data | where: "kind", k | where: "level", lv %}{% for c in got %}<a href="{{ '/clothing/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td>{% endfor %}<td>{% assign f = site.data.food.data | where: "unlock_level", lv | first %}{% assign i = site.data.items.data | where: "id", f.id | first %}<a href="{{ '/items/' | append: i.slug | append: '/' | relative_url }}">{{ i.name }}</a></td></tr>{% endfor %}</tbody></table></div>

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign u = site.data.upgrades.data | where: "id", page.data_id | first %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    <p class="quote">{{ u.description }}</p>
+    {{ content }}
+    {% include see.html %}
+  </div>
+  <aside class="sheet" aria-label="Stats">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
+    <img fetchpriority="high" class="sheet-art dark" src="{{ '/assets/img/upgrades/' | append: u.id | append: '.webp' | relative_url }}" alt="" width="200" height="200">
+    <dl><div><dt>S-6 Blackfin</dt><dd>{% if u.sub0 %}Yes{% else %}No{% endif %}</dd></div><div><dt>S-2 Triton</dt><dd>{% if u.sub1 %}Yes{% else %}No{% endif %}</dd></div><div><dt>Game mode</dt><dd>Open World</dd></div></dl>
+    <div class="sheet-foot"><span class="tab">Shop price</span>{% include coin.html n=u.price %}</div>
+  </aside>
+</article>
+<h2>Upgrades</h2>
+<ul class="tiles">{% assign ups = site.upgrades | sort: "order" %}{% for p in ups %}<li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}><span><img src="{{ '/assets/img/upgrades/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="84" height="84" loading="lazy"></span>{{ p.title }}</a></li>{% endfor %}</ul>

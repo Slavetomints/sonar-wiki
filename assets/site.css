@@ -234,3 +234,18 @@ main{padding-block:2.75rem 4rem}
 .pin::after{content:"";position:absolute;inset:-.4rem;border-radius:50%}
 .zoombox div{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}
 @media print{.bar nav,.search,.layers,.zoom{display:none}body,h1,h2,h3,.data th,.data td,.dim,.quote{color:#000}}
+
+.crumb{margin:0 0 .4rem;font-size:.92rem;color:var(--mute)}
+.tiles{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.7rem}
+.tiles li{scroll-margin-top:5rem}.tiles a{display:flex;flex-direction:column;align-items:center;gap:.4rem;height:100%;padding:.8rem .5rem;text-align:center;line-height:1.3;color:#fff;text-decoration:none;background:linear-gradient(#0c5688,#123f66);border-top:2px solid #1b86a8}
+.tiles a:hover{background:#0f649c}.tiles a[aria-current],.tiles li:target a{outline:3px solid var(--ochre);outline-offset:-3px}
+.tiles span{display:grid;place-items:center;width:5.25rem;height:5.25rem}.tiles img{max-width:100%;max-height:5.25rem;width:auto;height:auto;object-fit:contain}.tiles small{color:var(--mute)}.tiles a:hover small{color:#fff}
+.see{padding-left:1.2rem}.solo{border:0;padding-top:0}.solo h1{display:flex;align-items:center;gap:1rem}
+.sheet-art.wide{width:100%;height:auto}.sheet-art.dark{background:linear-gradient(#0c5688,#123f66);padding:1.2rem}
+.sheet .coin{white-space:nowrap}
+.fix{margin:3.5rem 0 0;display:flex;flex-wrap:wrap;gap:.8rem}.fix a{padding:.45rem 1rem;border:2px solid #6c728e;border-radius:4px;background:var(--ink);color:#fff;text-decoration:none}.fix a:hover{border-color:var(--ochre)}
+@media(max-width:52rem){.tiles{grid-template-columns:repeat(auto-fill,minmax(6.8rem,1fr))}}
+.solo .prose h2{margin:2rem 0 .4rem;font-size:1.35rem}
+.also{list-style:none;margin:.8rem 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}.also a{display:block;padding:.35rem .9rem;background:#0d4a78;border-radius:4px;color:#fff;text-decoration:none}.also a:hover{background:#0f649c}
+.crumb{margin-bottom:1rem}.fix{align-items:center}.fix p{margin:0;font-size:.92rem;color:var(--mute)}
+.sitelist{columns:3 14rem;column-gap:2rem;list-style:none;padding:0}.sitelist li{padding:.15rem 0;break-inside:avoid}

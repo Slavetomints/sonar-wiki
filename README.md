@@ -18,7 +18,9 @@ Then open http://localhost:4000. Pushing to `main` deploys the site to GitHub Pa
 ## Where things are
 
 - `_data`: stats taken from the game files. Most of it is generated, so report mistakes instead of editing the numbers by hand.
-- `_missions`, `_units`, `_weapons`, `_submarines`: one page each. Mission walkthroughs live here.
+- `_items`, `_clothing`, `_upgrades`, `_stations`, `_ports`, `_modes`, `_missions`, `_units`, `_weapons`, `_submarines`: one page each. Mission walkthroughs live here.
+- `_plugins/seo.rb`: search titles, descriptions, breadcrumbs and structured data.
+- The `.txt` file with a random name: public IndexNow key, used by the deploy workflow to tell search engines about changes.
 - `assets/maps`: map images and marker positions.
 
-To report a mistake, open an issue with the page and what you see in game.
+Every page has a link to report a mistake and one to edit it. Editing on GitHub makes a fork and offers to open a pull request.

@@ -2,7 +2,6 @@
 sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% for p in site.html_pages %}{% unless p.sitemap == false %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
-{% endunless %}{% endfor %}{% for c in site.collections %}{% for p in c.docs %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
-{% endfor %}{% endfor %}</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{% assign docs = site.html_pages | concat: site.documents %}{% for p in docs %}{% unless p.sitemap == false %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc>{% if p.changed %}<lastmod>{{ p.changed }}</lastmod>{% endif %}{% if p.seo_image_own %}<image:image><image:loc>{{ p.seo_image | absolute_url | xml_escape }}</image:loc></image:image>{% endif %}</url>
+{% endunless %}{% endfor %}</urlset>

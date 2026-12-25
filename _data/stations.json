@@ -270,7 +270,7 @@
   },
   {
    "id": "lights",
-   "icon": "",
+   "icon": "lights",
    "name": "Lights",
    "where": "Control Room, Triton only",
    "job": "Changes the colour of the lights.",

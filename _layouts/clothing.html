@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign t = site.data.clothing.data | where: "id", page.data_id | first %}{% if t.kind == "hat" %}{% assign noun = "hat" %}{% else %}{% assign noun = "outfit" %}{% endif %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    <p>{% case t.how %}{% when "level" %}{% if t.level == 1 %}Available from the start.{% else %}Unlocked at level {{ t.level }}.{% endif %}{% when "dlc" %}Comes with the <a href="{{ site.dlc_url }}">Super Fan Supporter Pack</a>, a paid DLC on Steam.{% when "playtest" %}Given to players who took part in the demo or playtest.{% else %}The picture and model are in the game files, but the wardrobe hides it in this build.{% endcase %}</p>
+    {{ content }}
+    {% if t.described %}<p class="dim">Unofficial name, based on appearance.</p>{% endif %}
+    {% if t.how == "level" and t.level > 1 %}{% assign same = site.data.clothing.data | where: "how", "level" | where: "level", t.level | where_exp: "x", "x.id != t.id" %}{% assign meal = site.data.food.data | where: "unlock_level", t.level | first %}{% assign mi = site.data.items.data | where: "id", meal.id | first %}
+    <h2>Also unlocked at level {{ t.level }}</h2><ul class="see">{% for s in same %}<li><a href="{{ '/clothing/' | append: s.slug | append: '/' | relative_url }}">{{ s.name }}</a></li>{% endfor %}{% if mi %}<li><a href="{{ '/items/' | append: mi.slug | append: '/' | relative_url }}">{{ mi.name }}</a> in the loadout</li>{% endif %}</ul>{% endif %}
+  </div>
+  <aside class="sheet" aria-label="Details">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
+    <img fetchpriority="high" class="sheet-art" src="{{ '/assets/img/clothing/' | append: t.id | append: '.webp' | relative_url }}" alt="{{ page.title | escape }}" width="200" height="200">
+    <dl><div><dt>Type</dt><dd>{{ noun | capitalize }}</dd></div></dl>
+    <div class="sheet-foot"><span class="tab">{% if t.how == "level" %}Unlock level{% else %}Source{% endif %}</span><strong>{% case t.how %}{% when "level" %}{{ t.level }}{% when "dlc" %}Supporter Pack{% when "playtest" %}Playtest{% else %}Not available{% endcase %}</strong></div>
+  </aside>
+</article>
+<h2>{{ noun | capitalize }}s</h2>
+{% assign list = site.data.clothing.data | where: "kind", t.kind %}{% include clothestiles.html list=list %}

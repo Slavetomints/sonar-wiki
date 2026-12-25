@@ -4,15 +4,29 @@ url: https://notactuallyready.wiki
 goatcounter: https://sonar-wiki.goatcounter.com/count
 game_build: "27466263"
 studio_url: https://abylightstudios.com/game/sonar/
+dlc_url: https://store.steampowered.com/app/5307050/
+repo_url: https://github.com/Slavetomints/sonar-wiki
 steam_url: https://store.steampowered.com/app/4096830/
 collections:
   weapons: { output: true, permalink: "/weapons/:name/" }
   units: { output: true, permalink: "/units/:name/" }
   missions: { output: true, permalink: "/missions/:name/" }
   submarines: { output: true, permalink: "/submarines/:name/" }
+  items: { output: true, permalink: "/items/:name/" }
+  clothing: { output: true, permalink: "/clothing/:name/" }
+  upgrades: { output: true, permalink: "/upgrades/:name/" }
+  stations: { output: true, permalink: "/stations/:name/" }
+  ports: { output: true, permalink: "/ports/:name/" }
+  modes: { output: true, permalink: "/modes/:name/" }
 defaults:
   - { scope: { type: missions }, values: { layout: mission } }
   - { scope: { type: submarines }, values: { layout: submarine } }
   - { scope: { type: weapons }, values: { layout: weapon } }
   - { scope: { type: units }, values: { layout: unit } }
+  - { scope: { type: items }, values: { layout: item } }
+  - { scope: { type: clothing }, values: { layout: clothing } }
+  - { scope: { type: upgrades }, values: { layout: upgrade } }
+  - { scope: { type: stations }, values: { layout: station } }
+  - { scope: { type: ports }, values: { layout: port } }
+  - { scope: { type: modes }, values: { layout: mode } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

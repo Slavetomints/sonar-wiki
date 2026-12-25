@@ -1,34 +1,34 @@
-{%- assign page_title = page.title | append: " | " | append: site.title -%}
-{%- if page.url == "/" %}{% assign page_title = site.title %}{% endif -%}
-{%- assign page_desc = page.description -%}
-{%- unless page_desc -%}
-  {%- assign rec = site.data[page.collection].data | where: "id", page.data_id | first -%}
-  {%- assign page_desc = rec.description -%}
-{%- endunless -%}
-{%- if page.collection == "units" and page_desc == nil %}{% assign page_desc = page.title | append: " in S.O.N.A.R.: health, speed, detection radius and hits to sink." %}{% endif -%}
-{%- assign page_desc = page_desc | default: site.description | strip_newlines | truncate: 160 -%}
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>{{ page_title | escape }}</title>
-<meta name="description" content="{{ page_desc | escape }}">
+<title>{{ page.seo_title | escape }}</title>
+<meta name="description" content="{{ page.seo_description | escape }}">
+{% if page.sitemap == false %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+<meta name="theme-color" content="#212434">
 <link rel="preload" href="{{ '/assets/fonts/encode-sans-expanded-800.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
-<link rel="icon" href="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+<link rel="icon" href="{{ '/assets/img/icon-192.png' | relative_url }}" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{ '/assets/img/icon-180.png' | relative_url }}">
 <script src="{{ '/assets/site.js' | relative_url }}" data-base="{{ '/' | relative_url }}" data-index="{{ '/search.json' | relative_url }}" defer></script>
 {% if content contains "seamap" %}<script src="{{ "/assets/map.js" | relative_url }}" defer></script>{% endif %}
 {% if content contains "data-plan" %}<script src="{{ "/assets/plan.js" | relative_url }}" defer></script>{% endif %}
-<link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title | escape }}">
-<meta property="og:title" content="{{ page_title | escape }}">
-<meta property="og:description" content="{{ page_desc | escape }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ page.seo_title | escape }}">
+<meta property="og:description" content="{{ page.seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:image" content="{{ '/assets/img/press/key-art.webp' | absolute_url }}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{{ page.seo_image | absolute_url }}">
+<meta property="og:image:alt" content="{{ page.title | escape }}">
+{% unless page.seo_image_own %}<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{% endunless %}<meta name="twitter:card" content="{% if page.seo_image_own %}summary{% else %}summary_large_image{% endif %}">
+<script type="application/ld+json">{{ page.json_ld }}</script>
 {% if jekyll.environment == "production" and site.goatcounter %}<script data-goatcounter="{{ site.goatcounter }}" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </head>
 <body>
@@ -37,10 +37,10 @@
   <div class="wrap bar-in">
     <a class="brand" href="{{ '/' | relative_url }}"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="30" height="30"></span>S.O.N.A.R. Wiki</a>
     <nav aria-label="Main">
-      {% assign menus = "World=Map:/map/,Ports:/ports/,Lore:/lore/;Play=Game modes:/modes/,Missions:/missions/,Tutorial:/tutorial/;Submarine=Submarines:/submarines/,Stations:/stations/,Upgrades:/upgrades/,Food:/food/;Combat=Weapons:/weapons/,Units:/units/" | split: ";" %}
-      {% for g in menus %}{% assign q = g | split: "=" %}{% assign items = q[1] | split: "," %}{% assign here = false %}{% for n in items %}{% assign p = n | split: ":" %}{% if page.url contains p[1] %}{% assign here = true %}{% endif %}{% endfor %}<details class="menu"><summary{% if here %} class="here"{% endif %}>{{ q[0] }}</summary><div>{% for n in items %}{% assign p = n | split: ":" %}<a href="{{ p[1] | relative_url }}"{% if page.url contains p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</div></details>{% endfor %}
+      {% assign menus = "World=Map:/map/,Ports:/ports/,Lore:/lore/;Play=Game modes:/modes/,Missions:/missions/,Tutorial:/tutorial/;Submarine=Submarines:/submarines/,Stations:/stations/,Upgrades:/upgrades/;Items=All items:/items/,Food:/food/,Treasure:/treasure/,Clothing:/clothing/;Combat=Weapons:/weapons/,Units:/units/" | split: ";" %}
+      {% for g in menus %}{% assign q = g | split: "=" %}{% assign items = q[1] | split: "," %}{% assign here = false %}{% for n in items %}{% assign p = n | split: ":" %}{% assign n_len = p[1] | size %}{% assign n_at = page.url | slice: 0, n_len %}{% if n_at == p[1] %}{% assign here = true %}{% endif %}{% endfor %}<details class="menu"><summary{% if here %} class="here"{% endif %}>{{ q[0] }}</summary><div>{% for n in items %}{% assign p = n | split: ":" %}{% assign n_len = p[1] | size %}{% assign n_at = page.url | slice: 0, n_len %}<a href="{{ p[1] | relative_url }}"{% if n_at == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</div></details>{% endfor %}
       {% assign nav = "Gallery:/gallery/,About:/about/" | split: "," %}
-      {% for n in nav %}{% assign p = n | split: ":" %}<a href="{{ p[1] | relative_url }}"{% if page.url contains p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}
+      {% for n in nav %}{% assign p = n | split: ":" %}{% assign n_len = p[1] | size %}{% assign n_at = page.url | slice: 0, n_len %}<a href="{{ p[1] | relative_url }}"{% if n_at == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}
     </nav>
     <div class="search">
       <input type="search" id="q" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
@@ -48,11 +48,14 @@
     </div>
   </div>
 </header>
-<main id="content" class="wrap">{{ content }}</main>
+<main id="content" class="wrap">
+{% if page.crumbs.size > 1 %}<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a>{% for c in page.crumbs %} / {% if forloop.last %}<span aria-current="page">{{ c[0] }}</span>{% else %}<a href="{{ c[1] | relative_url }}">{{ c[0] }}</a>{% endif %}{% endfor %}</nav>{% endif %}
+{{ content }}
+<div class="fix"><a href="{{ site.repo_url }}/issues/new?template=mistake.yml&amp;title={{ page.title | append: ': ' | url_encode }}&amp;page={{ page.url | absolute_url | url_encode }}">Report a mistake</a> <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Edit this page's text</a><p>Stats come from the game files, so report a wrong number instead of editing it.</p></div></main>
 <footer class="foot">
   <div class="wrap">
     <p><strong>This is an unofficial fan wiki.</strong> It is not affiliated with, endorsed by or run by Abylight Barcelona or Abylight Studios. S.O.N.A.R., its name and its artwork belong to them.</p>
-    <p><a href="{{ site.studio_url }}">Abylight's official S.O.N.A.R. page</a> <a href="{{ site.steam_url }}">S.O.N.A.R. on Steam</a> <a href="{{ '/about/' | relative_url }}">Sources</a></p>
+    <p><a href="{{ site.studio_url }}">Abylight's official S.O.N.A.R. page</a> <a href="{{ site.steam_url }}">S.O.N.A.R. on Steam</a> <a href="{{ '/about/' | relative_url }}">Sources</a> <a href="{{ '/privacy/' | relative_url }}">Privacy</a> <a href="{{ '/sitemap/' | relative_url }}">Site map</a></p>
     <p class="dim">Stats are from game build {{ site.game_build }}.</p>
   </div>
 </footer>

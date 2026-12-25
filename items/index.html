@@ -1,0 +1,14 @@
+---
+layout: default
+title: Items
+seo_title: "All items: food, tools, supplies and treasure"
+description: "Every item in S.O.N.A.R.: food, supplies, tools, treasure, weapons and recreation."
+---
+<h1>Items</h1>
+{% assign groups = "Food:food,Supplies:supply,Tools:tool,Treasure:treasure,Recreation:toy" | split: "," %}
+{% for g in groups %}{% assign q = g | split: ":" %}{% assign list = site.data.items.data | where: "kind", q[1] %}
+<h2 id="{{ q[0] | downcase }}">{{ q[0] }}</h2>
+{% include itemtiles.html list=list %}{% endfor %}
+<h2 id="weapons">Weapons</h2>
+<ul class="tiles">{% assign ws = site.weapons | sort: "order" %}{% for p in ws %}<li><a href="{{ p.url | relative_url }}"><span><img src="{{ '/assets/img/weapons/' | append: p.data_id | append: '.webp' | relative_url }}" alt="" width="84" height="84" loading="lazy"></span>{{ p.title }}</a></li>{% endfor %}</ul>
+<p><a href="{{ '/clothing/' | relative_url }}">Clothing</a> and <a href="{{ '/upgrades/' | relative_url }}">upgrades</a> have their own lists.</p>

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign p = site.data.ports.data | where: "slug", page.data_id | first %}{% assign s = site.data.sectors.data | where: "id", p.sector | first %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+    <h2>Sailing times</h2>
+    <p>At normal top speed in a straight line, ignoring islands.</p>
+    <table class="data"><thead><tr><th>To</th><th class="n">Distance</th><th class="n">Sailing time</th></tr></thead><tbody>{% for r in p.routes %}<tr><td><a href="{{ '/ports/' | append: r.slug | append: '/' | relative_url }}">{{ r.name }}</a></td><td class="n">{{ r.dist }}</td><td class="n">{{ r.min | round }} min</td></tr>{% endfor %}</tbody></table>
+  </div>
+  <aside class="sheet" aria-label="Sector">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>Sector {{ p.sector }}</div>
+    <dl><div><dt>Warships</dt><dd>{{ s.warships }}</dd></div><div><dt>Krakens</dt><dd>{{ s.krakens }}</dd></div><div><dt>Underwater bases</dt><dd>{{ s.bases }}</dd></div><div><dt>Mines</dt><dd>{{ s.mines }}</dd></div><div><dt>Chests and minerals</dt><dd>{{ s.chests }}</dd></div><div><dt>Bounty</dt><dd>{% include coin.html n=s.bounty %}</dd></div></dl>
+    <div class="sheet-foot"><span class="tab">Treasure in this sector</span>{% include coin.html n=s.chest_value %}</div>
+  </aside>
+</article>
+<h2>Map</h2>
+{% include map.html id="open-world" on="port" focus=p.slug label="the open world" %}

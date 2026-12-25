@@ -46,6 +46,8 @@ async function seamap(root) {
     return;
   }
 
+  if (root.dataset.only) data.m = data.m.filter(m => m.l !== 'chest' || m.n === root.dataset.only);
+
   // World coordinates to a 0..1 position on the map image. Marker z runs north, screen y runs south.
   const width = data.half * 2;
   const mapX = worldX => (worldX - data.cx + data.half) / width;
@@ -132,8 +134,9 @@ async function seamap(root) {
     if (SCENERY.includes(marker.l) && marker.g !== undefined) {
       readout.prepend(el('img', { src: `${BASE}assets/img/landmarks/${marker.g}.webp`, alt: '', className: 'thumb' }));
     }
-    const page = marker.u ? `units/${marker.u}/` : marker.w ? `weapons/${marker.w}/` : marker.p ? `ports/#${marker.p}` : '';
-    if (page) readout.append(el('a', { href: BASE + page, textContent: 'Open page' }));
+    const page = marker.u ? `units/${marker.u}/` : marker.w ? `weapons/${marker.w}/` : marker.p ? `ports/${marker.p}/`
+      : marker.l === 'chest' ? `items/${marker.n.toLowerCase().replaceAll(' ', '-')}/` : '';
+    if (page && !location.pathname.endsWith(page)) readout.append(el('a', { href: BASE + page, textContent: 'Open page' }));
   };
 
   // --- markers and layer buttons
@@ -241,6 +244,12 @@ async function seamap(root) {
     select(port, port.pin);
     scrollToMap();
   }));
+  if (root.dataset.focus) {
+    const port = data.m.find(m => m.p === root.dataset.focus);
+    size = Math.min(view.clientWidth, view.clientHeight); // the resize observer has not run yet
+    centreOn(mapX(port.x), mapY(port.z), 4);
+    select(port, port.pin);
+  }
   if (data.route) {
     const path = svg('polyline', { class: 'route plan-route', points: linePoints(data.route) });
     document.querySelectorAll('[data-route]').forEach(b => b.addEventListener('click', () => {
