@@ -1,0 +1,39 @@
+# Other names people search for, and sections worth finding on their own.
+pages:
+  /submarines/: [subs, sub, boats, ships you can play]
+  /submarines/blackfin/: [sub, S6, big sub]
+  /submarines/triton/: [sub, S2, small sub, solo sub]
+  /weapons/: [torpedoes, torps, mines, ammo]
+  /weapons/mk-3-torpedo/: [torp, mk3]
+  /units/: [enemies, enemy ships, warships, creatures]
+  /units/hostile-kraken/: [squid, monster]
+  /units/enemy-aircraft-carrier/: [CV, carrier]
+  /units/enemy-submarine/: [enemy sub]
+  /map/: [world map, open world map, treasure map]
+  /modes/deathmatch/: [PvP, versus, duel]
+  /modes/missions/: [co-op, campaign, saboteur, traitor]
+  /modes/open-world/: [sandbox, free roam]
+  /levels/: [XP, experience, rank, unlocks, grades]
+  /values/: [stats, numbers, config]
+  /stations/heat-and-noise/: [detection radius, stealth, temperature, sound]
+  /stations/helm/: [steering, wheel]
+  /stations/dive-control/: [depth, ballast]
+  /stations/flooding/: [water, pump]
+  /stations/fire/: [burning]
+  /stations/snorkel-and-co2-filters/: [air, oxygen, CO2]
+  /stations/periscope/: [scope, tagging]
+  /items/medkit/: [first aid, heal]
+  /items/fuel-can/: [petrol, gas, diesel, jerrycan]
+  /items/golden-throne/: [gold toilet]
+  /items/blowtorch/: [welder]
+  /clothing/: [outfits, hats, skins, cosmetics, wardrobe]
+  /food/: [meals, eating, hunger, cooking]
+  /gallery/: [posters, pictures, art]
+  /achievements/: [trophies, steam achievements]
+  /upgrades/: [shop, improvements]
+sections:
+  - { name: Mission grades, url: "/levels/#grades" }
+  - { name: Mission XP, url: "/levels/#mission-xp" }
+  - { name: Crew manual, url: "/gallery/#manual" }
+  - { name: Crew titles, url: "/lore/#titles" }
+  - { name: General Dragan, url: /lore/ }
