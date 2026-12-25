@@ -21,4 +21,4 @@ Then open http://localhost:4000. Pushing to `main` deploys the site to GitHub Pa
 - `_missions`, `_units`, `_weapons`, `_submarines`: one page each. Mission walkthroughs live here.
 - `assets/maps`: map images and marker positions.
 
-Found something wrong? Open an issue with the page and what you see in game.
+To report a mistake, open an issue with the page and what you see in game.

@@ -14,7 +14,7 @@ layout: default
     <table class="data"><thead><tr><th>Item</th><th class="n">Slots</th></tr></thead><tbody>{% for x in s.slots %}<tr><td>{{ x[0] }}</td><td class="n">{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
     {% if s.note %}<p>{{ s.note }}</p>{% endif %}
     <h2>Starting supplies</h2>
-    <p>What a new Open World save starts with, plus a little food. In Missions, supplies depend on the crew's loadout.</p>
+    <p>A new Open World save starts with these and a little food. In Missions, supplies depend on the crew's loadout.</p>
     <table class="data"><thead><tr><th>Item</th><th class="n">Amount</th></tr></thead><tbody>{% for x in s.start %}<tr><td>{{ x[0] }}</td><td class="n">{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
   </div>
   <aside class="sheet" aria-label="Stats">
