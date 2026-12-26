@@ -24,7 +24,6 @@ layout: default
       <div><dt>Torpedo tubes</dt><dd>{{ s.torpedo_tubes }}</dd></div>
       <div><dt>Engines</dt><dd>{{ s.engines }}</dd></div>
       <div><dt>Rooms</dt><dd>{{ s.rooms }}</dd></div>
-      <div><dt>Health</dt><dd>{{ u.base_health }}</dd></div>
       <div><dt>Top speed</dt><dd>{{ u.max_forward_speed }}</dd></div>
       <div><dt>Turn rate</dt><dd>{{ u.max_turn_rate }}</dd></div>
     </dl>
@@ -37,3 +36,4 @@ layout: default
 <p>{{ s.open_world }}</p>
 {% assign pl = site.data.plans.data | where: "id", page.data_id | first %}
 <div class="scroll"><table class="data"><thead><tr><th>Room</th><th>Deck</th><th>Contents</th></tr></thead><tbody>{% for d in pl.decks %}{% for r in d.rooms %}<tr><td>{{ r.name }}</td><td>{{ d.name | remove: " deck" | replace: "Only", "Single" }}</td><td>{% if r.name contains 'Torpedo Room' %}4 torpedo tubes, {{ r.has | downcase }}{% else %}{{ r.has }}{% endif %}</td></tr>{% endfor %}{% endfor %}</tbody></table></div>
+{% include guide-row.html %}

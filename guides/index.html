@@ -1,7 +1,13 @@
 ---
 layout: default
 title: Guides
-description: "Short S.O.N.A.R. guides built on the game's own numbers: first voyage, stealth, money, damage control, grades and solo play."
+seo_title: "Guides: sonar, torpedoes, Open World, crew"
+description: "S.O.N.A.R. guides built on the game's own numbers: sonar and periscope identification, torpedoes, stealth, Open World money, upgrades and crew roles."
 ---
 <h1>Guides</h1>
-<ul class="found">{% assign gs = site.guides | sort: "order" %}{% for g in gs %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a><p>{{ g.description }}</p></li>{% endfor %}</ul>
+{% assign groups = "Start here,Stations,Combat,Open World,Crew,Completion" | split: "," %}{% assign gs = site.guides | sort: "order" %}
+{% for name in groups %}{% assign list = gs | where: "group", name %}{% if list.size > 0 %}<h2>{{ name }}</h2>
+<div class="ways guides">{% for g in list %}
+  <a href="{{ g.url | relative_url }}"><img{% if g.photo contains "plans/" %} class="whole"{% endif %} src="{{ '/assets/img/' | append: g.photo | append: '.webp' | relative_url }}" alt="" width="640" height="360"{% unless name == "Start here" %} loading="lazy"{% endunless %}><h3>{{ g.title }}</h3><p>{{ g.card }}</p></a>{% endfor %}
+</div>
+{% endif %}{% endfor %}

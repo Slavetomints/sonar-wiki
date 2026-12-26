@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
-<div class="prose guide"><h1>{{ page.title }}</h1>
-{{ content }}
+<article class="guide">
+<h1>{{ page.title }}</h1>
+<div class="side">{% if page.photo %}<img{% if page.photo contains "plans/" %} class="whole"{% endif %} src="{{ '/assets/img/' | append: page.photo | append: '.webp' | relative_url }}" alt="{{ page.alt | escape }}" width="1400" height="788" fetchpriority="high">{% endif %}<!--toc--></div>
+<div class="prose">{{ content }}
 {% include see.html %}</div>
+</article>

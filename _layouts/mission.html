@@ -46,3 +46,4 @@ layout: default
 {% for u in m.units %}<tr><td>{% if u.unit %}<a href="{{ '/units/' | append: u.unit | append: '/' | relative_url }}">{{ u.name }}</a>{% else %}{{ u.name }}{% endif %}</td><td class="n">{{ u.n }}</td><td class="n">{{ u.health }}</td>{% if respawning.size > 0 %}<td class="n">{{ u.respawns }}</td>{% endif %}</tr>{% endfor %}
 {% for u in m.mines %}<tr><td><a href="{{ '/weapons/' | append: u.slug | append: '/' | relative_url }}">{{ u.name }}</a></td><td class="n">{{ u.n }}</td><td class="n"></td>{% if respawning.size > 0 %}<td class="n"></td>{% endif %}</tr>{% endfor %}
 </tbody></table></div>
+{% include guide-row.html %}

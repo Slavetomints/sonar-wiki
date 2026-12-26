@@ -170,7 +170,7 @@ module WikiPages
       next tag if depth.positive?
 
       attrs, inner = $3, $4
-      text = inner.gsub(/<[^>]+>/, "").strip
+      text = inner.gsub(%r{<sup class="src">.*?</sup>}, "").gsub(/<[^>]+>/, "").strip
       id = attrs[/\bid="([^"]+)"/, 1]
       unless id
         slug = Jekyll::Utils.slugify(CGI.unescapeHTML(text))
@@ -180,13 +180,13 @@ module WikiPages
         seen << id
         attrs = %(#{attrs} id="#{id}")
       end
-      toc << [id, text]
+      toc << [id, text] unless text == "See also"
       %(<h2#{attrs}>#{inner}<a class="anchor" href="##{id}" aria-label="Link to #{text}">#</a></h2>)
     end
-    box = toc.size < TOC_FROM ? "" : %(<details class="toc" open><summary>Contents</summary><ul>#{toc.map { |id, text| %(<li><a href="##{id}">#{text}</a></li>) }.join}</ul></details>)
+    box = toc.size < (out.include?("<!--toc-->") ? 2 : TOC_FROM) ? "" : %(<details class="toc" open><summary>Contents</summary><ul>#{toc.map { |id, text| %(<li><a href="##{id}">#{text}</a></li>) }.join}</ul></details>)
     return out.sub("<!--toc-->", box) if out.include?("<!--toc-->")
 
-    out.sub(/<h2/) { "#{box}<h2" }
+    box.empty? ? out : out.sub(/<h2/) { "#{box}<h2" }
   end
 end
 

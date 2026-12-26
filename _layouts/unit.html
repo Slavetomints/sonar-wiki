@@ -14,6 +14,7 @@ layout: default
       <tbody>{% assign ws = site.weapons | sort: "order" %}{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}{% assign h = u.base_health | divided_by: w.damage | ceil %}{% assign c = h | times: w.price %}
       <tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td class="n">{{ w.damage }}</td><td class="n">{{ h }}</td><td class="n" data-v="{{ c }}">{% include coin.html n=c %}</td></tr>{% endfor %}</tbody>
     </table>{% endif %}
+  {% include guide-row.html %}
   </div>
   <aside class="sheet" aria-label="Stats">
     <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/' | append: u.id | append: '.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>

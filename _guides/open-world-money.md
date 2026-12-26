@@ -1,8 +1,19 @@
 ---
 title: Earning coins in Open World
-order: 3
+seo_title: "How to earn coins in Open World"
+group: Open World
+order: 30
 description: "What pays best in S.O.N.A.R. Open World: bounties per ship, treasure values, the richest sectors and what to buy first."
+card: "What pays best, where it is and what to buy first."
+photo: items/tile-treasure
+alt: "A corsair chest between two minerals"
 see: ["/map/", "/treasure/", "/upgrades/"]
+sources:
+  "Lead": [data, code]
+  "Bounties": [data, code, sums]
+  "Treasure": [data, map]
+  "Sectors": [map, data, sums]
+  "Useful first upgrades": [data]
 ---
 A new save has 10,000 coins. Coins come from sinking enemies and from selling treasure at a [port](/ports/).
 
@@ -13,9 +24,13 @@ A new save has 10,000 coins. Coins come from sinking enemies and from selling tr
 
 Torpedoes only. Mines can be cheaper, but the target has to reach them. Bounties drop to 85% once every upgrade is owned.
 
+Of the 174 warships, 42 can come back when you load the save again, with a 50% chance. They pay their bounty again. Treasure does not come back.
+
 ## Treasure
 
 Chests and barrels sell for 11,300. A [Kraken Egg](/items/kraken-egg/) is worth the most at 14,200, and most minerals are worth 4,600 to 7,300. The [recovery tube](/stations/recovery-tube/) picks them up.
+
+<figure class="shot"><img src="{{ '/assets/img/manual/3.webp' | relative_url }}" alt="Treasure recovery pages of the crew manual" width="1600" height="800" loading="lazy"></figure>
 
 ## Sectors
 

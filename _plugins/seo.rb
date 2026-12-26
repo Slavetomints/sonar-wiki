@@ -18,6 +18,7 @@ class Seo < Jekyll::Generator
 
   def generate(site)
     @site = site
+    @first = {}
     @dates = git_dates
     site.documents.each { |d| finish(d, *describe(d)) }
     site.pages.each { |p| finish(p, p.data["seo_title"], p.data["description"], p.data["image"]) if p.html? || p.ext == ".md" }
@@ -68,7 +69,7 @@ class Seo < Jekyll::Generator
     when "submarines"
       s = row("submarines", "id", id || doc.basename_without_ext)
       ["#{title}: deck plan, stats and storage", "#{title} in #{GAME}, for #{s['crew']} players. #{s['description']} Interactive deck plan with every station.", "/assets/img/plans/#{s['id']}-side.webp"]
-    else [title, doc.data["description"], nil]
+    else [doc.data["seo_title"] || title, doc.data["description"], doc.data["photo"] && "/assets/img/#{doc.data['photo']}.webp"]
     end
   end
 
@@ -110,6 +111,7 @@ class Seo < Jekyll::Generator
     page.data["crumbs"] = crumbs
     path = page.respond_to?(:relative_path) ? page.relative_path : page.path
     page.data["changed"] = @dates[path]
+    page.data["first_commit"] = @first[path]
     page.data["json_ld"] = JSON.generate("@context" => "https://schema.org", "@graph" => graph(page, base, name, crumbs, home)).gsub("</", '<\/')
   end
 
@@ -127,7 +129,7 @@ class Seo < Jekyll::Generator
     game = {
       "@type" => "VideoGame", "@id" => "#{base}/#game", "name" => "S.O.N.A.R. - Submarine Operators Not Actually Ready",
       "alternateName" => ["S.O.N.A.R.", "SONAR", "Submarine Operators Not Actually Ready"], "url" => @site.config["studio_url"],
-      "sameAs" => [@site.config["steam_url"]], "gamePlatform" => "PC", "applicationCategory" => "Game", "operatingSystem" => "Windows",
+      "sameAs" => [@site.config["steam_url"], @site.config["discord_url"]], "gamePlatform" => "PC", "applicationCategory" => "Game", "operatingSystem" => "Windows",
       "genre" => ["Co-op", "Submarine simulator"], "playMode" => %w[SinglePlayer CoOp MultiPlayer], "datePublished" => "2026-10-29",
       "author" => { "@type" => "Organization", "name" => "Abylight Barcelona" }, "publisher" => { "@type" => "Organization", "name" => "Abylight Studios" }
     }
@@ -146,9 +148,27 @@ class Seo < Jekyll::Generator
     unless home
       web["breadcrumb"] = { "@id" => "#{base}#{page.url}#crumbs" }
       list = [["Home", "/"], *crumbs].each_with_index.map { |(text, url), n| { "@type" => "ListItem", "position" => n + 1, "name" => text, "item" => "#{base}#{url}" } }
+      nodes << article(page, base, name) if page.respond_to?(:collection) && page.collection.label == "guides"
+      nodes << guide_list(base) if page.url == "/guides/"
       nodes << { "@type" => "BreadcrumbList", "@id" => "#{base}#{page.url}#crumbs", "itemListElement" => list }
     end
     nodes
+  end
+
+  def article(page, base, name)
+    url = "#{base}#{page.url}"
+    who = { "@type" => "Organization", "name" => @site.config["title"], "url" => "#{base}/" }
+    a = { "@type" => "Article", "@id" => "#{url}#article", "headline" => name, "description" => page.data["seo_description"], "image" => "#{base}#{page.data['seo_image']}",
+          "inLanguage" => "en", "articleSection" => page.data["group"], "author" => who, "publisher" => who, "mainEntityOfPage" => { "@id" => "#{url}#page" }, "about" => { "@id" => "#{base}/#game" } }
+    a["datePublished"] = page.data["first_commit"] if page.data["first_commit"]
+    a["dateModified"] = page.data["changed"] if page.data["changed"]
+    a
+  end
+
+  def guide_list(base)
+    docs = @site.collections["guides"].docs.sort_by { |d| d.data["order"] }
+    { "@type" => "ItemList", "@id" => "#{base}/guides/#list", "numberOfItems" => docs.size,
+      "itemListElement" => docs.each_with_index.map { |d, n| { "@type" => "ListItem", "position" => n + 1, "name" => d.data["title"], "url" => "#{base}#{d.url}" } } }
   end
 
   # Last commit that touched each file. Empty outside a git checkout.
@@ -157,7 +177,9 @@ class Seo < Jekyll::Generator
     now = nil
     IO.popen(["git", "-C", @site.source, "-c", "core.quotePath=false", "log", "--format=@%cI", "--name-only"], err: File::NULL, &:read).each_line(chomp: true) do |line|
       if line.start_with?("@") then now = line[1..]
-      elsif !line.empty? then dates[line] ||= now
+      elsif !line.empty?
+        dates[line] ||= now
+        @first[line] = now
       end
     end
     dates

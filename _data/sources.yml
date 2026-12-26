@@ -1,0 +1,44 @@
+kinds:
+  code: { text: "S.O.N.A.R. game code, build BUILD. Abylight Barcelona." }
+  data: { text: "S.O.N.A.R. game data files, build BUILD. Abylight Barcelona." }
+  map: { text: "S.O.N.A.R. map and mission files, build BUILD. Abylight Barcelona." }
+  models: { text: "S.O.N.A.R. 3D models, build BUILD. Abylight Barcelona." }
+  text: { text: "S.O.N.A.R. in-game text, signs and crew manual, build BUILD. Abylight Barcelona." }
+  sums: { text: "Worked out for this wiki from the numbers in S.O.N.A.R. build BUILD." }
+  press: { text: "S.O.N.A.R. press kit. Abylight.", link: studio_url }
+  steam: { text: "S.O.N.A.R. on Steam. Abylight Studios.", link: steam_url }
+
+# Used when a page has no sources of its own. All covers every section.
+defaults:
+  weapons: { Lead: [data, code] }
+  units: { Lead: [data, code] }
+  items: { Lead: [data, text, code] }
+  clothing: { Lead: [data, text] }
+  upgrades: { Lead: [data, text, code] }
+  stations: { Lead: [code, data, text] }
+  submarines: { All: [data, models, code] }
+  missions: { All: [map, data, code] }
+  ports: { All: [map, data] }
+  modes: { Lead: [code, data] }
+  /weapons/: { All: [data, sums] }
+  /units/: { All: [data] }
+  /items/: { All: [data] }
+  /food/: { All: [data, code] }
+  /treasure/: { All: [data, map] }
+  /clothing/: { All: [data, text] }
+  /upgrades/: { All: [data, text] }
+  /stations/: { All: [code, text] }
+  /submarines/: { All: [data, models] }
+  /missions/: { All: [map, data] }
+  /ports/: { All: [map, sums] }
+  /modes/: { All: [code, data] }
+  /levels/: { All: [data, code] }
+  /achievements/: { All: [data, text, code] }
+  /tutorial/: { All: [map, text] }
+  /map/: { All: [map] }
+  /lore/: { All: [text] }
+  /values/: { All: [data, code] }
+  /compare/: { All: [data] }
+  /glossary/: { All: [text, data, code] }
+  /dlc/: { All: [steam, data] }
+  /gallery/: { All: [text] }

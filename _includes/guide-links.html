@@ -1,0 +1,1 @@
+{% if page.collection != "guides" %}{% for g in site.guides %}{% if g.see contains page.url %}{% unless page.see contains g.url %}<li><a href="{{ g.url | relative_url }}">Guide: {{ g.title }}</a></li>{% endunless %}{% endif %}{% endfor %}{% endif %}

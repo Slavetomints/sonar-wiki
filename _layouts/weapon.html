@@ -15,6 +15,7 @@ layout: default
       <tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td class="n">{{ u.base_health }}</td><td class="n">{{ u.base_health | divided_by: w.damage | ceil }}</td></tr>{% endif %}{% endfor %}</tbody>
     </table>
     {% if w.id contains "Mine" %}<p>Some mines only reach certain depths and cannot hit every target listed.</p>{% endif %}
+  {% include guide-row.html %}
   </div>
   <aside class="sheet" aria-label="Stats">
     <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/ui/torpedo.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>

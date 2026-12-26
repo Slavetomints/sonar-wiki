@@ -5,6 +5,6 @@ description: "Rules, tiebreaks and maps for Deathmatch in S.O.N.A.R."
 ---
 <p>Two crews of up to six, with one submarine each. The first crew to sink the other submarine or destroy all of its buoys wins.</p>
 <p>At the 20 minute limit, the team that destroyed more buoys wins. If buoys are tied, the submarine with fewer active faults wins. If that is also tied, the match is a draw.</p>
-<ul><li>Noise carries 1.8 times as far as in other modes.</li><li>A submarine is lost with more than 15 faults at once. In other modes it is more than 20.</li><li>A crew wins if the other crew leaves.</li></ul>
+<ul><li>Noise carries 1.8 times as far as in other modes.</li><li>A submarine is lost with more than 15 faults at once. In other modes it is more than 20. It is also lost at 95% flooded, past the hull limit, or after 60 seconds without air.</li><li>There are no random faults.</li><li>A crew wins if the other crew leaves.</li></ul>
 <table class="data"><thead><tr><th>Map</th><th class="n">Buoys per team</th><th>Conditions</th></tr></thead><tbody>{% for d in site.data.deathmatch.data %}<tr><td>{{ d.name }}</td><td class="n">{{ d.buoys }}</td><td>{{ d.weather }}</td></tr>{% endfor %}</tbody></table>
 <p><a href="{{ '/missions/#deathmatch' | relative_url }}">Deathmatch maps</a></p>

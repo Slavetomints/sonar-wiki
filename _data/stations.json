@@ -8,7 +8,8 @@
    "job": "Steers the submarine and sets its speed.",
    "how": [
     "Shows the route plotted at Navigation.",
-    "The screen also shows how much noise the submarine is making."
+    "The screen also shows how much noise the submarine is making.",
+    "Leaving the station stops the turn. The submarine keeps its speed."
    ],
    "numbers": [
     [
@@ -39,7 +40,8 @@
    "where": "Control Room, upper deck, next to the helm",
    "job": "Takes the submarine up and down.",
    "how": [
-    "The screen shows depth, noise and tagged contacts."
+    "The screen shows depth, noise and tagged contacts.",
+    "Leaving the station stops the dive."
    ],
    "numbers": [
     [
@@ -88,7 +90,7 @@
    "job": "Finds and identifies contacts by sound.",
    "how": [
     "Contacts are tagged by matching their sound pattern to a reference signature.",
-    "A tagged contact is visible at the helm, dive, navigation and weapons stations."
+    "A tagged contact is visible at the helm, dive, navigation and weapons stations while the sonar is on, or while the periscope has it in view."
    ],
    "numbers": [
     [
@@ -144,7 +146,8 @@
    "how": [
     "It names the room and the type of each fault.",
     "It has eight pages: stealth, oxygen, engines, temperature, electric, fires, leaks and floods.",
-    "The stealth page breaks noise down by source."
+    "The stealth page breaks noise down by source.",
+    "A button here sets off the alarm, which adds 10% noise."
    ],
    "numbers": [
     [
@@ -176,7 +179,8 @@
    "job": "Pulls treasure up from the seabed.",
    "how": [
     "The submarine has to be over the target at the right depth.",
-    "The tube is lowered and held on the object until it is pulled in. Pull drops to a tenth when the tube points away from the object."
+    "The tube is lowered and held on the object until it is pulled in. Pull drops to a tenth when the tube points away from the object.",
+    "It stops when nobody is at the station or the power is out."
    ],
    "numbers": [
     [
@@ -197,7 +201,9 @@
     "One fuel can fills half a tank.",
     "An engine that runs dry costs speed, power and electronics.",
     "The submarine is lost if every engine is dry and there are no fuel cans left.",
-    "In Open World the Blackfin's power levers are upgrades. Engine Overdrive I adds the lever for engine 1 and Engine Overdrive II the one for engine 2."
+    "In Open World the Blackfin's power levers are upgrades. Engine Overdrive I adds the lever for engine 1 and Engine Overdrive II the one for engine 2.",
+    "Engines burn fuel and make noise whenever they are on, even when the submarine is not moving.",
+    "After overheating or running dry, an engine has to be switched back on."
    ],
    "table": true,
    "numbers": [
@@ -231,8 +237,8 @@
    "where": "Oxygen Filtration, upper deck. In the Control Room on the Triton.",
    "job": "Keeps the air breathable.",
    "how": [
-    "Near the surface, the raised snorkel fills the air tank.",
-    "Below that, air comes from the tank and the filters. A used-up filter turns dark.",
+    "Near the surface, the raised snorkel fills the air tank. It drops when nobody is at the station, and it needs power.",
+    "Below that, air comes from the tank first and then from the filters. A used-up filter turns dark.",
     "The crew slows down when the air runs out. After 60 seconds without air the submarine is lost."
    ],
    "numbers": [
@@ -265,7 +271,8 @@
    "where": "Control Room, Triton only",
    "job": "Helm, dive control and sonar in one seat.",
    "how": [
-    "It has the steering wheel, the dive lever, the sonar dial and a map view from above."
+    "It has the steering wheel, the dive lever, the sonar dial and a map view from above.",
+    "Its sonar shows ships but no echoes for treasure or ports."
    ]
   },
   {

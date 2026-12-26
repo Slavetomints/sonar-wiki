@@ -9,13 +9,15 @@ description: "Where the stats on this unofficial S.O.N.A.R. - Submarine Operator
 
 This is a fan project. It is not affiliated with, endorsed by or run by Abylight Barcelona, who develop S.O.N.A.R., or Abylight Studios, who publish it. The game, its name and its artwork belong to them.
 
-The official pages are [Abylight's S.O.N.A.R. page]({{ site.studio_url }}) and [the game on Steam]({{ site.steam_url }}).
+The official pages are [Abylight's S.O.N.A.R. page]({{ site.studio_url }}), [the game on Steam]({{ site.steam_url }}) and [the official Discord]({{ site.discord_url }}).
 
 ## Sources
 
 Stats, objectives and map positions are read from the game's own files, build {{ site.game_build }}. A game update can change any of them.
 
 Floor plans are renders of the game's own interior models with the ceiling removed. Markers use the real position of each station. Walkthroughs are written from the mission files.
+
+How things behave, such as what makes noise or when a torpedo homes in, is read from the game code of the same build. The numbers in square brackets lead to the source list at the end of each page. Where a source says "worked out", the wiki did the maths from the game's numbers. Advice has no number.
 
 Screenshots and key art come from Abylight's public press kit. Posters, manual pages, icons and map images come from the game.
 

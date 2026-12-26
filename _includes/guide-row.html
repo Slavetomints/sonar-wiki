@@ -1,0 +1,1 @@
+{% capture links %}{% include guide-links.html %}{% endcapture %}{% if links contains "<li>" %}<h2>Guides</h2><ul class="also">{{ links | replace: "Guide: ", "" }}</ul>{% endif %}
