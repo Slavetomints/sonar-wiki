@@ -1,4 +1,5 @@
 ---
+open_world: 15
 title: "Underwater Base"
 data_id: Underwater_Base
 order: 6

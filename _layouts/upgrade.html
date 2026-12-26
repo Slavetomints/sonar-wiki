@@ -12,7 +12,7 @@ layout: default
   <aside class="sheet" aria-label="Stats">
     <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
     <img fetchpriority="high" class="sheet-art dark" src="{{ '/assets/img/upgrades/' | append: u.id | append: '.webp' | relative_url }}" alt="" width="200" height="200">
-    <dl><div><dt>S-6 Blackfin</dt><dd>{% if u.sub0 %}Yes{% else %}No{% endif %}</dd></div><div><dt>S-2 Triton</dt><dd>{% if u.sub1 %}Yes{% else %}No{% endif %}</dd></div><div><dt>Game mode</dt><dd>Open World</dd></div></dl>
+    <dl><div><dt>S-6 Blackfin</dt><dd>{% if u.sub0 %}Yes{% else %}No{% endif %}</dd></div><div><dt>S-2 Triton</dt><dd>{% if u.sub1 %}Yes{% else %}No{% endif %}</dd></div><div><dt>Sold in</dt><dd>Open World</dd></div><div><dt>Missions and Deathmatch</dt><dd>{% case u.id %}{% when 25 %}Board only{% when 12, 14, 17, 18, 23, 24, 26, 27 %}Not available{% else %}Included{% endcase %}</dd></div></dl>
     <div class="sheet-foot"><span class="tab">Shop price</span>{% include coin.html n=u.price %}</div>
   </aside>
 </article>

@@ -8,6 +8,7 @@ layout: default
     <h1>{{ page.title }}</h1>
     {% if t.text %}<p class="quote">{{ t.text }}</p>{% endif %}
     {{ content }}
+    {% if t.kind == "food" %}<p>Kept in the Galley on the Blackfin and the Cargo Bay on the Triton. One loadout slot gives up to four. Eating on a full stomach causes vomiting. <a href="{{ '/food/' | relative_url }}">Compare all food</a>.</p>{% endif %}
     {% if t.cook %}<h2>Time on the grill</h2>
     <table class="data nums"><tbody><tr><td>Cooked after</td><td class="n">{{ t.cook[0] }} s</td></tr><tr><td>Burned after</td><td class="n">{{ t.cook[1] }} s</td></tr><tr><td>On fire after</td><td class="n">{{ t.cook[2] }} s</td></tr></tbody></table>{% endif %}
     {% if t.missions.size > 0 %}<h2>Missions</h2>

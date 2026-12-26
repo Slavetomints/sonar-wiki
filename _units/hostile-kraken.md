@@ -1,4 +1,5 @@
 ---
+open_world: 31
 title: "Hostile Kraken"
 data_id: Enemy_GiantKraken
 order: 7

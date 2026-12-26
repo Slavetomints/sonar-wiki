@@ -1,4 +1,5 @@
 ---
+open_world: 10
 title: "Enemy Aircraft Carrier"
 data_id: Enemy_AircraftCarrier
 order: 5

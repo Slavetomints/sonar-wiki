@@ -1,4 +1,5 @@
 ---
+open_world: 30
 title: "Whale"
 data_id: Whale
 order: 8

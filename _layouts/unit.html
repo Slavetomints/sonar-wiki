@@ -14,7 +14,9 @@ layout: default
       <thead><tr><th>Weapon</th><th class="n">Damage</th><th class="n">Hits</th><th class="n">Ammo cost</th></tr></thead>
       <tbody>{% assign ws = site.weapons | sort: "order" %}{% for p in ws %}{% assign w = site.data.weapons.data | where: "id", p.data_id | first %}{% assign h = u.base_health | divided_by: w.damage | ceil %}{% assign c = h | times: w.price %}
       <tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td class="n">{{ w.damage }}</td><td class="n">{{ h }}</td><td class="n" data-v="{{ c }}">{% include coin.html n=c %}</td></tr>{% endfor %}</tbody>
-    </table>{% endif %}
+    </table>
+    {% assign n = 0 %}{% capture rows %}{% assign ms = site.data.missions.data | sort: "order" %}{% for m in ms %}{% assign c = 0 %}{% for x in m.units %}{% if x.unit == page.slug %}{% assign c = c | plus: x.n %}{% endif %}{% endfor %}{% if c > 0 %}{% assign n = n | plus: 1 %}<tr><td><a href="{{ '/missions/' | append: m.slug | append: '/' | relative_url }}">{{ m.name }}</a></td><td class="n">{{ c }}</td></tr>{% endif %}{% endfor %}{% endcapture %}{% if n > 0 %}<h2>Missions</h2>
+    <table class="data"><thead><tr><th>Mission</th><th class="n">On the map</th></tr></thead><tbody>{{ rows }}</tbody></table>{% endif %}{% endif %}
   {% include guide-row.html %}
   </div>
   <aside class="sheet" aria-label="Stats">
@@ -27,6 +29,7 @@ layout: default
       {% if u.detection_radius %}<div><dt>Detection radius</dt><dd>{{ u.detection_radius | round: 2 }}</dd></div>{% endif %}
       {% if u.detection_radius and u.id != "Enemy_GiantKraken" %}<div><dt>Notices a torpedo at</dt><dd>{{ u.detection_radius | times: 0.75 | round }}</dd></div>{% endif %}
       {% if u.cruise_depth and u.id != "Player_Submarine" %}<div><dt>Default depth</dt><dd>{{ u.cruise_depth | round }} m</dd></div>{% endif %}
+      {% if page.open_world %}<div><dt>In the open world</dt><dd>{{ page.open_world }}</dd></div>{% endif %}
     </dl>
     {% if u.base_reward %}<div class="sheet-foot"><span class="tab">Open world reward</span>{% include coin.html n=u.base_reward %}</div>{% endif %}
   </aside>
