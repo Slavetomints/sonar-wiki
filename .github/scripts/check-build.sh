@@ -39,12 +39,8 @@ if gh issue list --state all --limit 500 --json title -q '.[].title' | grep -qxF
 fi
 when=unknown
 if [ -n "$time" ]; then when=$(date -u -d "@$time" '+%-d %B %Y, %H:%M UTC'); fi
-gh issue create --title "$title" --body "Steam has build **$build**. The wiki is on **$wiki**.
-
-Released: $when
-[Patch notes](https://store.steampowered.com/news/app/$app) and [SteamDB](https://steamdb.info/app/$app/patchnotes/)
-
-- [ ] Copy the new game files out of the install
-- [ ] Extract the data and rebuild the wiki's data files
-- [ ] Look through what changed and fix the text on affected pages
-- [ ] Set \`game_build\` in \`_config.yml\` to \`$build\`"
+# The text is everything after the front matter of the issue template.
+body=$(awk 'n >= 2 { print } /^---$/ { n++ }' .github/ISSUE_TEMPLATE/10-new-game-build.md |
+  sed "s/NEW_BUILD/$build/g; s/WIKI_BUILD/$wiki/g; s/RELEASED/$when/g")
+[ -n "$body" ] || { echo "the issue template is empty"; exit 1; }
+gh issue create --title "$title" --label "game update" --body "$body"
