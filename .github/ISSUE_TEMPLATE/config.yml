@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug in the game itself
+    url: https://discord.gg/Cyn5TQM7Zq
+    about: This wiki is not run by Abylight. Report game bugs on the official Discord.
+  - name: Privacy or takedown
+    url: https://notactuallyready.wiki/privacy/#contact
+    about: Send an email instead of posting personal details in a public issue.

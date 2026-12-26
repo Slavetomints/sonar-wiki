@@ -1,0 +1,34 @@
+name: "Map problem"
+description: "A marker is missing, misplaced or should not be there"
+labels: ["map"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "What is wrong?"
+      options:
+        - "Missing"
+        - "In the wrong place"
+        - "Should not be there"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: "What is it, and where?"
+      description: "The sector or the nearest port or island helps."
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot"
+      description: "Drag pictures into the box."

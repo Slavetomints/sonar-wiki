@@ -1,0 +1,43 @@
+name: "Guide idea or fix"
+description: "A new guide, or a tip for one that exists"
+labels: ["guide"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Guide"
+      description: "The address of the guide, or leave this empty for a new one."
+  - type: textarea
+    id: tip
+    attributes:
+      label: "Your idea or tip"
+    validations:
+      required: true
+  - type: dropdown
+    id: sub
+    attributes:
+      label: "Submarine"
+      options:
+        - "Blackfin"
+        - "Triton"
+        - "Both"
+        - "Not sure"
+  - type: dropdown
+    id: crew
+    attributes:
+      label: "Crew size"
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "6"
+        - "Any"
+  - type: dropdown
+    id: tried
+    attributes:
+      label: "Have you tried it in game?"
+      options:
+        - "Yes"
+        - "No"

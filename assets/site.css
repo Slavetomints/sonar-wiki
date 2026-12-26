@@ -313,3 +313,6 @@ h2 .anchor{margin-left:.5rem;color:var(--mute);text-decoration:none;font-weight:
 .src-line{margin:.4rem 0 0;font-size:.88rem;color:var(--mute)}
 .render{display:block;width:100%;height:auto;margin:.6rem 0 1.2rem;background:linear-gradient(#0f649c,#0b3a5e);border:2px solid var(--ink)}.withart .mini{width:6.25rem;height:3.5rem;object-fit:contain;filter:drop-shadow(0 0 1px #9fc4e0) brightness(1.35);background:none}
 .render.art{max-width:32rem;border:0;background:none}
+.report{position:relative}.report summary{cursor:pointer;padding:.45rem 1rem;border:2px solid #6c728e;border-radius:4px;background:var(--ink);color:#fff}.report summary:hover,.report[open] summary{border-color:var(--ochre)}
+.report ul{position:absolute;bottom:calc(100% + .4rem);left:0;z-index:5;min-width:15rem;margin:0;padding:.4rem;list-style:none;background:var(--ink);border:2px solid var(--ochre);border-radius:4px}.report li{margin:0}.report li a{display:block;border:0;padding:.5rem .7rem}.report li a:hover{background:#ffffff1a}
+@media(max-width:52rem){.report{width:100%}.report summary{width:max-content}.report ul{position:static;margin-top:.5rem}}

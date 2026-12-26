@@ -1,0 +1,48 @@
+name: "Wrong number"
+description: "A stat, price or time does not match the game"
+labels: ["wrong number"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "The address of the page."
+    validations:
+      required: true
+  - type: input
+    id: wiki
+    attributes:
+      label: "What does the wiki say?"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: "What do you see in game?"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Game mode"
+      options:
+        - "Missions"
+        - "Open World"
+        - "Deathmatch"
+        - "Tutorial"
+        - "All of them"
+        - "Not sure"
+  - type: dropdown
+    id: sub
+    attributes:
+      label: "Submarine"
+      options:
+        - "Blackfin"
+        - "Triton"
+        - "Both"
+        - "Not sure"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot"
+      description: "Drag pictures into the box."
