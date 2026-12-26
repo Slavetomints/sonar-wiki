@@ -24,6 +24,7 @@ layout: default
       {% if u.max_forward_speed %}<div><dt>Top speed</dt><dd>{{ u.max_forward_speed }}</dd></div>
       <div><dt>Turn rate</dt><dd>{{ u.max_turn_rate }}</dd></div>{% endif %}
       {% if u.detection_radius %}<div><dt>Detection radius</dt><dd>{{ u.detection_radius | round: 2 }}</dd></div>{% endif %}
+      {% if u.detection_radius and u.id != "Enemy_GiantKraken" %}<div><dt>Notices a torpedo at</dt><dd>{{ u.detection_radius | times: 0.75 | round }}</dd></div>{% endif %}
       {% if u.cruise_depth and u.id != "Player_Submarine" %}<div><dt>Default depth</dt><dd>{{ u.cruise_depth | round }} m</dd></div>{% endif %}
     </dl>
     {% if u.base_reward %}<div class="sheet-foot"><span class="tab">Open world reward</span>{% include coin.html n=u.base_reward %}</div>{% endif %}

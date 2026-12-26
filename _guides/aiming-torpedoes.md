@@ -12,7 +12,8 @@ sources:
   "Why the bow": [data, models, sums]
   "On the Triton": [code]
   "On the Blackfin": [code]
-  "The bait shot": [code, data]
+  "The bait shot": [code, data, models]
+  "When ships notice a torpedo": [data, code, models, sums]
   "How fast ships turn": [code, data, sums]
 ---
 Aim at the very front of the ship, the tip of the bow.
@@ -47,18 +48,34 @@ The aiming line on the [weapons](/stations/weapons/) screen is as long as the se
 
 ## The bait shot
 
-Warships react to your torpedoes. When one gets close, the ship turns toward where it came from.
+Warships react to your torpedoes. When one gets close, the ship turns and sails toward where it came from.
 
 1. Fire one MK-3 at the ship. It does not have to hit.
 2. Move off the line you fired along.
 3. Wait for the ship to start turning, then about 10 seconds more for the bow to come round.
-4. Fire two more straight at it.
+4. Fire two more straight at it. A frigate facing you can be hit from about 370, because the distance is measured to the middle of the ship.
 
 A frigate or submarine sinks to two MK-3 hits.
 
-The ship reacts in the last 7 to 10 seconds of the torpedo's run. Aircraft carriers notice first and submarines last.
-
 Firing makes no noise and does not count as being spotted. Ships never try to dodge.
+
+## When ships notice a torpedo
+
+| Ship | Notices a torpedo at | Spots a silent submarine at |
+|---|---|---|
+| [Submarine](/units/enemy-submarine/) | 110 | 146 |
+| [Frigate](/units/enemy-frigate/) | 128 | 171 |
+| [Destroyer](/units/enemy-destroyer/) | 128 | 171 |
+| [Aircraft carrier](/units/enemy-aircraft-carrier/) | 146 | 195 |
+{:.data}
+
+- Both are measured from the middle of the ship and include depth.
+- Your noise adds to the second number, but not to the first.
+- The torpedo has to cross into that distance. One fired from closer gets no reaction.
+- The ship sails to the point on the torpedo's path where it came within the second number. It gives up when it gets there, or after 60 seconds.
+- A ship that is already chasing you ignores your torpedoes.
+
+From the side, the ship reacts in the last 7 to 10 seconds of the torpedo's run, carriers first and submarines last. If it is already facing you, it starts moving toward you 4 to 6 seconds before the hit.
 
 ## How fast ships turn
 
