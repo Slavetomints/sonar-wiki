@@ -10,7 +10,7 @@ class Wiki < Jekyll::Generator
   SITE_PAGES = %w[/about/ /privacy/ /sitemap/ /changes/ /search/ /404.html /data/ /categories/ /versions/].freeze
   KINDS = {
     "weapons" => "Weapon", "units" => "Unit", "missions" => "Mission", "submarines" => "Submarine",
-    "upgrades" => "Upgrade", "ports" => "Port", "modes" => "Game mode", "guides" => "Guide"
+    "upgrades" => "Upgrade", "ports" => "Port", "modes" => "Game mode", "guides" => "Guide", "achievements" => "Achievement"
   }.freeze
   GROUPS = { "food" => "Food", "supply" => "Supply", "tool" => "Tool", "treasure" => "Treasure", "station" => "Station", "fault" => "Fault" }.freeze
   PICTURE_LIMIT = 200_000
@@ -60,13 +60,16 @@ class Wiki < Jekyll::Generator
       image = nil if image && File.size(File.join(@site.source, image)) > PICTURE_LIMIT
       { "t" => d.data["title"], "k" => kind(d), "u" => base + d.url, "a" => names.dig("pages", d.url), "d" => summary(d), "i" => image && base + image }.compact
     end
-    list += (names["sections"] || []).map { |s| { "t" => s["name"], "k" => "Section", "u" => base + s["url"] } }
-    list + @site.data["achievements"]["data"].map { |a| { "t" => a["name"], "k" => "Achievement", "u" => "#{base}/achievements/##{a['slug']}", "d" => a["how"] } }
+    list + (names["sections"] || []).map { |s| { "t" => s["name"], "k" => "Section", "u" => base + s["url"] } }
   end
 
   ROWS = {
     "items" => ["kind", { "food" => "Food", "supply" => "Supplies", "tool" => "Tools", "treasure" => "Treasure", "toy" => "Recreation" }],
     "clothing" => ["kind", { "outfit" => "Outfits", "hat" => "Hats" }],
+    "achievements" => ["group", {
+      "first" => "First hour", "friends" => "With friends", "sonar" => "Sonar and periscope", "station" => "Stations",
+      "food" => "Food and rest", "combat" => "Combat", "explore" => "Exploring", "long" => "Long ones"
+    }],
     "stations" => ["group", { "station" => "Stations", "fault" => "Faults", "crew" => "Crew" }]
   }.freeze
   NAMES = Seo::PARENT

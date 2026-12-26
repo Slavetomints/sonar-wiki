@@ -12,7 +12,8 @@ class Seo < Jekyll::Generator
     "items" => ["Items", "/items/"], "clothing" => ["Clothing", "/clothing/"], "upgrades" => ["Upgrades", "/upgrades/"],
     "stations" => ["Stations and faults", "/stations/"], "ports" => ["Ports", "/ports/"], "modes" => ["Game modes", "/modes/"],
     "missions" => ["Missions", "/missions/"], "submarines" => ["Submarines", "/submarines/"],
-    "weapons" => ["Weapons", "/weapons/"], "units" => ["Units", "/units/"], "guides" => ["Guides", "/guides/"]
+    "weapons" => ["Weapons", "/weapons/"], "units" => ["Units", "/units/"], "guides" => ["Guides", "/guides/"],
+    "achievements" => ["Achievements", "/achievements/"]
   }.freeze
   SECTION = { "food" => ["Food and supplies", "/food/"], "supply" => ["Food and supplies", "/food/"], "treasure" => ["Treasure", "/treasure/"] }.freeze
 
@@ -51,6 +52,9 @@ class Seo < Jekyll::Generator
       s = id ? row("stations", "id", id) : {}
       text = id ? "#{s['job']} #{s['where'].chomp('.')}. #{Array(s['how']).first}" : plain(doc.content)
       ["#{title}: how it works", doc.data["description"] || "#{title} in #{GAME} #{text}", s["img"] ? "/assets/img/press/#{s['img']}" : doc.data["img"] && "/assets/img/#{doc.data['img']}.webp"]
+    when "achievements"
+      how = row("achievements", "id", id)["how"]
+      ["#{title} achievement: how to get it", "#{title} in #{GAME}: #{how} #{plain(doc.content.gsub(/^- /, ''))}", "/assets/img/achievements/#{id}.webp"]
     when "ports"
       p = row("ports", "slug", id)
       near = p["routes"].first

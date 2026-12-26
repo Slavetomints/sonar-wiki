@@ -21,6 +21,7 @@ defaults:
   missions: { All: [map, data, code] }
   ports: { Docking: [code], All: [map, data] }
   modes: { Lead: [code, data] }
+  achievements: { Lead: [data, text], What counts: [code, data] }
   /weapons/: { All: [data, sums] }
   /units/: { All: [data] }
   /items/: { All: [data] }

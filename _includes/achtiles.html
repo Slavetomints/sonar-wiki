@@ -1,0 +1,1 @@
+<ul class="tiles">{% for d in include.list %}<li><a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}><span><img src="{{ '/assets/img/achievements/' | append: d.data_id | append: '.webp' | relative_url }}" alt="" width="84" height="84" loading="lazy"></span>{{ d.title }}</a></li>{% endfor %}</ul>

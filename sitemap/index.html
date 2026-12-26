@@ -6,7 +6,7 @@ description: "Every page on the S.O.N.A.R. Wiki in one list: missions, ports, it
 <h1>Site map</h1>
 <h2>Main pages</h2>
 {% assign list = site.html_pages | where_exp: "p", "p.sitemap != false and p.layout != 'category'" | sort: "title" %}<ul class="sitelist">{% for p in list %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
-{% assign groups = "missions:Missions,modes:Game modes,ports:Ports,submarines:Submarines,stations:Stations and faults,upgrades:Upgrades,items:Items,clothing:Clothing,weapons:Weapons,units:Units,guides:Guides" | split: "," %}
+{% assign groups = "missions:Missions,modes:Game modes,ports:Ports,submarines:Submarines,stations:Stations and faults,upgrades:Upgrades,items:Items,clothing:Clothing,weapons:Weapons,units:Units,achievements:Achievements,guides:Guides" | split: "," %}
 {% for g in groups %}{% assign q = g | split: ":" %}{% assign label = q[0] %}{% assign list = site[label] | sort: "title" %}<h2>{{ q[1] }}</h2>
 <ul class="sitelist">{% for p in list %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
 {% endfor %}

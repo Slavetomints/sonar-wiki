@@ -21,6 +21,7 @@ collections:
   ports: { output: true, permalink: "/ports/:name/" }
   modes: { output: true, permalink: "/modes/:name/" }
   guides: { output: true, permalink: "/guides/:name/" }
+  achievements: { output: true, permalink: "/achievements/:name/" }
 defaults:
   - { scope: { type: missions }, values: { layout: mission } }
   - { scope: { type: submarines }, values: { layout: submarine } }
@@ -33,4 +34,5 @@ defaults:
   - { scope: { type: ports }, values: { layout: port } }
   - { scope: { type: modes }, values: { layout: mode } }
   - { scope: { type: guides }, values: { layout: guide } }
+  - { scope: { type: achievements }, values: { layout: achievement } }
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]

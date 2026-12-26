@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% assign t = site.data.achievements.data | where: "id", page.data_id | first %}{% assign names = "first:First hour,friends:With friends,sonar:Sonar and periscope,station:Stations,food:Food and rest,combat:Combat,explore:Exploring,long:Long ones" | split: "," %}{% for n in names %}{% assign q = n | split: ":" %}{% if q[0] == page.group %}{% assign group = q[1] %}{% endif %}{% endfor %}
+<article class="entry">
+  <div class="prose">
+    <h1>{{ page.title }}</h1>
+    <p class="quote">{{ t.how }}</p>
+    <h2>What counts</h2>
+    {{ content }}
+    {% include see.html %}
+  </div>
+  <aside class="sheet" aria-label="Details">
+    <div class="sheet-head"><span class="shield"><img src="{{ '/assets/img/units/Player_Submarine.webp' | relative_url }}" alt="" width="28" height="28"></span>{{ page.title }}</div>
+    <img fetchpriority="high" class="sheet-art" src="{{ '/assets/img/achievements/' | append: t.id | append: '.webp' | relative_url }}" alt="{{ page.title | escape }} icon" width="128" height="128">
+    <dl>{% if page.credit %}<div><dt>Credit</dt><dd>{% if page.credit == "crew" %}Whole crew{% else %}Only you{% endif %}</dd></div>{% endif %}{% if page.players %}<div><dt>Players</dt><dd>{{ page.players }} or more</dd></div>{% endif %}{% if page.data_id != 7 %}<div><dt>In the tutorial</dt><dd>Does not count</dd></div>{% endif %}</dl>
+    <div class="sheet-foot"><span class="tab">Needed</span><strong>{% if page.need %}{{ page.need }}{% elsif page.progress == "once" %}Once{% else %}{{ t.how | split: " " | where_exp: "w", "w contains '0' or w contains '5' or w contains '8'" | first }}{% if t.how contains "minutes" %} minutes{% endif %}{% endif %}</strong></div>
+  </aside>
+</article>
+<h2>{{ group }}</h2>
+{% assign list = site.achievements | where: "group", page.group | sort: "data_id" %}{% include achtiles.html list=list %}

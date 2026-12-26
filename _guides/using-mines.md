@@ -39,4 +39,4 @@ Get clear first. The Rising-5 blast is 50 wide.
 
 ## Clearing enemy mines
 
-A torpedo destroys a mine, and ten mines give the [Safer Seas](/achievements/) achievement. In Open World the west has the most, with 85 in sector A5 and 43 in A4.
+A torpedo destroys a mine, and ten of them give the [Safer Seas](/achievements/safer-seas/) achievement. In Open World the west has the most, with 85 in sector A5 and 43 in A4.
