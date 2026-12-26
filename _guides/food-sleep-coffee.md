@@ -26,7 +26,7 @@ The [food page](/food/) has the unlock levels.
 
 ## Cooking
 
-Meat needs the [grill](/upgrades/cooking-grill/).
+Meat needs the [grill](/upgrades/cooking-grill/). You can leave it on when it is empty.
 
 | Food | Cooked | Burned | On fire |
 |---|---|---|---|

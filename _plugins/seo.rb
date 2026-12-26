@@ -65,7 +65,7 @@ class Seo < Jekyll::Generator
     when "units"
       u = row("units", "id", id)
       facts = [("health #{u['base_health']}" if u["base_health"]), ("top speed #{u['max_forward_speed']}" if u["max_forward_speed"]), ("detection radius #{u['detection_radius'].round}" if u["detection_radius"]), ("reward #{coins(u['base_reward'])}" if u["base_reward"])].compact.join(", ")
-      ["#{title}: stats and weaknesses".sub(" and weaknesses", id == "Player_Submarine" ? "" : " and hits to destroy"), "#{title} in #{GAME}: #{facts}.#{' Which torpedoes and mines destroy it, and how many hits it takes.' unless id == 'Player_Submarine'}", "/assets/img/units/#{id}.webp"]
+      ["#{title}: stats and weaknesses".sub(" and weaknesses", id == "Player_Submarine" ? "" : " and hits to destroy"), "#{title} in #{GAME}: #{facts}.#{' Which torpedoes and mines destroy it, and how many hits it takes.' unless id == 'Player_Submarine'}", "/assets/img/#{id == "Player_Submarine" ? "units" : "ships"}/#{id}.webp"]
     when "submarines"
       s = row("submarines", "id", id || doc.basename_without_ext)
       ["#{title}: deck plan, stats and storage", "#{title} in #{GAME}, for #{s['crew']} players. #{s['description']} Interactive deck plan with every station.", "/assets/img/plans/#{s['id']}-side.webp"]

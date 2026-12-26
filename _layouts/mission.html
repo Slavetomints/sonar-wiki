@@ -31,7 +31,7 @@ layout: default
 <p>Before <a href="{{ '/levels/#grades' | relative_url }}">adjustments</a> for enemies, treasure and hits taken.</p></div>
 <h2>Map</h2>
 {% include map.html id=m.id on="start,goal,port" label=page.title %}
-<p class="dim">Enemies, mines and loot are hidden by default. Selecting a ship shows its patrol route.</p>
+<p class="dim hint">Enemies, mines and loot are hidden by default. Selecting a ship shows its patrol route.</p>
 {% assign w = site.data.walkthroughs.data | where: "id", page.data_id | first %}
 <h2 id="walkthrough">Walkthrough</h2>
 <details class="spoiler"><summary>Show walkthrough (spoilers)</summary><div>

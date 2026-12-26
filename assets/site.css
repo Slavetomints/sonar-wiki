@@ -309,3 +309,5 @@ h2 .anchor{margin-left:.5rem;color:var(--mute);text-decoration:none;font-weight:
 
 .src{font-size:.72em;line-height:0;margin-left:.1em}.src a{text-decoration:none;padding:.2em .1em}.src a:hover{text-decoration:underline}
 .sources{margin-top:3rem;font-size:.92rem;max-width:46rem}.sources h2{font-size:1.25rem;margin:0 0 .4rem}.sources ol{margin:0;padding-left:1.6rem}.sources li{margin:.2rem 0;scroll-margin-top:5rem}.sources li:target{background:#0d4a78}
+.src-line{margin:.4rem 0 0;font-size:.88rem;color:var(--mute)}
+.render{display:block;width:100%;height:auto;margin:.6rem 0 1.2rem;background:linear-gradient(#0f649c,#0b3a5e);border:2px solid var(--ink)}.withart .mini{width:6.25rem;height:3.5rem;object-fit:contain;filter:drop-shadow(0 0 1px #9fc4e0) brightness(1.35);background:none}

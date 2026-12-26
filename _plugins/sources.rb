@@ -8,6 +8,7 @@ require "cgi"
 module Sources
   BODY = %r{<!--body-->(.*)<!--/body-->}m
   SKIP = ["See also", "Guides"].freeze
+  NOT_TEXT = %r{<(noscript|nav|figure|button|label)\b.*?</\1>|<ul class="(?:tiles|also)[^"]*">.*?</ul>|<p class="[^"]*\bhint\b[^"]*">.*?</p>}m
 
   module_function
 
@@ -38,16 +39,16 @@ module Sources
       name = i.zero? ? "Lead" : CGI.unescapeHTML(text[%r{<h2[^>]*>(.*?)</h2>}m, 1].to_s.gsub(/<[^>]+>/, "")).strip.tr("“”‘’", %q(""''))
       left.delete(name)
       kinds = wanted[name] || (SKIP.include?(name) ? nil : wanted["All"])
-      kinds ? place(text, kinds, list, heading: !wanted.key?(name)) : text
+      kinds ? place(text, kinds, list) : text
     end
     raise "#{url}: sources names a section that is not on the page: #{left.join(', ')}" unless left.empty?
 
     out.join
   end
 
-  # The mark goes at the end of the last paragraph or list item, or in the table heading when there is only a table.
-  # When every section of a page has the same sources it goes on the headings.
-  def place(html, kinds, list, heading:)
+  # Marks go where Wikipedia puts them: after the last sentence of a section, or on a line under the table when it has no text.
+  # Never in a heading. A section with neither, such as a map or a row of pictures, only adds to the list.
+  def place(html, kinds, list)
     numbers = kinds.map do |k|
       raise "unknown source #{k}" unless @kinds.key?(k)
 
@@ -55,9 +56,24 @@ module Sources
       list.index(k) + 1
     end
     sup = numbers.sort.map { |n| %(<sup class="src"><a href="#source-#{n}" aria-label="Source #{n}">[#{n}]</a></sup>) }.join
-    text = html.split(/<aside\b/, 2).first.gsub(%r{<(noscript|nav)\b.*?</\1>}m) { |x| " " * x.length }
-    at = (heading && (text.index("</h2>") || text.index("</h1>"))) || text.rindex(%r{</p>|</li>}) || text.index("</th>") || text.index("</h2>") || text.index("</h1>")
-    at ? html.dup.insert(at, sup) : html
+    text = html.split(/<aside\b/, 2).first
+    masked = text.gsub(NOT_TEXT) { |s| " " * s.length }
+    at = nil
+    masked.scan(%r{<(p|li)\b[^>]*>((?:(?!<(?:p|li|ul|ol|table|div)\b).)*?)</\1>}m) { at = $~.end(2) if sentence?($2) }
+    return html.dup.insert(at, sup) if at
+
+    table = masked.rindex("</table>")
+    return html unless table
+
+    line = %(<p class="src-line">Source: #{sup}</p>)
+    table += "</table>".length
+    table += "</div>".length if masked[table..].start_with?("</div>")
+    html.dup.insert(table, line)
+  end
+
+  # Rows of links and buttons are not something to cite
+  def sentence?(html)
+    html.gsub(%r{<(a|button)\b.*?</\1>}m, "").gsub(/<[^>]+>/, "").match?(/[[:alnum:]].*[[:alnum:]]/m)
   end
 
   def block(list, site)

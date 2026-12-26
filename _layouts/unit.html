@@ -5,6 +5,7 @@ layout: default
 <article class="entry">
   <div class="prose">
     <h1>{{ page.title }}</h1>
+    {% if u.id != "Player_Submarine" %}<img class="render" src="{{ '/assets/img/ships/' | append: u.id | append: '.webp' | relative_url }}" alt="{{ page.title }} model from the game" width="1000" height="560" fetchpriority="high">{% endif %}
     {{ content }}
     {% if u.id != "Player_Submarine" %}
     <h2>Hits to destroy</h2>

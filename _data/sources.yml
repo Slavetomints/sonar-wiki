@@ -10,8 +10,8 @@ kinds:
 
 # Used when a page has no sources of its own. All covers every section.
 defaults:
-  weapons: { Lead: [data, code] }
-  units: { Lead: [data, code] }
+  weapons: { Lead: [data, code], Hits to destroy: [data, sums] }
+  units: { Lead: [data, code], Hits to destroy: [data, sums] }
   items: { Lead: [data, text, code] }
   clothing: { Lead: [data, text] }
   upgrades: { Lead: [data, text, code] }
