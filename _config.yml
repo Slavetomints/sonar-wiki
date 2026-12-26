@@ -7,6 +7,7 @@ studio_url: https://abylightstudios.com/game/sonar/
 dlc_url: https://store.steampowered.com/app/5307050/
 repo_url: https://github.com/Slavetomints/sonar-wiki
 steam_url: https://store.steampowered.com/app/4096830/
+dragan_url: https://abylight.com/meet-the-villains-from-one-military-camp-dragan/
 discord_url: https://discord.gg/Cyn5TQM7Zq
 collections:
   weapons: { output: true, permalink: "/weapons/:name/" }

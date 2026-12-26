@@ -16,7 +16,9 @@ sources:
 ---
 <div class="scroll"><table class="data"><thead><tr><th>Mine</th><th class="n">Price</th><th class="n">Damage</th><th class="n">Blast</th><th class="n">To sink a frigate</th><th class="n">To sink a carrier</th></tr></thead><tbody>{% for wp in site.weapons %}{% assign w = site.data.weapons.data | where: "id", wp.data_id | first %}{% unless w.max_range %}{% assign a = 1.0 | divided_by: w.damage | ceil %}{% assign b = 2.0 | divided_by: w.damage | ceil %}<tr><td><a href="{{ wp.url | relative_url }}">{{ wp.title }}</a></td><td class="n">{% include coin.html n=w.price %}</td><td class="n">{{ w.damage }}</td><td class="n">{{ w.blast_radius }}</td><td class="n">{{ a }}</td><td class="n">{{ b }}</td></tr>{% endunless %}{% endfor %}</tbody></table></div>
 
-Every mine takes 10 seconds to arm.
+A mine arms 10 seconds after it reaches its depth. An enemy ship inside the blast radius sets it off before that too. Once it is armed, civilian ships also set it off.
+
+Your own submarine does not set it off, but the blast can still hurt you.
 
 ## Which one
 
@@ -31,7 +33,7 @@ Every mine takes 10 seconds to arm.
 
 **Behind you in a chase.** The ship follows your path.
 
-Get clear before it arms. The Rising-5 blast is 50 wide.
+Get clear first. The Rising-5 blast is 50 wide.
 
 <figure class="shot"><img src="{{ '/assets/img/manual/5.webp' | relative_url }}" alt="Weapon pages of the crew manual" width="1600" height="800" loading="lazy"></figure>
 

@@ -7,6 +7,13 @@ layout: default
     <h1>{{ page.title }}</h1>
     <p class="quote">{{ w.description }}</p>
     {{ content }}
+    {% if w.id contains "Mine" %}<h2>In the water</h2>
+    <p>It arms 10 seconds after it reaches its depth. An enemy ship inside the blast radius sets it off before that too, and once it is armed civilian ships also do. Your own submarine does not, but the blast can still hurt it.</p>
+    <p>Any torpedo that touches a mine destroys it. A ship that survives the blast drops to 15% of its speed and then picks up again.</p>
+    {% else %}<h2>In the water</h2>
+    <p>It disappears at the end of its range, and it is destroyed if it hits the seabed or land. A ship that survives a hit drops to 10% of its speed and then picks up again.</p>
+    <p>A torpedo that touches a mine destroys it.</p>{% endif %}
+    <p>Loaded into a tube by hand, one per tube, and launched from the <a href="{{ '/stations/weapons/' | relative_url }}">Weapons station</a>.</p>
     <h2>Hits to destroy</h2>
     <p>Hits needed at base health.</p>
     <table class="data">

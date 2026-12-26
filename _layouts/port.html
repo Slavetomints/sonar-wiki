@@ -6,6 +6,8 @@ layout: default
   <div class="prose">
     <h1>{{ page.title }}</h1>
     {{ content }}
+    <h2>Docking</h2>
+    <p>Sailing in ends the trip. All recovered treasure is sold, every bounty is paid and the game saves. Prices are the same in every port. The <a href="{{ '/upgrades/' | relative_url }}">upgrades</a> and supplies are bought before setting sail again.</p>
     <h2>Sailing times</h2>
     <p>At normal top speed in a straight line, ignoring islands.</p>
     <table class="data"><thead><tr><th>To</th><th class="n">Distance</th><th class="n">Sailing time</th></tr></thead><tbody>{% for r in p.routes %}<tr><td><a href="{{ '/ports/' | append: r.slug | append: '/' | relative_url }}">{{ r.name }}</a></td><td class="n">{{ r.dist }}</td><td class="n">{{ r.min | round }} min</td></tr>{% endfor %}</tbody></table>

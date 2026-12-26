@@ -7,10 +7,11 @@ kinds:
   sums: { text: "Worked out for this wiki from the numbers in S.O.N.A.R. build BUILD." }
   press: { text: "S.O.N.A.R. press kit. Abylight.", link: studio_url }
   steam: { text: "S.O.N.A.R. on Steam. Abylight Studios.", link: steam_url }
+  dragan: { text: "Meet the villains from One Military Camp: Dragan. Abylight, November 2022.", link: dragan_url }
 
 # Used when a page has no sources of its own. All covers every section.
 defaults:
-  weapons: { Lead: [data, code], Hits to destroy: [data, sums] }
+  weapons: { Lead: [data, code], In the water: [code, data], Hits to destroy: [data, sums] }
   units: { Lead: [data, code], Hits to destroy: [data, sums], Missions: [map] }
   items: { Lead: [data, text, code] }
   clothing: { Lead: [data, text] }
@@ -18,13 +19,13 @@ defaults:
   stations: { Lead: [code, data, text] }
   submarines: { All: [data, models, code] }
   missions: { All: [map, data, code] }
-  ports: { All: [map, data] }
+  ports: { Docking: [code], All: [map, data] }
   modes: { Lead: [code, data] }
   /weapons/: { All: [data, sums] }
   /units/: { All: [data] }
   /items/: { All: [data] }
   /food/: { All: [data, code] }
-  /treasure/: { All: [data, map] }
+  /treasure/: { All: [data, map, code] }
   /clothing/: { All: [data, text] }
   /upgrades/: { All: [data, text] }
   /stations/: { All: [code, text] }
@@ -36,7 +37,7 @@ defaults:
   /achievements/: { All: [data, text, code] }
   /tutorial/: { All: [map, text] }
   /map/: { All: [map] }
-  /lore/: { All: [text] }
+  /lore/: { The war with Dragan: [text, dragan], All: [text] }
   /values/: { All: [data, code] }
   /compare/: { All: [data] }
   /glossary/: { All: [text, data, code] }

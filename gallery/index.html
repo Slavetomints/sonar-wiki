@@ -1,11 +1,15 @@
 ---
 layout: default
 title: Gallery
-seo_title: "Gallery: posters, crew manual and screenshots"
-description: Posters, graffiti, signs, the full crew manual and official screenshots from S.O.N.A.R.
+seo_title: "Gallery: mission art, posters and crew manual"
+description: The art of S.O.N.A.R. Mission pictures, posters, graffiti, the full crew manual, maps, ship silhouettes, icons and screenshots.
 ---
 <h1>Gallery</h1>
 <p class="dim">All artwork belongs to Abylight. <a href="{{ site.studio_url }}">Official S.O.N.A.R. page</a>.</p>
+<h2 id="missions">Mission pictures</h2>
+<div class="wall">{% assign ms = site.data.missions.data | sort: "order" %}{% for m in ms %}{% capture f %}/assets/img/missions/{{ m.id }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ f | relative_url }}" alt="{{ m.name | escape }} mission picture" width="512" height="288"></a><figcaption><a href="{{ '/missions/' | append: m.slug | append: '/' | relative_url }}">{{ m.name }}</a></figcaption></figure>{% endfor %}</div>
+<h2 id="deathmatch">Deathmatch pictures</h2>
+<div class="wall">{% for m in site.data.deathmatch.data %}{% capture f %}/assets/img/missions/{{ m.id }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ f | relative_url }}" alt="{{ m.name | escape }} map picture" width="512" height="288"></a><figcaption>{{ m.name }}</figcaption></figure>{% endfor %}</div>
 <h2 id="posters">Posters</h2>
 <div class="wall">{% assign ps = "red-movember|The Hunt for Red Movember|512|1024,only-sub-vibes|Only Sub Vibes|512|1024,respawn|Respawn? Not down here|512|1024,co2-filters|Replace CO2 scrubber filters|512|1024,first-aid|Injured? Get first aid|512|1024,cook-before-eating|Cook before eating|512|1024,this-is-fine|This is fine|512|512,distracted-sailor|The distracted sailor|1024|512" | split: "," %}
 {% for x in ps %}{% assign q = x | split: "|" %}<figure><a href="{{ '/assets/img/posters/' | append: q[0] | append: '.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/posters/' | append: q[0] | append: '.webp' | relative_url }}" alt="Poster: {{ q[1] }}" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption>{{ q[1] }}</figcaption></figure>{% endfor %}</div>
@@ -20,3 +24,33 @@ description: Posters, graffiti, signs, the full crew manual and official screens
 <p class="prose">From Abylight's press kit.</p>
 <div class="wall wide">{% assign ss = "key-art|Key art|1232|706,navigation|Navigation station|1400|788,torpedo-room|Loading a torpedo|1400|788,leaks|Fixing pipe leaks|1400|788,navigation-screen|Navigation screen|1400|788,common-room|Common Room|1400|788,periscope|Periscope|1400|788,galley|Galley|1400|788,manual|Reading the manual|1400|788" | split: "," %}
 {% for x in ss %}{% assign q = x | split: "|" %}<figure><a href="{{ '/assets/img/press/' | append: q[0] | append: '.webp' | relative_url }}" data-zoom><img loading="lazy" src="{{ '/assets/img/press/' | append: q[0] | append: '.webp' | relative_url }}" alt="{{ q[1] }}" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption>{{ q[1] }}</figcaption></figure>{% endfor %}</div>
+<h2 id="papers">Papers</h2>
+<div class="wall">{% assign ps = "training-mission|Training mission orders|512|1024,cutscene-map|Blueprint sea map|1024|512,paid-stamp|Paid stamp|512|512,flag|S.O.N.A.R. flag|512|1024" | split: "," %}
+{% for x in ps %}{% assign q = x | split: "|" %}{% capture f %}/assets/img/papers/{{ q[0] }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ f | relative_url }}" alt="{{ q[1] }}" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption>{{ q[1] }}</figcaption></figure>{% endfor %}</div>
+<h2 id="dlc">DLC</h2>
+<div class="wall wide">{% assign ps = "outfits|Outfits|1400|788,emotes|Emotes|800|800,slap|Slap|1000|661" | split: "," %}{% for x in ps %}{% assign q = x | split: "|" %}{% capture f %}/assets/img/dlc/{{ q[0] }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ f | relative_url }}" alt="{{ q[1] }} from the DLC" width="{{ q[2] }}" height="{{ q[3] }}"></a><figcaption><a href="{{ '/dlc/' | relative_url }}">{{ q[1] }}</a></figcaption></figure>{% endfor %}</div>
+<h2 id="maps">Maps</h2>
+<div class="wall">{% assign ms = site.data.missions.data | sort: "order" %}{% for m in ms %}{% capture f %}/assets/maps/{{ m.id }}.webp{% endcapture %}{% capture t %}/assets/img/mapthumbs/{{ m.id }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ t | relative_url }}" alt="Map of {{ m.name | escape }}" width="400" height="400"></a><figcaption>{{ m.name }}</figcaption></figure>{% endfor %}{% for m in site.data.deathmatch.data %}{% capture f %}/assets/maps/{{ m.id }}.webp{% endcapture %}{% capture t %}/assets/img/mapthumbs/{{ m.id }}.webp{% endcapture %}<figure><a href="{{ f | relative_url }}" data-zoom><img loading="lazy" src="{{ t | relative_url }}" alt="Map of {{ m.name | escape }}" width="400" height="400"></a><figcaption>{{ m.name }}</figcaption></figure>{% endfor %}</div>
+<h2 id="silhouettes">Periscope and sonar pictures</h2>
+<div class="bits long">{% assign sg = "aircraft-carrier,destroyer,frigate,submarine,container-ship,oil-tanker,fishing-boat,tugboat,whale,kraken" | split: "," %}{% for x in sg %}{% assign n = x | replace: "-", " " %}<img loading="lazy" src="{{ '/assets/img/signals/' | append: x | append: '-outline.webp' | relative_url }}" alt="Outline of a {{ n }}"><img loading="lazy" src="{{ '/assets/img/signals/' | append: x | append: '.webp' | relative_url }}" alt="Sonar signature of a {{ n }}">{% endfor %}</div>
+<h2 id="achievements">Achievements</h2>
+<div class="bits">{% for a in site.data.achievements.data %}<a href="{{ '/achievements/#' | append: a.slug | relative_url }}" title="{{ a.name | escape }}"><img loading="lazy" src="{{ '/assets/img/achievements/' | append: a.id | append: '.webp' | relative_url }}" alt="{{ a.name | escape }}" width="128" height="128"></a>{% endfor %}</div>
+<h2 id="clothing">Clothing</h2>
+<div class="bits">{% for a in site.data.clothing.data %}<a href="{{ '/clothing/' | append: a.slug | append: '/' | relative_url }}" title="{{ a.name | escape }}"><img loading="lazy" src="{{ '/assets/img/clothing/' | append: a.id | append: '.webp' | relative_url }}" alt="{{ a.name | escape }}" width="200" height="200"></a>{% endfor %}</div>
+<h2 id="items">Items and food</h2>
+<div class="bits">{% for a in site.data.items.data %}<a href="{{ '/items/' | append: a.slug | append: '/' | relative_url }}" title="{{ a.name | escape }}"><img loading="lazy" src="{{ '/assets/img/' | append: a.img | append: '.webp' | relative_url }}" alt="{{ a.name | escape }}" width="200" height="200"></a>{% endfor %}</div>
+<h2 id="upgrades">Upgrades</h2>
+<div class="bits">{% for p in site.upgrades %}<a href="{{ p.url | relative_url }}" title="{{ p.title | escape }}"><img loading="lazy" src="{{ '/assets/img/upgrades/' | append: p.data_id | append: '.webp' | relative_url }}" alt="{{ p.title | escape }}" width="128" height="128"></a>{% endfor %}</div>
+<h2 id="map-pieces">Map pieces</h2>
+<h3>Ruins and statues</h3>
+<div class="bits">{% assign ps = "d19,d20,d21,d47,d48,d49,d50,d51,d52,d53,d54,d55,d56,d57,d58,d59,d60,d61,d62,d63,d65,d69,d70,d71,d72,d73,d74,d75,d76,d77" | split: "," %}{% for x in ps %}<img loading="lazy" src="{{ '/assets/img/mappieces/' | append: x | append: '.webp' | relative_url }}" alt="">{% endfor %}</div>
+<h3>Buildings</h3>
+<div class="bits">{% assign ps = "d0,d1,d2,d3,d4,d5,d6,d7,d8,d9,d10,d11,d15,d16,d17,d18,d23,d24,d25,d26,d27,d28,d29,d30,d31,d32,d33,d34,d35,d36,d39,d40,d41,d42,d43,d44,d45,d46,d78,d79,d80,d81,d82,d83,d84,d85,d88,d89,d90,d91,d92,d93,d94,d95,d96,d97,d108,d109,d110,d117,d118,d119,d120,d121,d122,d123,d124,d125,d126,d127,d128,d129" | split: "," %}{% for x in ps %}<img loading="lazy" src="{{ '/assets/img/mappieces/' | append: x | append: '.webp' | relative_url }}" alt="">{% endfor %}</div>
+<h3>Ships and vehicles</h3>
+<div class="bits">{% assign ps = "d66,d67,d68,d111,d112,d113,d114,d115,d116,d130,d131,d132,d133,d134,d135,d136,d137" | split: "," %}{% for x in ps %}<img loading="lazy" src="{{ '/assets/img/mappieces/' | append: x | append: '.webp' | relative_url }}" alt="">{% endfor %}</div>
+<h3>Rocks, ice and remains</h3>
+<div class="bits">{% assign ps = "d12,d13,d14,d22,d37,d38,d64,d86,d87,d98,d99,d100,d101,d102,d103,d104,d105,d106,d107,d138,d139" | split: "," %}{% for x in ps %}<img loading="lazy" src="{{ '/assets/img/mappieces/' | append: x | append: '.webp' | relative_url }}" alt="">{% endfor %}</div>
+<h3>Islands</h3>
+<div class="bits">{% assign ps = "m0,m1,m2,m3,m4,m5,m6,m7,m8,m9,m10,m11,m12,m13,m14" | split: "," %}{% for x in ps %}<img loading="lazy" src="{{ '/assets/img/mappieces/' | append: x | append: '.webp' | relative_url }}" alt="">{% endfor %}</div>
+<h2 id="icons">Interface icons</h2>
+<div class="bits small">{% for f in site.static_files %}{% if f.path contains "/assets/img/interface/" %}<img loading="lazy" src="{{ f.path | relative_url }}" alt="">{% endif %}{% endfor %}</div>
