@@ -96,7 +96,7 @@ These need another player.
 |---|---|---|
 | [Treasure Hunter](/achievements/treasure-hunter/) | Recover 20 sunken treasures. | Two loops of ten in [Open World](/guides/first-100000-coins/) |
 | [Nautical Miles](/achievements/nautical-miles/) | Travel 20,000 units aboard a submarine. | 67 minutes at cruise |
-| [Into the Abyss](/achievements/into-the-abyss/) | Reach a depth of 1,300. | Missions allow 1,400 m. In Open World you need [Welds II](/upgrades/high-pressure-welds-ii/) |
+| [Into the Abyss](/achievements/into-the-abyss/) | Reach a depth of 1,300. | 1,200 m on the gauge. [I want to be a pirate!](/missions/i-want-to-be-a-pirate/) starts next to water that deep. Open World is too shallow |
 | [Fire Brigade](/achievements/fire-brigade/) | Put out a total of 30 fires. | Comes with time |
 | [Master Repairman](/achievements/master-repairman/) | Repair a total of 100 water leaks. | [Pipe leaks](/stations/pipe-leak/) only. Hull breaches do not count |
 {:.data}
