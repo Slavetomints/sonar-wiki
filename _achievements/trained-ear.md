@@ -10,3 +10,11 @@ see: ["/guides/reading-sonar/", "/guides/identifying-ships/", "/stations/sonar/"
 - Give each one the right tag. A wrong tag does nothing.
 - Tags from the [periscope](/stations/periscope/) count too.
 - Only the person who places the tag gets the credit. The kinds you have done are kept between games.
+
+## How to get it
+
+1. Play [Among Us](/missions/among-us/). It has a fishing boat, tugboat, oil tanker, container ship and frigate, which is five.
+2. Play [Mined Waters](/missions/mined-waters/) for a whale.
+3. Play [Low Profile](/missions/low-profile/) for a destroyer.
+4. Play [A Fox in the Henhouse](/missions/a-fox-in-the-henhouse/) for a submarine. That makes eight.
+5. In each one, turn the sonar to the contact and pick the matching picture. [Every signature](/guides/reading-sonar/) is in the sonar guide.
